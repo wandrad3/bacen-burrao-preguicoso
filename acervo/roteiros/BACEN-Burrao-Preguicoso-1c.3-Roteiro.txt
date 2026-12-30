@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre kPI, indicador chave de risco, acordos de nível de serviço e redução da superfície de ataque.
+
+O Burrão pergunta. A equipe cumpriu a meta de correção. Posso concluir que a exposição do banco caiu?
+
+indicador chave de desempenho, indicador chave de desempenho, acompanha como um processo executa seu trabalho. Um exemplo é o percentual de correções verificadas dentro do prazo no mês. Defina quais chamados entram no cálculo, para que a proporção seja comparável.
+indicador chave de risco, indicador chave de risco, sinaliza mudança na exposição. Um exemplo é a quantidade de ativos críticos expostos à internet com falhas prioritárias abertas há mais de vinte e quatro horas. Defina fonte, responsável, frequência, limiar e resposta ao desvio. Leia a tendência junto da cobertura do inventário. Uma queda pode decorrer de perda de visibilidade.
+ésse éle a, acordo de nível de serviço, determina compromissos de desempenho com critérios definidos. Num acordo interno, os responsáveis podem definir quando o relógio começa, quando termina e como tratar exceções. O percentual de correções dentro desse prazo pode virar indicador chave de desempenho. O prazo pactuado é a regra usada para medir.
+Superfície de ataque reúne pontos que podem ser acessados ou acionados e, portanto, precisam de proteção. Retirar serviços sem uso, restringir interfaces administrativas e eliminar acessos antigos reduzem oportunidades de ataque. Priorize as medidas pelo risco dos serviços que dependem delas.
+
+Um condomínio mede quantos reparos foram entregues no prazo e quantos acessos externos ficaram desprotegidos. A equipe pode resolver muitos chamados pequenos enquanto um portão essencial segue aberto. Os dois números respondem a perguntas diferentes.
+
+Num banco fictício, quase todas as correções cumprem o prazo mensal, mas dois serviços antigos expostos à internet continuam ativos com falhas relevantes. O indicador de risco ultrapassa o limite interno. O banco confirma a dependência com os responsáveis, aposenta o serviço sem uso, restringe o segundo e verifica a exposição depois das mudanças.
+
+Uma média geral pode esconder concentração de risco. Acompanhe separadamente os serviços críticos e documente o denominador e os ativos fora da medição.
+
+Guarde três ideias. indicador chave de desempenho mede desempenho. indicador chave de risco sinaliza exposição.
+ésse éle a define o compromisso de serviço.
+Priorize a redução de superfície pelo risco e comprove o efeito.
+
+Agora, o teste relâmpago. O prazo de correção foi cumprido em quase todos os chamados. Ainda há um serviço crítico desnecessário exposto. Que indicador torna esse risco visível?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Use um indicador de exposição por criticidade, como a quantidade de serviços críticos desnecessários acessíveis pela internet. Defina limiar e ação para o responsável.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

@@ -1,0 +1,35 @@
+Fala, meu caro Burrão! Hoje, no primeiro capítulo de Estude para o concurso do BACEN com o Burrão Preguiçoso, vamos entender uma das bases da segurança cibernética: a gestão de riscos. Se você chegou cansado do trabalho, relaxa. A gente vai começar com uma televisão.
+
+Imagine que você comprou uma televisão novinha. É o seu patrimônio. Na segurança da informação, chamamos aquilo que tem valor e precisa ser protegido de ativo.
+
+Agora imagine que sua casa tem uma janela destrancada. Essa fraqueza é uma vulnerabilidade. Um ladrão é uma fonte de ameaça, porque pode explorar essa fraqueza.
+
+Se alguém entrar pela janela, temos um evento. Se levar sua televisão, teremos uma consequência: o prejuízo patrimonial. Esse é o impacto.
+
+Mas perceba uma coisa importante. Mesmo que ninguém tenha entrado na sua casa, o risco já existe. Para avaliá-lo, precisamos considerar a probabilidade de algo acontecer e o impacto que isso poderá causar. A tranca da janela e o alarme são exemplos de controles que podem reduzir o risco, sem necessariamente eliminá-lo.
+
+Agora vamos sair da casa do Burrão e entrar em um banco.
+
+Imagine uma aplicação que fornece informações cadastrais de clientes. Essas informações são ativos valiosos. Se a aplicação possui uma falha na validação de autorização, temos uma vulnerabilidade. A possibilidade de acesso indevido representa uma ameaça. Caso ocorra uma consulta não autorizada, teremos um evento que poderá causar exposição de dados e danos à instituição.
+
+O banco pode implementar controles, corrigindo a autorização, monitorando acessos e realizando testes de segurança.
+
+Lembre-se também das três propriedades fundamentais da segurança da informação.
+
+Confidencialidade: somente quem tem autorização pode acessar os dados.
+
+Integridade: os dados devem permanecer protegidos contra alterações indevidas.
+
+Disponibilidade: os sistemas e informações devem estar acessíveis quando necessários.
+
+Agora vem a pegadinha. Uma vulnerabilidade crítica significa automaticamente um risco crítico?
+
+Não necessariamente! É preciso avaliar o contexto, a exposição, a probabilidade, os impactos e a efetividade dos controles. Não basta olhar isoladamente para a gravidade de uma falha.
+
+Vamos testar sua memória. Um servidor apresenta permissões inadequadas. Isso é uma ameaça, um impacto ou uma vulnerabilidade? Pense por alguns segundos.
+
+É uma vulnerabilidade! Uma fraqueza que pode ser explorada.
+
+Guarde três coisas: ameaça é o potencial de causar dano; vulnerabilidade é a fraqueza; risco considera a probabilidade e o impacto.
+
+Pronto, Burrão. Pode descansar um pouquinho. Hoje você já aprendeu os fundamentos da gestão de riscos cibernéticos.

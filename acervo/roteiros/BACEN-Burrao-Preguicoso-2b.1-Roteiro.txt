@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre sOC, coleta, triagem e escalonamento.
+
+O Burrão pergunta. Se a central recebeu um alerta vermelho, ela precisa declarar incidente na hora?
+
+O sóc, Centro de Operações de Segurança, reúne pessoas, processos e ferramentas para monitorar, detectar, investigar e coordenar respostas. Seu desenho depende dos serviços monitorados, dos horários de cobertura, da divisão de responsabilidades e da capacidade de acionar quem pode decidir.
+A coleta recebe registros de identidade, rede, aplicações e outros sistemas. A equipe verifica se as fontes entregam os campos necessários e se os horários podem ser comparados. Fonte sem dados ou com atraso reduz a visibilidade. Regras de detecção podem transformar eventos em alertas quando há uma condição de interesse.
+A triagem examina o alerta. O analista confere evidência, criticidade, contexto operacional, alcance provável e necessidade de investigação. Pode reunir alertas do mesmo caso, registrar um evento benigno ou abrir uma ocorrência. O escalonamento encaminha a ocorrência por gravidade, prazo ou necessidade de conhecimento e alçada. A passagem inclui fatos observados, hipóteses, medidas já tomadas e ação esperada do destinatário.
+Uma arquitetura pode ter coletores, armazenamento, análise central e sistema de chamados. As ferramentas dão suporte às etapas. Pessoas e processos sustentam decisões e comunicação com a operação.
+
+Uma central de manutenção recebe um sinal de temperatura alta. Primeiro confere de que equipamento veio e se o sensor está funcionando. Depois decide se chama a manutenção de rotina ou aciona uma intervenção urgente.
+
+Um banco fictício recebe alertas de uso incomum de uma conta operacional. O analista confere identidade e horário, nota que o sistema afetado fecha pagamentos e verifica que não há manutenção programada. Escala para investigação com registros e hipóteses. O responsável pela resposta recebe contexto suficiente para decidir uma medida proporcional.
+
+Alerta prioriza atenção. A classificação de incidente usa critérios e evidências da organização. Vários alertas podem integrar um único caso.
+
+Guarde três ideias. Coleta confiável exige fontes, horários e campos.
+Triagem qualifica o alerta pelo contexto e pelo impacto.
+Escalonamento entrega evidências e uma ação esperada.
+
+Agora, o teste relâmpago. Uma fonte crítica para investigações ficou sem enviar registros. O painel mostra zero alertas dessa fonte. Como registrar o resultado?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Registre uma lacuna de visibilidade. Restabeleça a fonte e avalie o período afetado com dados alternativos antes de tirar conclusões sobre ocorrências.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

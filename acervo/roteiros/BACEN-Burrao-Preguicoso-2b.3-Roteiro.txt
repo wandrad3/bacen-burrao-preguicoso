@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre eDR, xis dê erre e ene dê erre.
+
+O Burrão pergunta. Se o painel de rede encontrou a estação, ele mostra também qual processo iniciou a conexão?
+
+ê dê erre, Endpoint Detection and Response, observa e investiga atividades em endpoints, como estações e servidores. A telemetria pode incluir processos, arquivos e conexões associadas ao equipamento. Dependendo da solução, a equipe pode conter o endpoint de modo controlado. A profundidade das evidências varia conforme sensor, sistema e cobertura.
+ene dê erre, Network Detection and Response, observa a comunicação na rede. Analisa fluxos, metadados e outros sinais disponíveis no ponto de coleta. Pode mostrar quais equipamentos se comunicaram, em que horários e se o comportamento fugiu do padrão. O tráfego criptografado ainda pode fornecer metadados úteis, mas a capacidade de inspecionar conteúdo depende da visibilidade permitida.
+xis dê erre, Extended Detection and Response, une sinais de domínios diferentes, como endpoint, identidade e correio eletrônico. O objetivo é correlacionar evidências e investigar um caso de ponta a ponta. O alcance varia conforme os produtos integrados e a qualidade dos conectores. Um painel integrado ainda depende do que as fontes realmente observaram.
+
+A câmera da portaria mostra quem passou entre dois pontos. Uma câmera dentro da sala mostra a atividade de quem entrou. A central combina os horários e os relatos para reconstruir o caso.
+
+Um banco fictício identifica uma conexão incomum entre estações. A equipe de rede indica origem, destino e horário. A equipe de endpoint associa o evento a um processo visível no equipamento. Na investigação integrada, o analista verifica ainda se havia um alerta de identidade vinculado à mesma conta. Cada observação é registrada com sua origem.
+
+A mesma classe de solução pode cruzar vários sinais. Para distinguir ê dê erre, ene dê erre e xis dê erre, observe a fonte primária dos dados e o alcance da correlação descritos.
+
+Guarde três ideias. ê dê erre dá contexto do endpoint.
+ene dê erre dá visibilidade das comunicações de rede.
+xis dê erre une evidências de domínios diferentes.
+
+Agora, o teste relâmpago. Há um fluxo suspeito, e você quer identificar com evidência qual processo da estação iniciou a conexão. Qual fonte aprofundaria a investigação?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. A telemetria do endpoint, como a do ê dê erre, pode associar a conexão ao processo se o sensor registrou essa atividade.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

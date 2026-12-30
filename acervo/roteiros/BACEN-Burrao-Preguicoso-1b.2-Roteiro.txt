@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre cVE, cê vê esse esse, quév e priorização pelo risco de negócio.
+
+O Burrão pergunta. Se uma falha recebeu a maior nota, ela sempre passa na frente?
+
+cê vê é significa Common Vulnerabilities and Exposures. Um identificador cê vê é referencia uma vulnerabilidade divulgada e permite cruzar boletins, inventário e chamados. O registro ajuda a entender quais produtos ou versões podem ser afetados. Confirme a aplicação no seu ambiente.
+cê vê esse esse significa Common Vulnerability Scoring System, sistema de pontuação de severidade. Na versão quatro, o grupo Base resume características próprias da falha. O grupo Ameaça incorpora informação que muda com o tempo. O grupo Ambiental considera o contexto de uso. Métricas Suplementares fornecem contexto adicional sem alterar a nota. Ao interpretar uma nota, observe a versão e os grupos usados.
+quév significa Known Exploited Vulnerabilities. O catálogo da agência norte-americana Císsa reúne vulnerabilidades com evidência de exploração real. Uma entrada é um sinal para a triagem, sem demonstrar que o seu banco sofreu um incidente. Vulnerabilidades fora da lista ainda podem representar risco.
+
+Quando o fabricante anuncia um defeito em um ônibus, o código do aviso identifica o caso. A descrição técnica informa a gravidade. Relatos confirmados em circulação aumentam a urgência. A empresa de transporte ainda precisa saber se o modelo está na frota e em quais linhas.
+
+Num banco fictício, uma falha de severidade alta afeta o portal público de pagamentos e consta no catálogo de exploração conhecida. Outra, de severidade crítica, está presente em um serviço interno de testes, isolado e sem dados reais. O banco prioriza o portal pelo conjunto de evidências: exposição, exploração conhecida e impacto potencial na operação. Registra a justificativa e mantém prazo para o serviço interno.
+
+Severidade descreve a falha. Prioridade orienta a ordem de resposta. Ela também depende do ativo, dos controles, da exposição e das consequências para o negócio.
+
+Guarde três ideias. cê vê é identifica a vulnerabilidade.
+cê vê esse esse comunica severidade.
+quév informa exploração observada. A instituição decide a prioridade pelo contexto.
+
+Agora, o teste relâmpago. Uma vulnerabilidade consta no catálogo quév. Que checagem é necessária antes de abrir uma ação corretiva para um servidor específico?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Confirme se o produto, a versão e as condições do servidor correspondem ao aviso. Depois combine essa evidência com a exposição e o impacto para definir a prioridade.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

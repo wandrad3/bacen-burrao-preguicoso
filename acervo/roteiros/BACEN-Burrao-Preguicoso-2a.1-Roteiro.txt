@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre red, Blue e Purple Team.
+
+O Burrão pergunta. Se a equipe azul soube do exercício, o teste já perdeu a validade?
+
+O Red Team, ou equipe vermelha, representa o comportamento de um adversário em exercício autorizado. Seu trabalho é produzir evidências sobre o que aconteceu dentro do escopo combinado e mostrar como as defesas se comportaram. O objetivo e os limites precisam ser conhecidos pela coordenação, mesmo numa avaliação em que parte da defesa não recebe o roteiro.
+O Blue Team, ou equipe azul, opera e melhora as defesas. Observa sinais, investiga alertas, avalia o contexto e decide quando escalar ou responder. Depois do exercício, compara o que conseguiu observar com o que foi registrado pela equipe vermelha. Assim descobre em que ponto o controle funcionou ou em que ponto a informação se perdeu.
+O Purple Team, ou equipe roxa, facilita o trabalho conjunto. Pode ser uma prática de colaboração entre as equipes existentes. Uma sessão combina o que foi simulado, quais sinais chegaram à defesa e que melhoria será verificada na próxima rodada. O formato depende do que a organização quer aprender.
+
+Em um exercício de evacuação, alguém prepara o cenário, outra equipe executa o plano de segurança e, depois, todos comparam os horários e as decisões. O valor aparece quando a observação do exercício muda a próxima ação.
+
+Um banco fictício quer avaliar a triagem de alertas sobre contas privilegiadas. A coordenação aprova dados sintéticos e define o horário e o procedimento de parada. A equipe vermelha registra os eventos do exercício. A azul anota o que observou e quando escalou. Na sessão roxa, as duas identificam que o alerta chegou sem o nome do serviço afetado e combinam enriquecer o registro e repetir a avaliação.
+
+Um exercício com conhecimento prévio pode medir a qualidade da telemetria e da comunicação. Para medir surpresa e prontidão espontânea, o nível de informação fornecido precisa ser compatível com esse objetivo.
+
+Guarde três ideias. Vermelho representa o adversário sob autorização.
+Azul monitora, investiga e responde.
+Roxo junta evidências e acompanha melhorias.
+
+Agora, o teste relâmpago. Os dois times comparam os horários e repetem um cenário para verificar se a nova regra gerou um alerta mais útil. Qual prática isso exemplifica?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Purple Team. A defesa e a equipe de emulação trabalham juntas para transformar a observação em melhoria verificável.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

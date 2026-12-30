@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre evitar, reduzir, transferir e aceitar riscos.
+
+O Burrão pergunta. Se eu compro um seguro, posso riscar o risco da planilha?
+
+Evitar é abandonar ou modificar a atividade que dá origem àquele cenário. Encerrar uma integração obsoleta pode eliminar a exposição associada a ela. Examine se o novo processo cria riscos diferentes.
+Reduzir é aplicar controles que diminuam a probabilidade, o impacto ou ambos. Uma aprovação adicional para operações sensíveis pode reduzir erros. Uma recuperação bem testada pode diminuir o tempo de interrupção quando algo já falhou.
+Transferir ou compartilhar é atribuir a outra parte uma parcela das consequências, conforme contrato ou seguro. A cobertura depende de condições, exclusões e limites. A organização ainda precisa lidar com os efeitos que permanecerem sob sua responsabilidade.
+Aceitar é decidir formalmente conviver com o risco, na alçada prevista e com justificativa. Compare o risco residual com os critérios vigentes. Registre o motivo, o responsável e quando a decisão será revista. Uma resposta pode reunir várias estratégias, como reduzir a probabilidade e contratar cobertura para parte das perdas.
+
+Ao decidir como guardar uma bicicleta, você pode abandonar um local muito exposto, melhorar o cadeado, contratar seguro ou aceitar o risco residual com base no valor da bicicleta. Cada escolha muda uma parte diferente da situação.
+
+Um banco fictício encerra um portal antigo de cadastro e evita os riscos associados à operação daquele portal. No canal que continua ativo, instala controles para reduzir tentativas de fraude. O seguro cobre algumas perdas financeiras segundo o contrato, e o banco mantém plano próprio para atender clientes e restabelecer serviços. O responsável avalia o risco residual após examinar a efetividade dos controles e o que ficou fora da cobertura.
+
+Aceitação exige decisão documentada e acompanhamento. Transferir uma perda financeira contratualmente pode deixar com a instituição obrigações de continuidade, atendimento e comunicação.
+
+Guarde três ideias. Evitar retira a atividade ou a exposição do cenário.
+Reduzir modifica a probabilidade ou o impacto.
+Transferir redistribui consequências. Aceitar é uma decisão autorizada sobre o risco que permanece.
+
+Agora, o teste relâmpago. O banco contrata cobertura para despesas de recuperação, mas ainda precisa cumprir seus compromissos com os clientes durante a indisponibilidade. Qual estratégia descreve a cobertura?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Transferência parcial. O contrato distribui determinadas despesas, e a instituição continua responsável pelas consequências que não foram cobertas.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

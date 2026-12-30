@@ -1,0 +1,41 @@
+Estude para o concurso do Banco Central com o Burrão Preguiçoso.
+
+Capítulo um A, três. Avaliação de risco: contexto, identificação, análise e matriz.
+
+O Burrão encontrou uma falha de segurança e perguntou: professor, como eu sei se preciso me preocupar muito ou pouco?
+
+Calma, Burrão. Encontrar uma falha é só parte da história. Vamos organizar a avaliação de risco em quatro passos.
+
+Primeiro, o contexto. Você precisa saber o que está protegendo, quais são os objetivos, qual é o escopo e quais critérios usará. Imagine o serviço de login de um banco.
+
+Segundo, a identificação. Quais ameaças existem? Quais vulnerabilidades podem ser exploradas? O que pode acontecer? Quais são as consequências e os controles existentes? Por exemplo, alguém pode roubar credenciais e acessar indevidamente uma conta.
+
+Terceiro, a análise. Estimamos a probabilidade de que esse evento aconteça e o impacto caso aconteça. Consideramos as evidências, as incertezas e, quando pertinente, a efetividade dos controles.
+
+Quarto, a avaliação. Comparamos o nível de risco encontrado com os critérios definidos pela organização. Assim, podemos decidir quais riscos precisam de atenção prioritária e tratamento.
+
+Agora, vamos à matriz de risco. Imagine três níveis de probabilidade e três de impacto. Um significa baixo, dois significa médio, e três significa alto.
+
+Neste exemplo, multiplicamos a nota da probabilidade pela nota do impacto. Resultados um e dois são baixos. Três e quatro são moderados. Seis a nove são altos, entre os resultados possíveis.
+
+No banco fictício, a probabilidade de uso indevido de credenciais, sem considerar controles, recebe nota três. O impacto também recebe nota três. Três vezes três é nove. Risco inerente alto.
+
+O banco usa autenticação multifator e monitora acessos. Depois de testar esses controles, estima probabilidade um e impacto três. Um vezes três é três. Risco residual moderado.
+
+Mas, se a política aceita apenas risco baixo, esse risco residual ainda exige uma resposta.
+
+Atenção à pegadinha. A multiplicação é apenas uma metodologia ilustrativa. Não é fórmula obrigatória do Banco Central.
+
+Uma análise qualitativa usa categorias, como baixo, médio e alto. Uma análise semiquantitativa atribui notas a essas categorias. Já a quantitativa estima grandezas, como probabilidades numéricas e perdas em dinheiro.
+
+Hora do teste-relâmpago.
+
+Usando nossa matriz, um risco residual recebeu probabilidade dois e impacto três. Qual é o escore e sua classificação?
+
+Pense por alguns segundos antes de responder.
+
+A resposta é seis, risco alto. Dois vezes três é seis. A existência de controles não torna automaticamente um risco aceitável.
+
+Guarde isto: contexto delimita, identificação encontra, análise estima, e avaliação compara e prioriza. Comunique os resultados e revise os riscos quando o cenário mudar.
+
+Por hoje, chega, Burrão. Nos vemos no próximo capítulo!

@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre plano de tratamento, exceções e responsabilidade.
+
+O Burrão pergunta. O chamado diz “resolver em breve”. Isso já conta como plano?
+
+Um plano de tratamento traduz a resposta ao risco em ações. Identifique o cenário, o ativo e o processo afetado. Registre a decisão tomada, a medida que será aplicada, quem fará cada etapa, prazo, dependências e recursos. Defina também o resultado esperado e a evidência que demonstrará sua realização.
+O responsável pelo risco acompanha a exposição, cobra decisões e leva impedimentos à alçada adequada. O executor implementa a ação. A autoridade definida nas regras internas aprova o tratamento ou a aceitação, conforme o caso. Em equipes pequenas, alguns papéis podem coincidir. A responsabilidade de cada um precisa estar explícita.
+Uma exceção documenta um desvio de regra ou de prazo com aprovação, escopo definido e vigência. Registre a justificativa, os controles durante a exceção e o que acontece no vencimento. Revise se houver mudança de exposição. Quando a ação terminar, valide as evidências, estime o risco residual e compare com o critério de aceitação.
+
+“Reformar a cozinha” descreve uma intenção. Um plano informa quem troca a fiação, quais circuitos ficam isolados, quando termina a obra e quem confere se é seguro religar. A flexibilização do prazo também precisa de data e proteção enquanto a obra espera.
+
+Um banco fictício precisa atualizar um sistema que fecha o movimento diário. A equipe de sistemas executará a mudança. O gestor do serviço acompanha o risco. A autoridade competente aprova a exceção até a janela agendada, com acesso restrito e acompanhamento dos alertas. O encerramento exige versão instalada, teste de fechamento diário e nova avaliação da exposição.
+
+O plano registra execução e verificação. A exceção registra um desvio autorizado por determinado período. Uma exceção vencida exige regularização ou nova decisão fundamentada.
+
+Guarde três ideias. Dê nome ao cenário, ao responsável e à entrega.
+Estabeleça prazo e evidência antes da execução.
+Reavalie exceções e compare o risco residual aos critérios.
+
+Agora, o teste relâmpago. O responsável marcou a atualização como concluída, mas o teste combinado falhou. O que deve ocorrer com a ação de tratamento?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Registre a falha, mantenha a ação aberta e reavalie o risco. O critério de sucesso ainda precisa ser atendido ou substituído por decisão formal devidamente fundamentada.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre identificação, classificação e priorização de ameaças.
+
+O Burrão pergunta. Relatórios falam de fraude, falha de energia e erro humano. Como coloco tudo na mesma avaliação?
+
+Comece pelo que precisa funcionar. Nomeie o serviço, os dados e as dependências essenciais. Em seguida, descreva a fonte de ameaça, que pode originar um evento, e o evento de ameaça, que é o que pode acontecer. Um prestador pode cometer um erro de configuração. O prestador e o erro ocupam posições diferentes na descrição.
+Classifique a fonte de forma que a equipe saiba o que observar. Uma ação deliberada é adversarial. Erros de operação são acidentais. A interrupção pode vir de falha estrutural de equipamento ou de um evento ambiental, como inundação. Use registros operacionais, contatos com responsáveis e inteligência de ameaças para justificar por que cada cenário é pertinente.
+Priorize pelo risco associado ao cenário. Considere probabilidade do evento, chance de ele causar dano nas condições existentes e impacto no serviço. Para ameaças adversariais, intenção, capacidade e interesse pelo alvo ajudam na avaliação. Para uma pane, histórico do componente e redundância tendem a dizer mais. Registre incertezas e reavalie quando surgirem dados novos.
+
+Para quem guarda mercadoria, uma enchente e um furto podem causar prejuízo semelhante. Só que os sinais observados, as proteções e a chance de perda são diferentes. A fila de ação depende de como cada evento pode gerar dano naquele depósito.
+
+Um banco fictício compara um erro em uma alteração do serviço de pagamentos com uma inundação no prédio administrativo. A primeira hipótese ganha prioridade porque já ocorreram erros semelhantes e a operação depende daquela mudança. A segunda permanece no registro. A equipe revisará a avaliação se a previsão ambiental mudar ou se o prédio passar a abrigar uma dependência crítica.
+
+A classificação descreve a natureza da ameaça. A priorização usa o cenário e seus efeitos. Duas ameaças da mesma classe podem exigir urgências diferentes.
+
+Guarde três ideias. Fonte é a origem possível. Evento é o que pode ocorrer.
+Classifique para orientar a análise e a coleta de evidências.
+Priorize pelo risco associado ao serviço.
+
+Agora, o teste relâmpago. Um erro involuntário e uma ação deliberada podem interromper o mesmo serviço. O impacto potencial igual basta para atribuir a mesma prioridade?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Compare também a probabilidade, as condições e os controles de cada cenário. Com esses dados, a prioridade pode ser diferente mesmo que o impacto estimado seja igual.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

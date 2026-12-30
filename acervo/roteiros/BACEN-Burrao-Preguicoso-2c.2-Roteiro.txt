@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre contenção, erradicação, recuperação e lições aprendidas.
+
+O Burrão pergunta. O sistema voltou a atender. Quer dizer que a causa do incidente foi removida?
+
+Contenção limita o alcance ou o dano imediato. A equipe pode restringir temporariamente o acesso a um serviço ou suspender uma sessão comprometida, conforme a autorização e o impacto operacional. Antes da ação e quando for seguro, preserve o que for necessário para investigar. Documente o que foi isolado e o que ainda pode estar exposto.
+Erradicação remove a causa identificada e os mecanismos que sustentam o comprometimento. A equipe corrige configurações, substitui credenciais afetadas ou reconstrói componentes com material confiável, conforme a investigação. Procure indícios de que outros ativos foram atingidos antes de assumir que o caso se restringe ao primeiro alerta.
+Recuperação devolve o serviço à operação em condições acordadas. Valide o ambiente restaurado, teste a função de negócio e acompanhe sinais de reincidência. Algumas etapas podem se sobrepor ou ser repetidas conforme surgem evidências. Registre quem aprovou o retorno e quais verificações ainda serão acompanhadas.
+No perfil do Nísti de 2025, Detecção, Resposta e Recuperação fazem parte do ciclo. Preparação e melhoria se integram às demais funções de gestão de risco. Depois do caso, converta as lições em ações com dono, prazo e verificação.
+
+Fechar o registro de água limita a perda. Reparar o cano remove a causa, e religar o abastecimento com teste permite o retorno. Examinar por que a tubulação falhou ajuda a reduzir a recorrência.
+
+Um banco fictício restringe uma sessão suspeita para reduzir danos. Depois confirma que a credencial foi comprometida, substitui a credencial, revisa os acessos associados e restaura o serviço com teste de transações de controle. A equipe acompanha os registros e revisa o tempo até a detecção na reunião posterior.
+
+Disponibilidade restaurada é evidência de recuperação operacional. A investigação e as validações sustentam a conclusão sobre a remoção da causa.
+
+Guarde três ideias. Conter reduz o dano em curso.
+Erradicar trata a causa e a presença indevida.
+Recuperar restaura, testa e monitora a operação.
+
+Agora, o teste relâmpago. O banco isolou um servidor afetado, e os demais serviços voltaram à normalidade. Que evidência falta antes de declarar a erradicação?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Verifique se a causa e os mecanismos do comprometimento foram removidos e se outras ocorrências relacionadas foram tratadas.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

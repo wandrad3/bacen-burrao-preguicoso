@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre detecção, classificação de incidentes e melhoria contínua.
+
+O Burrão pergunta. Se dobramos o número de alertas, a defesa ficou duas vezes melhor?
+
+Evento é uma ocorrência observada. Alerta é um sinal selecionado para análise. Incidente é uma ocorrência que atende aos critérios de tratamento da organização, como dano confirmado ou ameaça iminente à segurança, conforme o contexto e a regra interna. O analista registra o nível de confiança e reclassifica o caso se novas evidências mudarem a leitura.
+Para classificar, registre o tipo de ocorrência, o serviço afetado, a extensão, o impacto atual e potencial, além da urgência. O tipo orienta o procedimento e os especialistas envolvidos. A gravidade ajuda a definir prazos e nível de escalonamento. Um alerta de baixa confiança em serviço crítico pode merecer triagem rápida antes de qualquer conclusão.
+Para melhorar a detecção, compare o que era esperado com o que a equipe realmente viu. Revise eventos ignorados, alarmes falsos, atrasos e lacunas de fonte. Escolha um ajuste, avalie com dados representativos e registre o efeito. Indicadores como tempo até triagem e proporção de fontes operantes só ajudam quando o cálculo e o período são definidos de forma consistente.
+
+Se o detector de fumaça dispara toda vez que alguém faz café, ele chama muita atenção. A equipe melhora o sensor quando mantém a capacidade de detectar perigo e reduz os disparos sem relação com ele. A quantidade de alarmes, sozinha, não descreve esse equilíbrio.
+
+Um banco fictício percebe que uma regra gera muitas ocorrências durante manutenção agendada. A equipe compara alertas e registros de mudança, adiciona contexto de horário e serviço ao processo de triagem e verifica se eventos fora da janela continuam escalando. O ajuste é acompanhado para evitar o nome de uma manutenção legítima esconder uma ocorrência real.
+
+Menos alertas pode indicar redução de ruído ou perda de cobertura. Compare os resultados com critérios de detecção e registros de teste.
+
+Guarde três ideias. Diferencie evento observado, alerta e incidente tratado.
+Classifique por impacto, alcance, confiança e urgência.
+Verifique a melhoria com evidência comparável.
+
+Agora, o teste relâmpago. Depois de ajustar uma regra, caem os alertas. Como saber se houve melhoria?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Confira se as ocorrências relevantes continuam sendo detectadas com a cobertura esperada. Meça a redução de ruído e compare evidências antes e depois.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

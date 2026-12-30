@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre mITRE Attack e a descrição de comportamentos.
+
+O Burrão pergunta. Tática, técnica e procedimento são três palavras para o mesmo acontecimento?
+
+Máitre Attack é uma base de conhecimento que organiza comportamentos observados de adversários. Ela ajuda a padronizar registros de inteligência, comparar incidentes e avaliar a cobertura das defesas. Usa matrizes para ambientes como organizações, dispositivos móveis e sistemas de controle industrial.
+Uma tática descreve o objetivo imediato. Na matriz corporativa, descoberta é uma tática. Ela agrupa comportamentos cujo objetivo é obter informações sobre o ambiente. Uma técnica descreve uma forma de buscar o objetivo, como descobrir contas. Uma subtécnica delimita uma variação mais específica, como a descoberta de contas de domínio.
+Um procedimento descreve como um comportamento apareceu num caso concreto. É possível que um único relato reúna mais de uma técnica. Ao mapear uma observação, mantenha a evidência que sustenta a classificação. Um log genérico pode justificar investigação sem permitir atribuição segura a uma técnica específica.
+As táticas aparecem lado a lado na matriz para facilitar a consulta. Em um incidente, comportamentos podem se repetir e aparecer em ordens variadas. Uma técnica também pode servir a mais de um objetivo tático.
+
+Uma pessoa quer localizar um livro. Esse é o objetivo. Consultar um catálogo é uma forma de procurá-lo. A descrição de como ela consultou o catálogo numa biblioteca específica documenta a execução daquele caso.
+
+Um banco fictício investiga um alerta produzido por gravações sintéticas do ambiente. Os registros indicam uma consulta incomum a contas de domínio. A equipe usa a matriz para discutir se há evidência de descoberta de contas, guarda os trechos de log e registra que a identidade do autor ainda é desconhecida. Depois, usa a classificação para revisar se os alertas desse comportamento chegam completos aos analistas.
+
+Um código da matriz organiza uma hipótese de comportamento. A atribuição a um grupo específico exige evidências adicionais e avaliação de confiança.
+
+Guarde três ideias. Tática descreve o objetivo.
+Técnica e subtécnica classificam o comportamento.
+Procedimento descreve uma execução observada.
+
+Agora, o teste relâmpago. Uma investigação registrou em detalhe como um comportamento apareceu em um caso. Qual termo descreve esse nível de informação?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Procedimento. O relato documenta uma execução específica que pode ser associada a uma ou mais técnicas com base nas evidências disponíveis.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

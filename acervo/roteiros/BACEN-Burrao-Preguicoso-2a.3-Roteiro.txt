@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre inteligência de ameaças, indicadores de comprometimento e contexto.
+
+O Burrão pergunta. Recebi um endereço suspeito de uma fonte conhecida. Isso já comprova um incidente aqui?
+
+cê tê i significa Cyber Threat Intelligence, ou inteligência de ameaças cibernéticas. A equipe coleta dados, avalia fontes, cruza observações e comunica uma conclusão que apoia alguma decisão. Uma lista isolada de sinais ganha valor quando se sabe de onde veio, a que período se refere e em que ambiente pode ser relevante.
+Um i o cê, indicador de comprometimento, é um sinal observável associado a uma atividade potencialmente maliciosa. Pode ser um domínio, um endereço de rede ou a impressão digital de um arquivo. O mesmo endereço pode ser compartilhado por serviços legítimos, e a associação pode mudar com o tempo. Por isso, examine a data, o tipo de fonte, o grau de confiança e se a observação interna coincide com as circunstâncias do aviso.
+Uma equipe pode procurar correspondências em seus registros, verificar o serviço que gerou o evento e buscar sinais independentes em outras fontes. O resultado pode justificar monitoramento, investigação ou uma medida restritiva avaliada com a operação. Defina como reavaliar ou expirar indicadores para evitar que uma lista velha continue gerando decisões depois que o contexto mudou.
+
+Um aviso sobre uma placa de carro é uma pista. Horário, lugar e descrição ajudam a decidir se a observação vale uma investigação. Se a associação perdeu validade, insistir no aviso só gera ocorrências artificiais.
+
+Uma fonte setorial avisa um banco fictício sobre um domínio associado a fraude. A equipe registra a data, confere o que seus sistemas observaram e descobre que a única correspondência veio de um serviço interno de análise controlada. A ocorrência perde urgência, mas o domínio continua em observação até o prazo definido para reavaliação.
+
+Uma correspondência abre uma hipótese. A confirmação de comprometimento depende da investigação do ativo e do conjunto de evidências.
+
+Guarde três ideias. Inteligência relaciona fonte, contexto e decisão.
+Um indicador tem validade e grau de confiança.
+Corrobore o sinal com evidências internas.
+
+Agora, o teste relâmpago. Um endereço citado num aviso antigo aparece em registros recentes. Que dados você checaria antes de orientar o bloqueio?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Confira a validade do aviso, a confiança na fonte, o ativo envolvido, o motivo do contato e outros sinais locais. Avalie o impacto operacional da medida.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

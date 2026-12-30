@@ -1,0 +1,27 @@
+Fala, meu caro Burrão! No capítulo anterior, aprendemos a diferença entre ameaça, vulnerabilidade e risco. Hoje vamos entender quatro conceitos muito importantes para a prova de segurança cibernética do BACEN: risco inerente, risco residual, apetite e tolerância a risco.
+
+Imagine a porta da sua casa. Antes de considerar qualquer fechadura ou outro controle, existe um risco de entrada indevida. Esse é o risco inerente. É a exposição avaliada sem levar em conta as medidas que poderiam reduzir a probabilidade ou o impacto do evento.
+
+Agora considere uma boa fechadura. A possibilidade de invasão diminuiu, mas não necessariamente desapareceu. O risco que permanece depois de considerar as medidas de tratamento é o risco residual.
+
+Vamos levar essa ideia para um banco fictício. O banco tem um serviço de acesso digital e está preocupado com o uso indevido de credenciais. Sem considerar os controles, o risco é avaliado como alto.
+
+A instituição implementa autenticação multifator, limita tentativas de acesso e monitora atividades suspeitas. Depois de testar a efetividade dessas medidas, avalia o risco restante como moderado.
+
+Ótimo, o risco diminuiu. Mas calma, Burrão! Se a política da instituição aceita apenas risco baixo para esse cenário, o risco moderado ainda está acima do critério de aceitação. Não basta instalar uma ferramenta. É preciso avaliar o resultado e, quando necessário, propor tratamento adicional.
+
+Agora vem o apetite a risco. É a quantidade e os tipos de risco que a organização se dispõe a assumir para alcançar seus objetivos. Pense nele como uma orientação ampla e estratégica.
+
+Já a tolerância expressa os limites aceitáveis de variação em relação a um objetivo específico.
+
+Imagine outro objetivo daquele mesmo banco. A direção tem baixo apetite para indisponibilidade do serviço de login. Estabelece uma meta de até dez minutos de interrupção por mês. Admite uma tolerância de cinco minutos adicionais. Assim, o limite ilustrativo é de quinze minutos mensais.
+
+Esses números são apenas um exemplo, não uma exigência do BACEN. Cada organização define seus critérios e sua metodologia. Não existe uma fórmula universal para calcular todo risco.
+
+Agora o teste-relâmpago. Um banco instalou autenticação multifator, mas o risco residual continua acima do limite aceito. O banco deve considerar o risco automaticamente aceitável só porque instalou esse controle? Pense um pouco.
+
+Não! O risco remanescente precisa ser avaliado e tratado conforme a política da instituição.
+
+Guarde três coisas. Inerente, sem considerar os controles. Residual, depois de considerar os controles. E risco residual não é automaticamente risco aceito.
+
+Pronto, Burrão. No próximo capítulo, vamos aprender como avaliar riscos, usando contexto, probabilidade, impacto e matrizes.

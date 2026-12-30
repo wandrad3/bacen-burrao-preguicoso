@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre correção, controles temporários e validação da remediação.
+
+O Burrão pergunta. A equipe bloqueou o acesso externo ao serviço. Posso fechar a vulnerabilidade?
+
+Corrigir é eliminar a condição vulnerável no ativo. Isso pode exigir instalar uma atualização do fornecedor ou remover uma configuração insegura. Planeje a mudança com responsável, critérios de sucesso, janela e opção de retorno. Se for urgente, use o fluxo previsto para mudanças emergenciais.
+Mitigar é reduzir probabilidade ou impacto enquanto a condição persiste. Restringir o acesso ou desligar temporariamente uma função pode ser apropriado. Documente o alcance da medida, o prazo, quem acompanha e o risco que permanece. Uma medida provisória precisa de um destino claro, como remoção após a correção ou avaliação formal para virar permanente.
+Verificar a remediação é reunir evidências depois da mudança. Confirme o pacote ou a configuração que ficou em uso, verifique se o achado desapareceu em uma checagem compatível com a original e teste o funcionamento do serviço. A atualização pode depender de reinício. Se parte do ambiente ficou fora da checagem, mantenha a pendência explícita.
+
+Interditar a passagem por uma escada com degrau solto protege as pessoas enquanto o conserto espera. Trocar o degrau elimina o defeito. A vistoria posterior confirma que a escada pode voltar a ser usada.
+
+Um banco fictício identifica uma falha num serviço de atendimento. A atualização só pode entrar na próxima janela. A equipe restringe o acesso, comprova a nova regra e deixa registrada a exposição que ainda existe na rede interna. Na janela, atualiza a aplicação e confirma a versão efetivamente em execução. Uma nova checagem e um teste de atendimento sustentam a baixa do chamado.
+
+Um chamado que diz “atualização distribuída” registra envio. O fechamento exige evidência da condição no ativo e da cobertura da verificação. Um servidor desligado no momento da checagem continua sem resultado.
+
+Guarde três ideias. Atualização ou ajuste pode eliminar a falha.
+Mitigação reduz a exposição enquanto a falha persiste.
+Fechamento exige evidência e tratamento das pendências.
+
+Agora, o teste relâmpago. A regra de rede bloqueou o acesso de fora, mas o pacote vulnerável continua instalado. Qual é a situação?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Há mitigação da exposição externa. O registro da falha continua aberto para correção ou decisão formal sobre o risco que permanece, com responsável e prazo.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

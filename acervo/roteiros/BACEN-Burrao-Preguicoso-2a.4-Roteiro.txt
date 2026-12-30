@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre simulação controlada e validação de controles.
+
+O Burrão pergunta. Se o controle existe na documentação, o que o exercício ainda precisa mostrar?
+
+Uma simulação controlada verifica como as defesas reagem a um cenário definido. Comece pela pergunta que quer responder. Por exemplo, determine se um evento simulado produz registro, alerta e escalonamento no período combinado. Exercícios com dados sintéticos ajudam a isolar a avaliação e a proteger as operações.
+A autorização registra quais ambientes são permitidos, a janela, os participantes, as ações aprovadas, contatos de emergência e a condição de parada. Planeje como registrar o evento, preservar a evidência e encaminhar um incidente real descoberto durante o exercício. Interrompa diante de efeito inesperado que ultrapasse os limites.
+Avalie cada etapa do controle. Prevenção exige evidência de que um bloqueio previsto ocorreu. Detecção exige evidência de observação e alerta quando esperado. Resposta exige evidência de triagem, comunicação ou outra ação prevista. Guarde registros com horário, compare com a referência do cenário e identifique o que faltou. Depois de ajustar o controle, repita a verificação nas mesmas condições para comparar resultados.
+
+Em um teste de alarme de incêndio, o prédio escolhe onde e quando testar. Depois confere se o sensor apareceu no painel, se o aviso chegou e se o responsável tomou a ação planejada. Uma única luz acesa no painel conta apenas parte da história.
+
+Um banco fictício injeta um evento sintético em um ambiente isolado para avaliar o fluxo de alertas. O evento aparece na coleta, o painel destaca o caso e a equipe consegue localizar o serviço afetado. O escalonamento, porém, chega depois do prazo acordado. A evidência permite ajustar a passagem de turno e programar uma nova avaliação.
+
+O sucesso da coleta comprova uma etapa. A capacidade de detecção e a prontidão da equipe precisam das suas próprias evidências. Um resultado favorável se aplica às condições exercitadas.
+
+Guarde três ideias. Defina objetivo, escopo autorizado e condição de parada.
+Meça prevenção, detecção e resposta conforme o cenário.
+Registre a lacuna e verifique a melhoria após o ajuste.
+
+Agora, o teste relâmpago. O evento sintético foi coletado, mas a regra prevista não gerou alerta. Qual conclusão cabe sobre o exercício?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. A coleta foi comprovada. Investigue por que a detecção esperada falhou e repita a avaliação depois do ajuste, mantendo a evidência da primeira rodada.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

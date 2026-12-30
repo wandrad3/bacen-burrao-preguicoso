@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, você vai aprender sobre investigação e preservação de evidências.
+
+O Burrão pergunta. Se eu tenho uma imagem do painel, já posso reconstruir o que aconteceu?
+
+Uma investigação procura responder o que ocorreu, quando, em quais ativos e com que consequência. Registre o chamado, a hipótese inicial, o serviço afetado e as fontes que podem esclarecer o caso. Compare registros de identidade, aplicação, rede e endpoint. Horários de fuso diferente precisam ser comparados com uma referência comum. Guarde também os valores originais.
+Preservar evidências significa manter os registros disponíveis, íntegros e acessíveis somente a pessoas autorizadas. Registre origem, responsável, data da coleta, forma de aquisição e onde a evidência ficou guardada. Quando possível, proteja a cópia preservada contra alteração e trabalhe com uma cópia de análise. Um resumo criptográfico ajuda a conferir se o conteúdo preservado mudou.
+A cadeia de custódia documenta posse, transferência e acesso à evidência. Ela permite explicar de onde veio o material e quem o tratou. A equipe também precisa documentar as suas ações no ambiente, porque uma intervenção pode mudar o estado observado. Se houver urgência para conter um dano, alinhe a ordem das ações com a coordenação e anote o que ficou indisponível.
+
+Para descobrir por que uma entrega chegou incompleta, você reúne o comprovante original, a lista de itens e o registro da portaria. Copiar só a parte que parece estranha pode apagar informações importantes sobre data, origem e contexto.
+
+Um banco fictício recebe uma denúncia de transação não reconhecida. A equipe preserva o log de autenticação, os registros da movimentação autorizados para a investigação e as informações do atendimento. Relaciona os horários pelo fuso e registra como analisou cada conjunto. Separa os fatos confirmados das hipóteses sobre autoria e inicia a avaliação do impacto.
+
+Uma captura de tela pode servir como evidência auxiliar. A origem do registro, os metadados e o histórico de aquisição sustentam verificações posteriores e a reconstrução da linha do tempo.
+
+Guarde três ideias. Preserve origem, horário e integridade.
+Guarde a sequência de posse e manuseio.
+Diferencie evidência, conclusão e hipótese.
+
+Agora, o teste relâmpago. Dois registros mostram horários diferentes para ações relacionadas. Que primeiro passo ajuda a avaliar a sequência?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Verifique fusos e sincronização dos relógios. Normalize a linha do tempo para uma referência comum preservando os carimbos originais.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.
