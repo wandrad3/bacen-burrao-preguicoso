@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: GitHub Enterprise, revisão e proteção do pipeline.
+
+O Burrão pergunta. Se duas pessoas aprovaram o código, já posso promover o pacote para produção?
+
+O GitHub Enterprise tem duas modalidades. A Cloud é hospedada pelo GitHub. A Server é instalada e operada pela organização. Em ambos os casos, confira a documentação da edição para saber quais recursos estão disponíveis. Um pull request é uma proposta de mudança que reúne discussão, revisão e verificações antes da incorporação ao ramo principal.
+Regras de proteção do branch, ou ramo do repositório, podem exigir aprovações e resultados de verificações específicas antes da fusão. Por exemplo, um ramo de produção pode depender do resultado da análise de segurança e de um conjunto de testes. Defina quem pode aprovar alterações críticas e como uma exceção será autorizada e registrada.
+O pipeline de integração e entrega contínuas, ou cê i, cê dê, executa etapas como verificação, build e promoção. Limite as permissões da automação ao necessário em cada etapa. Restrinja segredos ao ambiente autorizado e mantenha aprovação para a promoção sensível. Vincule o artefato, como um pacote ou uma imagem, ao commit e ao build que o geraram. Uma atestação pode fornecer evidência verificável da procedência. O controle de implantação pode exigir que a procedência corresponda ao repositório e ao processo aprovados.
+
+A aprovação de uma receita e a etiqueta de um lote resolvem perguntas diferentes. A primeira diz qual receita foi revisada. A segunda ajuda a confirmar qual lote foi produzido sob o processo aprovado antes de chegar ao cliente.
+
+Um banco fictício exige revisão e verificações para incorporar mudanças no ramo principal. O build autorizado produz um pacote com registro de origem. Na promoção, a equipe confere se aquele pacote corresponde ao commit aprovado e se a mudança teve a autorização operacional necessária. As permissões de produção ficam restritas à etapa que realiza a promoção.
+
+A proteção do ramo controla a entrada de alterações. A proteção da entrega controla o que pode ser promovido e por quem. A evidência do commit revisado precisa acompanhar o artefato entregue.
+
+Guarde três ideias. Revisões e verificações sustentam a decisão de integrar.
+A automação usa permissões compatíveis com cada etapa.
+Origem do build e autorização de promoção sustentam a entrega.
+
+Agora, o teste relâmpago. O commit foi aprovado, mas a equipe recebeu um pacote sem origem verificável. Que evidência está faltando?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Falta provar que o pacote corresponde ao build autorizado para o commit aprovado. Confirme a procedência e a política de promoção antes de liberar.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

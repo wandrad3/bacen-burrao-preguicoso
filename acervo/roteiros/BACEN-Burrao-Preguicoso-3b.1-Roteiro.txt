@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: Côud quiu éle e análise de código no GitHub.
+
+O Burrão pergunta. O GitHub encontrou um alerta no meu código. Onde o Côud quiu éle entra nessa história?
+
+Côud quiu éle é um mecanismo de análise que representa o código em uma base consultável. O processo gera uma base para a linguagem analisada e executa consultas que descrevem padrões de interesse. O resultado pode indicar um caminho de dados ou uma construção que a equipe deve examinar. É uma forma de sásti, teste estático de segurança de aplicações.
+Code scanning, ou análise de código no GitHub, é a funcionalidade que recebe e apresenta alertas no repositório e nas propostas de mudança, chamadas de pull requests. O Côud quiu éle pode gerar esses resultados. Outras ferramentas compatíveis também podem enviar suas descobertas. Uma equipe pode configurar as verificações para rodar nos eventos previstos na política do repositório.
+A análise depende do suporte à linguagem e ao framework, das consultas selecionadas e do código efetivamente incluído na base. Em projetos que usam compilação, o modo de extração e a configuração de build podem afetar a cobertura. Confira o registro da execução e a evidência do alerta, inclusive antes de fechar um caso considerado falso positivo. Depois de corrigir, verifique novamente o código e guarde a decisão.
+
+Numa biblioteca, o catálogo representa os livros. Uma busca encontra os títulos que correspondem aos critérios. Uma lista vazia pode refletir a busca escolhida ou indicar que parte do acervo ficou fora do cadastro.
+
+Num banco fictício, o Côud quiu éle aponta num pull request um fluxo que merece avaliação. A equipe examina o trecho e as validações ao redor, confirma a causa e ajusta o controle. Na nova execução, confere se o alerta desapareceu e se o teste de autorização continua passando. O histórico da proposta guarda a evidência e a decisão de quem revisou.
+
+A base representa o código analisado. A consulta procura condições nessa representação. O painel de code scanning organiza os resultados e encaminha os alertas ao fluxo de revisão.
+
+Guarde três ideias. O Côud quiu éle gera uma base e aplica consultas.
+Code scanning é a funcionalidade que apresenta os alertas.
+Verifique cobertura, contexto e evidência antes de concluir.
+
+Agora, o teste relâmpago. A execução terminou sem alertas, mas a linguagem de um módulo está fora do escopo configurado. O que se pode concluir?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. O módulo ficou sem cobertura nessa execução. A equipe precisa verificar a linguagem com uma técnica adequada e registrar a lacuna.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

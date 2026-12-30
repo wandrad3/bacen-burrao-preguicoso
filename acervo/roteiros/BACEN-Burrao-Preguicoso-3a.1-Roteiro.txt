@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: Ciclo seguro de desenvolvimento e modelagem de ameaças.
+
+O Burrão pergunta. Professor, dá para deixar a segurança com a equipe que testa o sistema no fim?
+
+Dév Séc Óps integra segurança ao trabalho de desenvolvimento e operações. Na definição do produto, isso inclui requisitos para proteger os dados e limitar acessos. No desenho, a equipe decide onde aplicar esses requisitos. Na construção, revisa o código e verifica dependências. Na entrega e na operação, controla mudanças, acompanha eventos e trata falhas encontradas depois da publicação.
+Modelagem de ameaças, ou threat modeling, é uma análise estruturada do que precisa ser protegido e do que pode dar errado. Represente o serviço, os dados e os pontos onde eles passam entre ambientes com níveis de confiança diferentes. Esse ponto é uma fronteira de confiança. Use o desenho para levantar cenários, escolher controles e definir como verificar se cada decisão funciona.
+O Nísti organiza seu Framework de Desenvolvimento Seguro de Software, ou ésse ésse dê éfe, em quatro grupos: preparar a organização, proteger o software, produzir software seguro e responder a vulnerabilidades. Essas práticas podem ser incorporadas ao ciclo existente. Uma mudança no desenho, no uso dos dados ou no acesso pode justificar rever a análise. Registre quem responde por cada medida e qual evidência será produzida.
+
+Num projeto de agência, portas, cofres e áreas de circulação são planejados na planta. A vistoria final confirma se foram instalados como previsto. Mudar a planta depois de descobrir que uma sala ficou aberta ao público pode exigir mais trabalho do que discutir o acesso no desenho.
+
+Um banco fictício desenha um portal de recebimento de comprovantes. A equipe mapeia quem envia e quem pode abrir o documento. Define que o servidor deve autorizar a leitura para cada cliente, registra o requisito e cria um teste funcional com contas sintéticas de titulares diferentes. Depois da entrega, acompanha registros de acesso e encaminha resultados inesperados aos responsáveis.
+
+A modelagem produz hipóteses, requisitos e decisões. A revisão e os testes produzem evidências sobre a implementação. As atividades se complementam e podem ser refeitas quando o serviço muda.
+
+Guarde três ideias. Segurança acompanha desenho, implementação, entrega e operação.
+A fronteira de confiança ajuda a localizar onde decidir e verificar acessos.
+Transforme cada decisão em requisito, responsável e evidência.
+
+Agora, o teste relâmpago. O portal ganhou uma integração que envia comprovantes a um parceiro. Que atividade deve ser retomada antes de liberar a mudança?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Atualize a modelagem com o novo fluxo e a fronteira de confiança. Revise quais dados saem, quem pode recebê-los, quais controles se aplicam e como verificá-los.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

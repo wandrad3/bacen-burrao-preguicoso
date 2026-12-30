@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: Governança de i a, supervisão e avaliação contínua.
+
+O Burrão pergunta. Se o piloto foi aprovado, por que a equipe ainda precisa acompanhar o modelo?
+
+O ei ai, erre ême éfe, Framework de Gestão de Riscos de i a do Nísti, organiza a gestão em quatro funções. Govern, governar, define responsabilidades, políticas, critérios e supervisão. Ela atravessa as demais funções e ajuda a decidir quem pode aceitar riscos, quais usos são permitidos e como comunicar problemas.
+Map, mapear, descreve contexto, finalidade, usuários, dados, dependências e impactos possíveis. Uma ferramenta que apenas sugere texto tem um contexto diferente de um sistema que decide uma operação. Measure, medir, avalia os riscos com evidências, como testes de qualidade em casos representativos, checagens de privacidade e análise de incidentes. Defina o que será observado e quais limitações ficaram na medição.
+Manage, gerenciar, prioriza e trata riscos, decide sobre o uso e acompanha os efeitos dos controles. Pode incluir restringir uma função, devolver decisões ao fluxo manual ou suspender uma versão. Registre responsáveis, critérios de aprovação e condições de reavaliação. Mudanças nos dados, no modelo ou na finalidade podem exigir outra avaliação. As funções se combinam conforme o contexto.
+
+Uma equipe de transporte define quem autoriza novas rotas, estuda o trajeto, mede a pontualidade e ajusta a operação. Quando o trajeto muda, os resultados do primeiro teste ajudam, mas é preciso observar o que mudou.
+
+Um banco fictício quer usar i a para sugerir respostas de atendimento. Define que um atendente confirma toda orientação. Mapeia quais dados podem entrar na ferramenta. Mede a frequência de respostas incompatíveis com manuais aprovados em uma amostra representativa. Define um limite interno que leva a operação de volta ao fluxo manual e registra quem pode decidir o retorno. O controle é reavaliado quando a versão do modelo muda.
+
+Medir produz evidência sobre o risco. Gerenciar usa essa evidência para decidir e acompanhar o tratamento. A política de governança define quem toma a decisão e como ela fica registrada.
+
+Guarde três ideias. Govern define responsabilidades e critérios.
+Map delimita o contexto. Measure reúne evidência.
+Manage prioriza a resposta e acompanha o risco.
+
+Agora, o teste relâmpago. Após medir que o modelo passou do limite interno de erros, o banco suspendeu seu uso. Quais funções aparecem nesse trecho?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Measure sustenta a constatação do desvio. Manage corresponde à decisão de suspender o uso e acompanhar o tratamento, conforme a autoridade definida em Govern.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

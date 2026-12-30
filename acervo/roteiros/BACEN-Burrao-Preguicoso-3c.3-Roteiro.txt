@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: Ameaças específicas a sistemas de inteligência artificial.
+
+O Burrão pergunta. Se um modelo começou a errar, como saber por onde investigar?
+
+O Nísti distingue ameaças à i a preditiva, que estima resultados como classes ou valores, e à i a generativa, que produz conteúdo. A análise começa pela etapa em que o comportamento mudou. Observe dados, treinamento, componentes adquiridos, versão implantada e uso em produção. Uma falha também pode decorrer de dados que mudaram naturalmente, problemas de qualidade ou configuração.
+Envenenamento, ou poisoning, é a alteração intencional de dados ou do modelo para influenciar o comportamento aprendido. Controles úteis incluem procedência e versionamento dos dados e dos modelos, checagem de integridade e validação independente antes da promoção. Evasão, ou evasion, afeta a decisão durante a inferência, quando um modelo treinado recebe entradas e emite resultados. Observe desempenho em situações representativas, acompanhe desvios e encaminhe casos de alto impacto a um fluxo de revisão.
+Ataques à privacidade têm como objetivo obter informação indevida sobre dados ou sobre o sistema. Restrinja acesso, reduza a exposição de dados e acompanhe sinais de uso anormal. Em sistemas generativos, conteúdo externo não confiável e componentes de terceiros acrescentam riscos. Controle a procedência das dependências e dê ao assistente apenas o acesso necessário à função aprovada.
+
+Um formulário pode induzir decisões erradas porque sua versão original foi alterada, porque recebeu entradas fora das condições esperadas ou porque divulga dados além dos necessários. O ponto da falha indica que evidência procurar.
+
+Um banco fictício nota que um classificador de encaminhamento perdeu qualidade após atualização. A equipe preserva as versões, compara o conjunto de avaliação com as métricas anteriores e examina a origem dos dados e do modelo. Enquanto investiga a causa, revisa manualmente os casos sensíveis. A decisão de retornar ao fluxo anterior usa evidências de impacto e a autorização prevista.
+
+Envenenamento altera dados ou componentes que influenciam o aprendizado ou o modelo. Evasão muda o comportamento na inferência. Mudanças na métrica de qualidade são pistas para investigar a etapa afetada.
+
+Guarde três ideias. Envenenamento afeta dados ou modelos.
+Evasão busca influenciar a decisão na inferência.
+Evidência de origem, versões e testes ajuda a distinguir ameaça de falha operacional.
+
+Agora, o teste relâmpago. Foi confirmada uma alteração intencional no conjunto usado para treinar o classificador. Como classificar a ameaça?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Envenenamento de dados. A evidência aponta para o conjunto de treinamento e orienta a verificação de procedência, versões e aprovações.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

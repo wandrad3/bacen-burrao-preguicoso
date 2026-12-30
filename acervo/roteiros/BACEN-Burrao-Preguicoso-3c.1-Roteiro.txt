@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: i a generativa, proteção de dados e validação de saídas.
+
+O Burrão pergunta. Se o assistente responde com segurança e cita um documento, posso usar aquilo como decisão?
+
+A i a generativa produz conteúdo, como texto e imagens, a partir de dados de entrada e padrões aprendidos. Um éle éle ême, ou modelo de linguagem de grande porte, pode apresentar uma afirmação errada com aparência convincente. O Nísti chama esse risco de confabulação. Para decisões relevantes, verifique a resposta contra a fonte e peça revisão de quem tem competência para decidir.
+Injeção de instruções, ou prompt injection, ocorre quando conteúdo da entrada tenta alterar o comportamento esperado do sistema. Pode vir de uma mensagem direta ou de um conteúdo externo que o assistente consulta. Trate documentos externos como dados. Controle permissões e ações na aplicação que envolve o modelo, limite as ferramentas disponíveis e exija confirmação para ações sensíveis.
+A proteção da informação começa antes do envio. Classifique o dado, confirme se o uso é autorizado, reduza a informação ao mínimo necessário e avalie acesso, retenção e uso pelo provedor. Se o assistente consulta acervos internos, verifique o acesso do usuário antes de recuperar cada documento. Depois da geração, valide formato, conteúdo e permissões antes de usar a saída em outro sistema.
+
+Um estagiário pode preparar um resumo útil, interpretar mal uma anotação ou misturar documentos. O responsável decide quais pastas ficam acessíveis e confere os trechos citados antes de encaminhar o resumo.
+
+Um banco fictício testa um assistente para resumir manuais internos. A equipe usa documentos autorizados, separa os acessos por perfil e evita enviar dados de clientes. Quando a ferramenta menciona um prazo inexistente, a pessoa revisora consulta a versão aprovada e registra a falha. O assistente entrega um rascunho. A área responsável decide se a orientação pode ser usada.
+
+Um texto plausível indica fluência. Evidência da fonte, validação da saída e autorização da ação sustentam a confiança necessária para usar a resposta.
+
+Guarde três ideias. Confira afirmações importantes nas fontes.
+Restrinja dados, documentos e ferramentas conforme o acesso.
+Valide a saída antes de deixar que ela produza efeitos.
+
+Agora, o teste relâmpago. O assistente deve resumir um manual interno. Em que etapa o sistema deve verificar se o usuário pode ler cada documento?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Antes de entregar o documento ao modelo. A aplicação aplica as permissões do usuário na recuperação e ainda verifica se a resposta pode expor informação indevida.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

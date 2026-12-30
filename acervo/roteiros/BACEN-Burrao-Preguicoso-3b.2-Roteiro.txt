@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: SonarQube, vulnerabilidades, hotspots e critérios de qualidade.
+
+O Burrão pergunta. A análise marcou um trecho sensível. Isso já quer dizer que o código tem uma falha confirmada?
+
+O SonarQube Server analisa código por meio de regras. O perfil de qualidade define quais regras são aplicadas a cada linguagem. O quality gate define condições para avaliar o resultado da análise, como critérios para o código novo. O pipeline pode usar o status do gate para decidir se uma mudança está apta a seguir, de acordo com a integração configurada.
+Na classificação que inclui Security Hotspots, um hotspot aponta código sensível que precisa de revisão. A equipe consulta o contexto e decide se o uso é seguro ou se precisa de correção. Já uma vulnerabilidade é um achado em que a regra aponta um problema de segurança. A equipe ainda verifica a evidência e a aplicabilidade antes de tomar a decisão. Um gate aprovado indica cumprimento das condições escolhidas sobre a parte analisada.
+A documentação do SonarQube Server 2026.6 registra a descontinuação gradual de hotspots. Ela orienta migrar achados existentes e indica que regras antes associadas a hotspots passam a gerar vulnerabilidades no modo Standard Experience ou issues de segurança no modo ême quê erre, voltado à avaliação de múltiplas qualidades do software. Em questões de prova, use a versão indicada e a classificação que o enunciado adota.
+
+Um relatório de vistoria pode pedir que o técnico confira um componente e também registrar um defeito já apontado. A ordem de serviço encaminha cada caso conforme as evidências e as regras da empresa.
+
+Num banco fictício, a equipe recebe um hotspot numa instalação anterior que ainda usa essa classificação. O trecho envolve um controle de segurança cuja necessidade depende do contexto. O revisor confirma como ele é usado e documenta a decisão. Outra regra sinaliza uma vulnerabilidade no código novo. A equipe trata o achado e verifica o resultado antes da entrega.
+
+Perfil de qualidade seleciona regras de análise. Gate aplica condições ao resultado. Um gate aprovado permite afirmar que os critérios configurados foram atendidos naquele exame.
+
+Guarde três ideias. Regras produzem achados. O gate avalia condições.
+Na classificação anterior, hotspot pede revisão em contexto.
+Confira edição, modo de análise, escopo e evidência.
+
+Agora, o teste relâmpago. Qual configuração define se um conjunto de resultados é aceitável para a etapa de integração?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. O quality gate define as condições de aceite. O perfil indica quais regras geram os resultados analisados.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

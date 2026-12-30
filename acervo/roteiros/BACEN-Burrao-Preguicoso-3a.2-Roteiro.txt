@@ -1,0 +1,25 @@
+Hoje, com o Burrão Preguiçoso, o tema é: ouáspi e riscos de aplicações e a pê ís.
+
+O Burrão pergunta. Se o cliente já entrou com senha, posso liberar tudo que aparece na tela dele?
+
+A ouáspi, Open Worldwide Application Security Project, mantém listas de riscos para aplicações web e para a pê ís, interfaces de programação de aplicações. O Top Ten Web de 2025 inclui controle de acesso falho na categoria A01. A lista específica de a pê ís, de 2023, separa problemas que parecem iguais quando se olha apenas para a tela.
+Autenticar é verificar a identidade. Autorizar é decidir o que essa identidade pode fazer. A categoria API1 trata da autorização sobre o objeto, como um documento ou uma conta. A API3 trata do acesso a propriedades do objeto, como campos que uma pessoa pode ver ou modificar. A API5 trata do acesso à função, como o direito de aprovar um cadastro. O serviço deve aplicar essas decisões no servidor, considerando a identidade, a ação e o recurso.
+Outros riscos pedem outros controles. Limites por operação e por cliente ajudam a controlar consumo excessivo de recursos, tema da API4. Separar dados de comandos por mecanismos como consultas parametrizadas é uma defesa contra injeção. Depois da correção, use casos funcionais de permissão e negação para verificar se a regra cobre as operações previstas.
+
+Um crachá identifica quem entrou no prédio. A permissão para abrir um armário depende de qual armário é, de quais gavetas precisam ser lidas e de que ação a pessoa pretende realizar.
+
+Um banco fictício oferece consulta de propostas. O correntista pode ler a sua proposta e o valor solicitado. A equipe de análise pode consultar campos internos e executar a função de aprovação. O portal esconde botões conforme o perfil, e a interface de programação checa as regras no servidor a cada operação. O teste funcional confirma que os dados aparecem para os perfis previstos e que os demais pedidos são recusados.
+
+Esconder um botão melhora a interface. A decisão de segurança precisa ser verificada no serviço responsável pelos dados, inclusive quando a interface muda.
+
+Guarde três ideias. Autenticação identifica. Autorização decide o acesso.
+Objeto, campo e função são escopos diferentes.
+Verifique cenários permitidos e recusados depois da correção.
+
+Agora, o teste relâmpago. Uma analista pode abrir um cadastro, mas só a supervisora pode aprová-lo. Que nível de autorização decide quem executa a aprovação?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. Autorização de função. O acesso ao cadastro resolve a permissão sobre o objeto. A ação de aprovar exige uma regra própria.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.
