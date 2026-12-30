@@ -1,0 +1,92 @@
+name: Publicar acervo no GitHub Pages
+
+on:
+  push:
+    branches: [acervo-bloco-3]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-acervo
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Conferir e empacotar o acervo
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Obter código e arquivos do acervo
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validar o índice e preparar o site
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+
+          root = Path.cwd().resolve()
+          index = (root / "dados.js").read_text(encoding="utf-8")
+          prefix = "window.BACEN = "
+          if not index.startswith(prefix):
+              raise SystemExit("Formato de dados.js não reconhecido")
+          acervo = json.loads(index[len(prefix):].strip().removesuffix(";"))
+          chapters = acervo["capitulos"]
+          assessments = acervo["simulados"]
+          if not chapters or not assessments:
+              raise SystemExit("O índice deve conter capítulos e simulados")
+          ids = {chapter["id"] for chapter in chapters}
+          if len(ids) != len(chapters):
+              raise SystemExit("Identificadores de capítulos duplicados")
+
+          def require_file(path):
+              candidate = (root / path).resolve()
+              if not candidate.is_relative_to(root / "acervo") or not candidate.is_file():
+                  raise SystemExit(f"Arquivo do índice ausente ou fora de acervo/: {path}")
+              if candidate.stat().st_size == 0:
+                  raise SystemExit(f"Arquivo vazio: {path}")
+
+          for chapter in chapters:
+              for path in [chapter["pdf"], chapter["roteiro"], *chapter["paginas"]]:
+                  require_file(path)
+              if not chapter["paginas"]:
+                  raise SystemExit(f"Capítulo sem páginas: {chapter['id']}")
+              for key in ("audio", "audio_original", "fonte"):
+                  if chapter.get(key):
+                      require_file(chapter[key])
+          for assessment in assessments:
+              for path in assessment["arquivos"].values():
+                  require_file(path)
+              if not assessment["questoes"] or not assessment["discursiva"]["criterios"]:
+                  raise SystemExit(f"Simulado incompleto: {assessment['id']}")
+              if any(question["capitulo"] not in ids for question in assessment["questoes"]):
+                  raise SystemExit(f"Questão ligada a capítulo ausente: {assessment['id']}")
+          print(f"{len(chapters)} capítulos e {len(assessments)} simulados conferidos.")
+          PY
+          mkdir _site
+          cp -a index.html app.js estilo.css dados.js acervo assets .nojekyll _site/
+      - name: Configurar o GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Enviar arquivos para implantação
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Publicar o acervo
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Implantar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
