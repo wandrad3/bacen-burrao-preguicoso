@@ -1,0 +1,11 @@
+Uma área recebe orçamento limitado para melhorar segurança. Há três propostas: uma ferramenta de monitoramento ampla, reforço de acesso e modernização de backups. O fornecedor mais convincente nem sempre atende ao risco de maior consequência.
+
+Comece pelos requisitos: ativos e processos críticos, ameaças, problemas constatados, capacidade operacional, integração, desempenho, disponibilidade, proteção de dados, auditoria e restrições contratuais. Converta requisitos em critérios testáveis. Uma solução pode cumprir o objetivo técnico e ser inviável pela dependência de pessoal especializado ou incompatibilidade com o ambiente.
+
+Avalie custo total de propriedade, incluindo aquisição, licenças, integração, operação, capacitação, suporte, atualização, saída e substituição. Compare benefício por redução de risco e cobertura efetiva, não pelo volume bruto de funcionalidades. Uma matriz ponderada pode apoiar a decisão, mas os pesos devem ser justificados e requisitos obrigatórios não podem ser compensados por atrativos irrelevantes.
+
+Em uma prova de conceito controlada, teste cenários críticos, integração e falhas. A proposta vencedora deve ter responsabilidades, plano de implantação, métricas e tratamento do risco residual. Verifique ainda dependência de fornecedor, disponibilidade de dados para migração e condições de encerramento contratual.
+
+A priorização não termina com a compra. O resultado esperado precisa ser reavaliado após implantação. Se a solução não reduzir o risco relevante, o investimento exige revisão.
+
+Uma ferramenta sem equipe para operá-la pode oferecer pouco resultado, mesmo com muitos recursos. Um bom investimento liga problema constatado, requisito, critério de escolha e evidência posterior. O risco institucional vem antes da lista de funcionalidades.

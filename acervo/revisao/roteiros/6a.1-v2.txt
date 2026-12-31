@@ -1,0 +1,9 @@
+Um sistema envia instruções de pagamento entre duas instituições. Há três necessidades diferentes: impedir leitura por terceiros, perceber alterações e verificar a origem da instrução. Nenhum mecanismo deve ser escolhido apenas porque leva a palavra criptografia no nome.
+
+Criptografia simétrica usa segredo compartilhado para cifrar e decifrar. É adequada ao grande volume de dados; modos autenticados podem ainda proteger a integridade e autenticidade da mensagem entre quem possui a chave. Criptografia assimétrica usa pares de chaves relacionados, pública e privada. Pode servir a mecanismos de estabelecimento de chaves, cifragem ou assinaturas, dependendo do algoritmo. Na assinatura digital, a privada assina e a pública verifica. A associação entre chave e identidade também precisa ser confiável.
+
+Hash converte dados em resumo de tamanho definido, com propriedades como resistência a colisões e pré-imagens. Não se decifra um hash. Se um terceiro puder modificar mensagem e resumo livremente, o hash isolado não garante autenticidade. Um mác usa segredo compartilhado para autenticar mensagens; assinatura permite verificação pública sem divulgar a chave de assinatura. Certificados ajudam a vincular identidades a chaves públicas.
+
+A arquitetura frequentemente combina técnicas: estabelecer um segredo de sessão por mecanismos apropriados e utilizar cifragem simétrica autenticada para os dados. Diferentes algoritmos têm diferentes pressupostos de segurança. A transição pós-quântica concentra atenção nos mecanismos assimétricos vulneráveis.
+
+Pense em um comprovante enviado a milhares de clientes. Distribuir um segredo único de assinatura a todos seria inadequado. A verificação pública resolve esse problema, desde que a identidade associada à chave seja confiável. A seguir veremos por que a computação quântica altera a escolha de certos algoritmos, e não a finalidade de cada mecanismo.

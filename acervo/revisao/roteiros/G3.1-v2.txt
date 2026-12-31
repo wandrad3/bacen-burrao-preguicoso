@@ -1,0 +1,11 @@
+Considere P: “a conta é privilegiada”; Q: “a conta exige eme efe a”. A proposição P implica Q afirma que toda situação em que P é verdadeira deve satisfazer Q. Na implicação material, a única combinação que torna P implica Q falsa é P verdadeira e Q falsa. Se P é falsa, a implicação não estabelece o valor de Q.
+
+A contrapositiva, não Q implica não P, é logicamente equivalente à original. “Se não exige eme efe a, não é privilegiada” preserva a implicação. A recíproca, Q implica P, não é equivalente; contas comuns também podem exigir eme efe a. A inversa, não P implica não Q, igualmente não decorre da original.
+
+Conjunção P e Q é verdadeira somente quando ambas são verdadeiras. Disjunção inclusiva P ou Q é falsa somente quando ambas são falsas. Bicondicional P se e somente se Q é verdadeira quando os dois valores coincidem. Negação troca verdadeiro e falso.
+
+Leis de De Morgan: não (P e Q) equivale a não P ou não Q; não (P ou Q) equivale a não P e não Q. Negar uma implicação equivale a P e não Q, justamente o contraexemplo que viola a regra. Outra equivalência útil: P implica Q equivale a não P ou Q.
+
+Treine usando frases cotidianas. A lógica formal não exige que a regra seja verdadeira no mundo real; examina sua estrutura.
+
+Faça a pergunta: qual situação quebra a regra? Ativo crítico sem monitoramento. Não precisa negar as duas partes nem trocar a ordem. Um único contraexemplo basta para tornar falsa a implicação naquele caso.

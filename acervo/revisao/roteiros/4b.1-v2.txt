@@ -1,0 +1,11 @@
+Um contêiner inicia em segundos. Isso não significa que esteja vazio ou seguro. Sua imagem contém aplicação e componentes necessários à execução, geralmente em camadas. O registro de imagens armazena e distribui esses artefatos. A origem, integridade e conteúdo precisam ser controlados.
+
+Use imagens-base confiáveis, versões identificáveis, componentes mínimos e varredura de vulnerabilidades. Tags podem mudar de referência; digests identificam conteúdo específico. Assinaturas e atestados, quando verificados segundo política, ajudam a demonstrar origem e integridade. Uma imagem assinada ainda pode conter vulnerabilidades: autenticidade não equivale à ausência de falhas.
+
+Segredos não devem permanecer em Dockerfiles, histórico de camadas ou registros públicos. Remover um arquivo em camada posterior não garante inexistência na imagem anterior. Forneça segredos em tempo de execução por mecanismo apropriado e limite quem pode obtê-los. Um registry requer autenticação, permissões, retenção e proteção de transporte.
+
+Contêineres geralmente compartilham o kernel do host, diferentemente de uma máquina virtual com kernel próprio. Namespaces e grupos de controle oferecem isolamento e limites; permissões excessivas, mounts sensíveis e modo privilegiado podem enfraquecê-los. Mantenha host, runtime e imagens atualizados.
+
+Se uma vulnerabilidade aparece numa biblioteca base, identifique imagens derivadas, reconstrua e substitua instâncias conforme processo controlado. Corrigir somente uma instância efêmera não resolve a origem.
+
+Se a imagem for reconstruída várias vezes a partir da mesma base vulnerável, o problema reaparece. Trate o componente de origem e verifique os artefatos derivados. Imagem, registro e processo de construção fazem parte da mesma cadeia.

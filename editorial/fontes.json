@@ -1,32 +1,382 @@
 {
-"RISK":["NIST SP 800-30 Rev. 1 — Guide for Conducting Risk Assessments","https://csrc.nist.gov/pubs/sp/800/30/r1/final"],
-"CSF":["NIST Cybersecurity Framework 2.0","https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"],
-"RRESP":["NIST SP 800-39 — Managing Information Security Risk","https://csrc.nist.gov/pubs/sp/800/39/final"],
-"CGU":["MP/CGU — Manual de Gestão de Integridade, Riscos e Controles Internos (2017)","https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/2a861494-0729-46ec-8e0b-023930c16a70/content"],
-"ASSET":["CISA BOD 23-01 — referência técnica federal norte-americana, não obrigação brasileira","https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks"],
-"PATCH":["NIST SP 800-40 Rev. 4 — Enterprise Patch Management Planning","https://csrc.nist.gov/pubs/sp/800/40/r4/final"],
-"CVSS":["FIRST — CVSS 4.0 Specification","https://www.first.org/cvss/v4.0/specification-document"],
-"CVE":["CVE Program — Overview","https://www.cve.org/About/Overview"],
-"KEV":["CISA — Known Exploited Vulnerabilities Catalog","https://www.cisa.gov/known-exploited-vulnerabilities-catalog"],
-"EPSS":["FIRST — Exploit Prediction Scoring System","https://www.first.org/epss/"],
-"MEASURE":["NIST SP 800-55 Vol. 1 — Measurement Guide","https://csrc.nist.gov/pubs/sp/800/55/v1/final"],
-"RED":["NIST Glossary — Red Team","https://csrc.nist.gov/glossary/term/red_team"],
-"BLUE":["NIST Glossary — Blue Team","https://csrc.nist.gov/glossary/term/blue_team"],
-"CISA_RED":["CISA — Red Team Assessment of a U.S. Critical Infrastructure Organization","https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-059a"],
-"TEST":["NIST SP 800-115 — Technical Guide to Information Security Testing and Assessment","https://csrc.nist.gov/pubs/sp/800/115/final"],
-"MITRE":["MITRE ATT&CK — FAQ","https://attack.mitre.org/resources/faq/"],
-"T1087":["MITRE ATT&CK — T1087 Account Discovery","https://attack.mitre.org/techniques/T1087/"],
-"CTI":["NIST SP 800-150 — Guide to Cyber Threat Information Sharing","https://csrc.nist.gov/pubs/sp/800/150/final"],
-"STIX":["OASIS — STIX 2.1","https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html"],
-"TAXII":["OASIS — TAXII 2.1","https://docs.oasis-open.org/cti/taxii/v2.1/os/taxii-v2.1-os.html"],
-"SOC":["Microsoft Learn — Microsoft Sentinel (documentação de implementação)","https://learn.microsoft.com/pt-br/azure/sentinel/overview"],
-"SOAR":["Microsoft Learn — Automate responses with playbooks (documentação de implementação)","https://learn.microsoft.com/en-us/azure/sentinel/automate-responses-with-playbooks"],
-"IR3":["NIST SP 800-61 Rev. 3 (2025) — Incident Response Recommendations","https://csrc.nist.gov/pubs/sp/800/61/r3/final"],
-"IR2":["NIST SP 800-61 Rev. 2 (2012) — referência histórica, substituída pela Rev. 3","https://csrc.nist.gov/pubs/sp/800/61/r2/final"],
-"EDR":["Microsoft Learn — Endpoint Detection and Response (implementação)","https://learn.microsoft.com/en-us/defender-endpoint/overview-endpoint-detection-response"],
-"XDR":["Microsoft Learn — Defender XDR (implementação)","https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender"],
-"NDR":["Cisco — Network Detection and Response (referência de implementação)","https://www.cisco.com/site/us/en/learn/topics/security/what-is-network-detection-response.html"],
-"FORENSIC":["NIST SP 800-86 — Integrating Forensic Techniques into Incident Response","https://csrc.nist.gov/pubs/sp/800/86/final"],
-"INCIDENT":["NIST Glossary — Incident","https://csrc.nist.gov/glossary/term/incident"],
-"EDITAL":["FGV — Edital Auditor BACEN, Perfil 4","https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf#page=47"]
+  "RISK": [
+    "NIST SP 800-30 Rev. 1 — Guide for Conducting Risk Assessments",
+    "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  ],
+  "CSF": [
+    "NIST Cybersecurity Framework 2.0",
+    "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+  ],
+  "RRESP": [
+    "NIST SP 800-39 — Managing Information Security Risk",
+    "https://csrc.nist.gov/pubs/sp/800/39/final"
+  ],
+  "CGU": [
+    "MP/CGU — Manual de Gestão de Integridade, Riscos e Controles Internos (2017)",
+    "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/2a861494-0729-46ec-8e0b-023930c16a70/content"
+  ],
+  "ASSET": [
+    "CISA BOD 23-01 — referência técnica federal norte-americana, não obrigação brasileira",
+    "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks"
+  ],
+  "PATCH": [
+    "NIST SP 800-40 Rev. 4 — Enterprise Patch Management Planning",
+    "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+  ],
+  "CVSS": [
+    "FIRST — CVSS 4.0 Specification",
+    "https://www.first.org/cvss/v4.0/specification-document"
+  ],
+  "CVE": [
+    "CVE Program — Overview",
+    "https://www.cve.org/About/Overview"
+  ],
+  "KEV": [
+    "CISA — Known Exploited Vulnerabilities Catalog",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  ],
+  "EPSS": [
+    "FIRST — Exploit Prediction Scoring System",
+    "https://www.first.org/epss/"
+  ],
+  "MEASURE": [
+    "NIST SP 800-55 Vol. 1 — Measurement Guide",
+    "https://csrc.nist.gov/pubs/sp/800/55/v1/final"
+  ],
+  "RED": [
+    "NIST Glossary — Red Team",
+    "https://csrc.nist.gov/glossary/term/red_team"
+  ],
+  "BLUE": [
+    "NIST Glossary — Blue Team",
+    "https://csrc.nist.gov/glossary/term/blue_team"
+  ],
+  "CISA_RED": [
+    "CISA — Red Team Assessment of a U.S. Critical Infrastructure Organization",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-059a"
+  ],
+  "TEST": [
+    "NIST SP 800-115 — Technical Guide to Information Security Testing and Assessment",
+    "https://csrc.nist.gov/pubs/sp/800/115/final"
+  ],
+  "MITRE": [
+    "MITRE ATT&CK — FAQ",
+    "https://attack.mitre.org/resources/faq/"
+  ],
+  "T1087": [
+    "MITRE ATT&CK — T1087 Account Discovery",
+    "https://attack.mitre.org/techniques/T1087/"
+  ],
+  "CTI": [
+    "NIST SP 800-150 — Guide to Cyber Threat Information Sharing",
+    "https://csrc.nist.gov/pubs/sp/800/150/final"
+  ],
+  "STIX": [
+    "OASIS — STIX 2.1",
+    "https://docs.oasis-open.org/cti/stix/v2.1/os/stix-v2.1-os.html"
+  ],
+  "TAXII": [
+    "OASIS — TAXII 2.1",
+    "https://docs.oasis-open.org/cti/taxii/v2.1/os/taxii-v2.1-os.html"
+  ],
+  "SOC": [
+    "Microsoft Learn — Microsoft Sentinel (documentação de implementação)",
+    "https://learn.microsoft.com/pt-br/azure/sentinel/overview"
+  ],
+  "SOAR": [
+    "Microsoft Learn — Automate responses with playbooks (documentação de implementação)",
+    "https://learn.microsoft.com/en-us/azure/sentinel/automate-responses-with-playbooks"
+  ],
+  "IR3": [
+    "NIST SP 800-61 Rev. 3 (2025) — Incident Response Recommendations",
+    "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  ],
+  "IR2": [
+    "NIST SP 800-61 Rev. 2 (2012) — referência histórica, substituída pela Rev. 3",
+    "https://csrc.nist.gov/pubs/sp/800/61/r2/final"
+  ],
+  "EDR": [
+    "Microsoft Learn — Endpoint Detection and Response (implementação)",
+    "https://learn.microsoft.com/en-us/defender-endpoint/overview-endpoint-detection-response"
+  ],
+  "XDR": [
+    "Microsoft Learn — Defender XDR (implementação)",
+    "https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender"
+  ],
+  "NDR": [
+    "Cisco — Network Detection and Response (referência de implementação)",
+    "https://www.cisco.com/site/us/en/learn/topics/security/what-is-network-detection-response.html"
+  ],
+  "FORENSIC": [
+    "NIST SP 800-86 — Integrating Forensic Techniques into Incident Response",
+    "https://csrc.nist.gov/pubs/sp/800/86/final"
+  ],
+  "INCIDENT": [
+    "NIST Glossary — Incident",
+    "https://csrc.nist.gov/glossary/term/incident"
+  ],
+  "EDITAL": [
+    "FGV — Edital Auditor BACEN, Perfil 4",
+    "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf#page=47"
+  ],
+  "SSDF": [
+    "NIST SP 800-218 — SSDF, versão 1.1",
+    "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ],
+  "OWASP": [
+    "OWASP Top 10:2025",
+    "https://top10.owasp.org/2025/0x00_2025-Introduction/"
+  ],
+  "OWAPI": [
+    "OWASP API Security Top 10:2023",
+    "https://owasp.org/API-Security/editions/2023/en/0x11-t10/"
+  ],
+  "CODEQL": [
+    "GitHub Docs — CodeQL",
+    "https://docs.github.com/en/code-security/code-scanning/introduction-to-code-scanning/about-code-scanning-with-codeql"
+  ],
+  "SONAR": [
+    "SonarSource — Security Hotspots",
+    "https://docs.sonarsource.com/sonarqube-server/user-guide/security-hotspots"
+  ],
+  "SONRULE": [
+    "SonarSource — Security-related rules",
+    "https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-rules/security-related-rules"
+  ],
+  "GITHUB": [
+    "GitHub — Securing builds",
+    "https://docs.github.com/en/code-security/tutorials/implement-supply-chain-best-practices/securing-builds"
+  ],
+  "AIRMF": [
+    "NIST AI RMF 1.0",
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  ],
+  "GENAI": [
+    "NIST AI 600-1 — Generative AI Profile",
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  ],
+  "LLM": [
+    "OWASP GenAI Security Project — LLM Top 10",
+    "https://genai.owasp.org/llm-top-10/"
+  ],
+  "LGPD": [
+    "Lei nº 13.709/2018 — texto compilado",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm"
+  ],
+  "PQC": [
+    "NIST — Post-Quantum Cryptography",
+    "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+  ],
+  "F203": [
+    "NIST FIPS 203 — ML-KEM",
+    "https://csrc.nist.gov/pubs/fips/203/final"
+  ],
+  "F204": [
+    "NIST FIPS 204 — ML-DSA",
+    "https://csrc.nist.gov/pubs/fips/204/final"
+  ],
+  "F205": [
+    "NIST FIPS 205 — SLH-DSA",
+    "https://csrc.nist.gov/pubs/fips/205/final"
+  ],
+  "TRANS": [
+    "NIST — cronograma atualizado de transição criptográfica",
+    "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+  ],
+  "KEYS": [
+    "NIST SP 800-57 Parte 1 Rev. 5 — Key Management",
+    "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
+  ],
+  "F140": [
+    "NIST FIPS 140-3 — módulos criptográficos",
+    "https://csrc.nist.gov/pubs/fips/140-3/final"
+  ],
+  "HSM": [
+    "Microsoft — Azure Managed HSM",
+    "https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/overview"
+  ],
+  "PAM": [
+    "Microsoft — PAM para AD DS (referência de implementação)",
+    "https://learn.microsoft.com/en-us/microsoft-identity-manager/pam/privileged-identity-management-for-active-directory-domain-services"
+  ],
+  "PIM": [
+    "Microsoft Entra — Privileged Identity Management",
+    "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure"
+  ],
+  "ID": [
+    "NIST SP 800-63-4 — Digital Identity Guidelines",
+    "https://pages.nist.gov/800-63-4/"
+  ],
+  "CONTROLS": [
+    "NIST SP 800-53 Rev. 5 — controles de segurança e privacidade",
+    "https://csrc.nist.gov/pubs/sp/800/53/r5/final"
+  ],
+  "ASSESS": [
+    "NIST SP 800-53A Rev. 5 — avaliação de controles",
+    "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+  ],
+  "BCP": [
+    "NIST SP 800-34 Rev. 1 — Contingency Planning",
+    "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ],
+  "PPSI": [
+    "MGI — PPSI 2.0 e Portaria SGD/MGI 9.511/2025",
+    "https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi-2.0"
+  ],
+  "PPSIG": [
+    "MGI — Guia Framework PPSI 2.0 v1.2 (junho de 2026)",
+    "https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi-2.0/arquivos/guiafwppsi2-0-v1-2-11062026.pdf"
+  ],
+  "PNSI": [
+    "Decreto 12.572/2025 — Política Nacional de Segurança da Informação",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12572.htm"
+  ],
+  "PNC": [
+    "Decreto 11.856/2023 — Política Nacional de Cibersegurança",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11856.htm"
+  ],
+  "ECIBER": [
+    "Decreto nº 12.573/2025 — E-Ciber",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12573.htm"
+  ],
+  "CLOUD": [
+    "Microsoft Azure — Shared responsibility",
+    "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility/"
+  ],
+  "ENTRA": [
+    "Microsoft Entra — Conditional Access",
+    "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"
+  ],
+  "CLOUDB": [
+    "Microsoft Cloud Security Benchmark",
+    "https://learn.microsoft.com/en-us/security/benchmark/azure/overview"
+  ],
+  "CONTAINER": [
+    "NIST SP 800-190 — Application Container Security",
+    "https://csrc.nist.gov/pubs/sp/800/190/final"
+  ],
+  "KUBE": [
+    "Kubernetes — Security Checklist",
+    "https://kubernetes.io/docs/concepts/security/security-checklist/"
+  ],
+  "KNET": [
+    "Kubernetes — Network Policies",
+    "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+  ],
+  "OCP": [
+    "Red Hat OpenShift — Security and compliance",
+    "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22/html/security_and_compliance/index"
+  ],
+  "DOCKER": [
+    "Docker Engine — Security",
+    "https://docs.docker.com/engine/security/"
+  ],
+  "FW": [
+    "NIST SP 800-41 Rev. 1 — Firewalls",
+    "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  ],
+  "IDS": [
+    "NIST SP 800-94 — IDPS (fundamentos; publicação de 2007)",
+    "https://csrc.nist.gov/pubs/sp/800/94/final"
+  ],
+  "ZT": [
+    "NIST SP 800-207 — Zero Trust Architecture",
+    "https://csrc.nist.gov/pubs/sp/800/207/final"
+  ],
+  "AD": [
+    "Microsoft — Securing Active Directory",
+    "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory"
+  ],
+  "DC": [
+    "Microsoft — Securing domain controllers",
+    "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/securing-domain-controllers-against-attack"
+  ],
+  "WIN": [
+    "Microsoft — Windows Security Baselines",
+    "https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines"
+  ],
+  "RHEL": [
+    "Red Hat Enterprise Linux 9 — Security hardening",
+    "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/index"
+  ],
+  "ABL": [
+    "ABL — Vocabulário Ortográfico da Língua Portuguesa",
+    "https://www.academia.org.br/nossa-lingua/busca-no-vocabul%C3%A1rio"
+  ],
+  "MRP": [
+    "Manual de Redação da Presidência da República — terceira edição",
+    "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf"
+  ],
+  "FUNAG": [
+    "FUNAG — Manual de revisão de textos",
+    "https://www.funag.gov.br/manual/index.php?title=Manual_de_revis%C3%A3o_de_textos_da_FUNAG"
+  ],
+  "BCREAD": [
+    "British Council — Reading practice",
+    "https://learnenglish.britishcouncil.org/free-resources/reading"
+  ],
+  "BCGRAM": [
+    "British Council — Grammar",
+    "https://learnenglish.britishcouncil.org/grammar"
+  ],
+  "MATH": [
+    "IMPA/OBMEP — Portal da Matemática, catálogo",
+    "https://portaldaobmep.impa.br/index.php/modulo/index"
+  ],
+  "LOGIC": [
+    "IMPA/OBMEP — Introdução à lógica matemática",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=153&tipo=7"
+  ],
+  "SETS": [
+    "IMPA/OBMEP — Conjuntos",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=87"
+  ],
+  "PCT": [
+    "IMPA/OBMEP — Porcentagem e juros",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26"
+  ],
+  "COUNT": [
+    "IMPA/OBMEP — Princípios de contagem",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=15"
+  ],
+  "PROB": [
+    "IMPA/OBMEP — Probabilidade",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46&tipo=7"
+  ],
+  "STAT": [
+    "IMPA/OBMEP — Estatística básica",
+    "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99"
+  ],
+  "CF": [
+    "Constituição Federal — art. 37",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+  ],
+  "L8112": [
+    "Lei 8.112/1990 — texto compilado",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm"
+  ],
+  "L8429": [
+    "Lei 8.429/1992 — texto compilado",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm"
+  ],
+  "L12846": [
+    "Lei 12.846/2013 — Anticorrupção",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
+  ],
+  "D11129": [
+    "Decreto 11.129/2022 — regulamentação da Lei Anticorrupção",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11129.htm"
+  ],
+  "CONFLICT": [
+    "Lei 12.813/2013 — conflito de interesses (complemento)",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm"
+  ],
+  "ANPD": [
+    "ANPD — Comunicação de incidentes de segurança",
+    "https://www.gov.br/anpd/pt-br/anpd/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis"
+  ],
+  "STF1199": [
+    "STF — Tema 1199 da repercussão geral",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=ARE&incidente=4652910&numeroTema=1199"
+  ]
 }

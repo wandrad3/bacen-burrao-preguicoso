@@ -1,0 +1,9 @@
+Uma aplicação que assina instruções críticas poderia guardar a chave privada em um arquivo. Nesse desenho, qualquer processo com acesso ao arquivo amplia o risco de cópia. Um agá esse eme, módulo de segurança criptográfica em hardware, fornece ambiente protegido para operações e gestão de chaves, conforme sua arquitetura e configuração.
+
+O agá esse eme pode gerar chaves e realizar assinatura, decifragem ou outras operações autorizadas dentro de sua fronteira. Chaves configuradas como não exportáveis não devem ser entregues em claro pela interface. Podem existir mecanismos controlados de backup ou exportação encapsulada; isso depende do dispositivo e da política. O isolamento físico e lógico não elimina abuso por identidades autorizadas, falhas de integração, indisponibilidade ou administração inadequada.
+
+cá eme esse designa serviço ou sistema de gerenciamento de chaves. Ele pode usar HSMs e oferecer controle de acesso, rotação, políticas e APIs. Um cofre de segredos armazena credenciais ou outros dados sensíveis; por si só não garante que chaves privadas nunca deixem o ambiente. fíps 140-3 define requisitos de segurança para módulos criptográficos; validação do módulo não equivale à certificação de toda aplicação.
+
+Desenhe a fronteira: onde nasce a chave, onde ocorre a operação, que identidade invoca, que registro é produzido e como funciona recuperação. A proteção da chave deve acompanhar a autorização sobre seu uso.
+
+Imagine que o aplicativo recebe uma assinatura, não uma cópia da chave. A diferença reduz a exposição da chave privada. Mesmo assim, se qualquer serviço puder solicitar assinaturas arbitrárias, haverá risco. Proteção material e autorização operacional precisam trabalhar juntas.

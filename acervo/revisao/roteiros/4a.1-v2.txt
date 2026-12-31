@@ -1,0 +1,9 @@
+Uma equipe hospeda um servidor virtual, outra usa um banco de dados gerenciado e uma terceira contrata um aplicativo de correio. Todas usam nuvem, mas recebem camadas de serviço diferentes.
+
+Nuvem pública disponibiliza recursos de um provedor a diversos clientes com isolamento lógico; privada é destinada exclusivamente a uma organização, podendo ser operada internamente ou por terceiros. Híbrida combina ambientes distintos com integração. Multicloud significa uso de mais de um provedor de nuvem; não implica necessariamente integração híbrida. Essas escolhas descrevem implantação, não a divisão de tarefas de cada serviço.
+
+iás fornece infraestrutura, como máquinas virtuais e rede; o contratante normalmente administra sistema operacional, aplicações, dados e configurações pertinentes. pás abstrai parte da plataforma: o provedor opera componentes de execução gerenciados, enquanto o cliente gerencia aplicações, dados e acessos conforme o serviço. sás entrega aplicação pronta, com responsabilidade do cliente sobre configuração, identidades, dados e uso autorizado dentro do modelo. O contrato e a documentação delimitam as responsabilidades reais.
+
+Um banco hipotético precisa migrar um serviço com requisitos específicos de controle do sistema operacional. iás pode oferecer flexibilidade, mas exige capacidade de administração e atualização. Um pás pode reduzir tarefas operacionais, porém impõe restrições de plataforma. Escolha considerando risco, requisitos, integração, disponibilidade e dados. Nuvem pública não significa recurso público na internet, e nuvem privada não é sinônimo de segurança.
+
+Se um sistema usa dois provedores, não conclua que a infraestrutura é pública ou que todas as tarefas do cliente sumiram. Primeiro classifique implantação; depois identifique se o serviço é infraestrutura, plataforma ou aplicativo.

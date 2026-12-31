@@ -1,0 +1,11 @@
+Uma atualização de segurança está disponível para servidores e estações. A equipe aplica primeiro aos sistemas de teste, mas um grupo de endpoints remotos continua sem receber correções. O relatório diz que noventa e cinco por cento dos dispositivos gerenciados estão atualizados. A palavra gerenciados importa.
+
+Gestão de correções envolve descoberta, priorização por risco, testes, implantação, verificação e tratamento de exceções. Uma atualização instalada pode exigir reinício ou mudança de configuração para surtir efeito. Verifique versão efetiva e funcionamento. Se a correção não puder ser aplicada imediatamente, delimite controle compensatório, prazo, responsável e risco residual.
+
+Baselines complementam patches: software atualizado pode manter configuração insegura. Endpoints devem ter proteção de credenciais e dados, autenticação, privilégios mínimos, monitoramento e capacidade de resposta. ê dê erre observa atividade de endpoint conforme cobertura e configurações, mas não substitui gestão de atualizações nem backup.
+
+Registros de acesso e administração precisam ser protegidos e correlacionados. Controle dispositivos fora da cobertura, criptografia de armazenamento conforme política, restrição de mídia e mecanismos de prevenção de perda de dados conforme classificação e risco. Gestão de dados não se reduz a instalar uma solução dê ele pê.
+
+Avalie indicadores com população completa, criticidade e prazo. Em situação de exceção, confirme que controles temporários continuam efetivos. O encerramento é baseado em correção comprovada, não apenas em comando enviado ao equipamento.
+
+Quando o relatório disser noventa e cinco por cento atualizados, verifique qual universo foi considerado. Dispositivos que não reportam podem ser justamente os de maior risco. A evidência deve cobrir tanto a implantação como a ausência de visibilidade.

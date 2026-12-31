@@ -1,0 +1,11 @@
+Uma equipe de quatro pessoas deve escolher um responsável e um revisor distintos. Há quatro opções para responsável e três para revisor: doze pares ordenados. Se o problema pedisse apenas formar uma dupla sem papéis, seriam seis, porque cada dupla foi contada em duas ordens.
+
+Princípio multiplicativo: etapas sucessivas com números de opções compatíveis produzem o produto das escolhas. Princípio aditivo: casos mutuamente exclusivos podem ser somados. Permutação de n elementos distintos tem n fatorial arranjos completos. Combinação de n elementos tomados k a k ignora ordem e vale n! dividido por k! vezes (n-k)!, com os parênteses no denominador.
+
+Probabilidade em espaço finito equiprovável é número de casos favoráveis dividido por número de casos possíveis. O complemento de evento de probabilidade p tem probabilidade um menos p. A união soma probabilidades e subtrai interseção, evitando duplicidade. Para acontecimentos independentes, a probabilidade conjunta é produto. Independência não é sinônimo de exclusão mútua; eventos mutuamente exclusivos com probabilidades positivas não são independentes.
+
+Em sorteio sem reposição, a segunda seleção pode depender da primeira. Três fichas azuis e duas vermelhas formam cinco fichas. A chance de retirar duas azuis sem reposição é três quintos vezes dois quartos, igual a três décimos. Com reposição, seria três quintos vezes três quintos.
+
+Sempre identifique se a ordem interessa e se o processo modifica possibilidades posteriores.
+
+Se há cargos diferentes, trocar as pessoas de posição cria outra escolha. Quando há apenas uma dupla, essa troca não muda o grupo. Conte pares ordenados e divida por dois para evitar duplicidade nesse exemplo.

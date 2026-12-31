@@ -1,0 +1,11 @@
+Um banco fictício cria uma base de dados de homologação e uma carga de produção. Ambas recebem configurações copiadas de um ambiente de desenvolvimento. A base de produção fica acessível além do necessário e não tem política de recuperação apropriada.
+
+Segurança de recursos em nuvem começa por inventário, classificação, políticas de configuração e identidade. Restrinja exposição pública, redes, rotas e permissões; mantenha configurações versionadas e validadas. Infraestrutura como código permite revisão e automação, mas uma configuração incorreta no código pode replicar o erro em escala. Avaliações de postura e políticas ajudam a prevenir ou identificar desvios.
+
+Proteção de dados envolve classificação, cifragem em trânsito e em repouso quando pertinente, gestão de chaves, acesso mínimo, retenção, cópias e recuperação. Cifrar não impede que uma identidade autorizada indevidamente leia informações. Para cargas de trabalho, controle vulnerabilidades, configuração, segredos, isolamento, identidade e monitoramento. cê esse pê eme observa postura; mecanismos de proteção de workloads observam outros aspectos, inclusive execução, conforme a solução.
+
+A investigação de uma exposição precisa identificar recurso, caminho de acesso, dados envolvidos e registros. Corrija o desvio, confirme que a política impede recorrência e analise impacto. Não apague evidências antes de avaliar o evento.
+
+Uma configuração adequada deve ser reproduzível, monitorada e demonstrável. Teste também os fluxos legítimos, para que restrições não interrompam o processo crítico.
+
+Segurança de configuração é diferente de segurança do código de negócio. A aplicação pode ter sido bem revisada, e ainda assim um recurso é criado com permissão indevida. A política deve alcançar as duas superfícies.

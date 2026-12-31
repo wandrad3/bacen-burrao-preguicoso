@@ -1,0 +1,9 @@
+Em uma carteira de vinte sistemas, doze possuem backup testado, nove possuem monitoramento e cinco possuem ambos. Quantos possuem pelo menos uma dessas capacidades? Se somarmos doze e nove, contamos os cinco da interseção duas vezes. A união tem doze mais nove menos cinco, igual a dezesseis; quatro não possuem nenhuma.
+
+Conjunto reúne elementos. A interseção contém os comuns; união inclui os que pertencem a pelo menos um conjunto; diferença A menos B contém os elementos de A que não pertencem a B. Complemento depende do universo definido. “Todo A é B” equivale à inclusão de A em B, sem garantir que B esteja contido em A.
+
+Predicado é uma propriedade que depende de variável, como P(x): x foi revisado. Com quantificador universal, para todo x em um domínio, P(x) precisa valer para cada elemento. Quantificador existencial indica pelo menos um. Negar “todos foram revisados” significa “existe pelo menos um que não foi revisado”, e não “nenhum foi revisado”. Negar “existe sistema vulnerável” significa que todos os sistemas do universo não são vulneráveis, conforme o predicado utilizado.
+
+Ao resolver, escreva universo, conjuntos e interseções. A expressão “somente A” exclui a interseção, enquanto “A ou B” frequentemente inclui ambos. Identifique se a questão usa ou inclusivo ou exclusivo.
+
+Desenhe dois círculos. Dos doze com backup, cinco estão no cruzamento, sobrando sete só com backup. Dos nove monitorados, sobram quatro só monitorados. Some sete, cinco e quatro para obter dezesseis. Isso evita a contagem repetida.

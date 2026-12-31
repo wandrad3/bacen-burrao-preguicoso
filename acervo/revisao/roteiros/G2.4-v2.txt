@@ -1,0 +1,13 @@
+Text A: “Automated checks can identify known weaknesses early, but relying on them alone may leave business logic flaws unnoticed.”
+
+Text B: “Manual reviews provide context that tools cannot always capture. However, they require time and should be focused on high-risk changes.”
+
+Os dois textos originais discutem complementaridade de métodos. O primeiro reconhece utilidade da automação e limites de cobertura. O segundo destaca contexto humano e restrições de tempo. Não há oposição absoluta entre os autores: ambos apresentam benefícios e limitações. A conclusão combinada pode ser usar ferramentas e revisão dirigida conforme risco, sem atribuir aos textos uma exigência universal que não tenham feito.
+
+Paráfrase preserva proposição em palavras diferentes. “May leave flaws unnoticed” pode ser reformulado como “might fail to detect certain flaws”. Already, still, only e alone alteram o alcance. Relying on them alone critica dependência exclusiva, não o uso das ferramentas em si.
+
+Em comparação entre textos, identifique tese de cada autor, evidência, ressalva e relação. Pergunte se um complementa, contradiz, exemplifica ou restringe o outro. Observe diferenças entre um autor recomendar prioridade e outro afirmar impossibilidade.
+
+A questão pode pedir um common point, uma diferença ou uma inferência justificada. Evite misturar informações apenas porque ambos abordam o mesmo assunto. Leia a formulação exata do comando antes de selecionar uma alternativa.
+
+Leia apenas as ressalvas do primeiro e do segundo texto. O primeiro diz que a automação isolada pode perder falhas, e o segundo diz que revisão humana demanda tempo. A conclusão comum não é uma disputa entre humanos e ferramentas, mas a necessidade de usar cada abordagem onde agrega valor.

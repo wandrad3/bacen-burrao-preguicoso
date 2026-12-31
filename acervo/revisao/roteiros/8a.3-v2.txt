@@ -1,0 +1,11 @@
+Dois órgãos relatam o mesmo grau de maturidade global. O primeiro tem inventário inadequado; o segundo possui boa descoberta, mas não consegue recuperar dados de maneira confiável. A média esconde características bastante diferentes.
+
+A avaliação de maturidade verifica o grau de implementação conforme instrumento e critérios de referência. Reúna evidências válidas, delimite escopo, participe com responsáveis e registre o que não pôde ser confirmado. Evite atribuir nível máximo só porque há política ou ferramenta adquirida. Uma ausência de evidência pode exigir investigação, não uma conclusão automática de que a atividade nunca ocorreu.
+
+Compare a situação atual com a desejada. A lacuna deve ser descrita em termos concretos: por exemplo, o órgão não testa restauração de um processo crítico dentro dos objetivos definidos. Priorize considerando risco, impacto, dependências, capacidade e requisitos. Um plano de trabalho pactuado pode definir ação, responsável, prazo, recursos, evidência e acompanhamento.
+
+A reavaliação deve verificar mudança real, não apenas fechamento administrativo do item. Se a mesma lacuna persiste, examine dependências e causas: falta de pessoa, arquitetura inadequada, orçamento ou processo. A governança acompanha a execução e decide exceções conforme competência.
+
+Maturidade não equivale a ausência de incidente. Uma organização mais preparada ainda pode sofrer eventos; a capacidade de identificar e tratar também importa. Utilize os resultados para orientar melhorias progressivas.
+
+A nota global serve à comunicação, mas o plano nasce das lacunas reais. Se a fragilidade maior envolve recuperação, corrigir um detalhe cosmético pode aumentar pouco a capacidade institucional. Procure sempre conectar avaliação, risco e melhoria.

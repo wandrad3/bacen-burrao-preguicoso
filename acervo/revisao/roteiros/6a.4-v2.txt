@@ -1,0 +1,11 @@
+O inventário criptográfico de uma instituição encontra certificados em APIs, chaves usadas para assinatura de software, conexões com parceiros e arquivos históricos. O responsável quer iniciar a troca pelos sistemas mais novos. Mas novidade não é critério de risco.
+
+Registre finalidade, algoritmo, tamanho, versão, local, proprietário, protocolo, dependência de terceiros, duração esperada da proteção e facilidade de alteração. Identifique mecanismos vulneráveis a futuras quebras e as informações e operações afetadas. Dados com sigilo duradouro ou dependências difíceis de modernizar podem exigir ação antecipada. Para assinaturas, considere também o período durante o qual a validade precisa ser verificada.
+
+Criptoagilidade é capacidade de mudar algoritmos e parâmetros com governança, segurança e impacto controlado. Uma arquitetura ágil separa políticas de escolha de detalhes rigidamente acoplados à aplicação. Precisa evitar downgrade indevido, negociar protocolos com segurança e manter testes de compatibilidade.
+
+Defina fases: diagnóstico, prioridades, pilotos, migração controlada, retirada de legado e acompanhamento. Teste falhas, desempenho, interoperabilidade e reversão segura, sem assumir que qualquer rollback para algoritmo obsoleto é aceitável. O cronograma Níst foi atualizado em dezembro de 2026; consulte a tabela oficial por algoritmo e finalidade. Datas não são automaticamente exigências do BACEN.
+
+Indicadores podem acompanhar percentual de mecanismos inventariados, serviços críticos com plano, dependências bloqueadoras e proteção de dados de longa vida.
+
+Se duas aplicações usam o mesmo algoritmo, aquela que guarda dados sensíveis por décadas pode ter prioridade superior à que transmite informação pública descartável. A migração é uma decisão baseada no uso e na consequência, não um concurso para trocar todas as bibliotecas ao mesmo tempo.

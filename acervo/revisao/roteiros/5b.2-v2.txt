@@ -1,0 +1,11 @@
+Uma estação Windows de uma organização integra um domínio. O usuário autentica-se com identidade administrada centralmente e recebe políticas de configuração. Active Directory Domain Services, a dê, dê esse, é um serviço de diretório que organiza objetos, como usuários, computadores e grupos, e fornece funções de autenticação e administração.
+
+Domínio é uma unidade de organização e administração do diretório. Floresta reúne um ou mais domínios e constitui importante fronteira de segurança da arquitetura a dê, dê esse. Controladores de domínio mantêm o diretório e participam da autenticação e replicação. dê ene esse tem papel importante na localização de serviços; Kerberos é um mecanismo central de autenticação em domínios AD, coexistindo conforme configuração com outros protocolos.
+
+Unidades organizacionais permitem organizar objetos, delegar administração e aplicar Group Policy Objects. GPOs podem definir configurações de segurança conforme escopo, herança e processamento; não confundem uma ó u com fronteira completa de segurança. Grupos ajudam a atribuir permissões a recursos, mas vínculos e associações indiretas precisam ser avaliados.
+
+Controladores de domínio são ativos críticos: comprometimento pode afetar muitas identidades e relações de confiança. Mantenha separação administrativa, hardening, replicação saudável, recuperação testada e auditoria. Uma política criada mas não aplicada ao objeto desejado não produz o controle esperado.
+
+Ao investigar, identifique domínio, grupo, ó u e gê pê ó aplicável, sem assumir que o nome do grupo descreve todos os direitos efetivos.
+
+Uma ó u organiza objetos e permite aplicar políticas, mas isso não a torna uma fronteira equivalente à floresta. Se uma questão descreve o domínio, a floresta e a ó u, identifique a função de cada estrutura antes de escolher.

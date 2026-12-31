@@ -1,0 +1,11 @@
+Um sensor observa tráfego entre duas zonas críticas e gera alerta sobre um padrão suspeito. Ele está configurado para apenas monitorar. Outro componente encontra uma condição semelhante e bloqueia o fluxo. Essa diferença ajuda a distinguir i dê esse e i pê esse.
+
+Intrusion Detection System identifica atividades suspeitas e gera evidências ou alertas. Intrusion Prevention System incorpora mecanismos capazes de prevenir ou interromper determinadas atividades conforme política. Um i pê esse costuma estar em posição que permita intervir no tráfego, mas o desenho depende da tecnologia. Sistemas podem observar rede, hosts ou outros contextos. Assinaturas identificam padrões conhecidos; detecção por anomalia procura desvios do comportamento esperado. Ambos podem produzir falsos positivos e falsos negativos.
+
+Em tráfego cifrado, a visibilidade de conteúdo pode ser limitada sem mecanismos autorizados de inspeção ou telemetria complementar. Metadados de fluxo, registros de endpoints, identidade e aplicações ajudam a compreender o contexto. O ene dê erre tratado anteriormente amplia análise de comportamento de rede; não confunda categoria de mercado com uma capacidade idêntica em toda solução.
+
+Em serviço crítico, bloqueio indevido também causa impacto. Teste regras, estabeleça processo de ajuste, autoridade e critérios de escalonamento. Registre o que o sensor consegue observar, sua posição, fontes de tempo e casos não cobertos.
+
+Trate alerta como hipótese a investigar. Se a política permite bloqueio automático, acompanhe seus efeitos e tenha procedimento seguro de reversão.
+
+Um alerta pode estar correto e o bloqueio ser inadequado naquele contexto. A regra precisa considerar risco da ameaça e impacto operacional. Não trate qualquer prevenção automática como decisão segura sem critérios e testes.

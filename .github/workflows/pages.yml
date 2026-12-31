@@ -18,7 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/build_editorial.py --check
+      - run: python -m pip install reportlab==4.4.10
+      - run: python scripts/build_editorial.py --pdf --check
       - run: node --check app.js && node --check dados.js && node --check editorial.js
       - name: Preparar site
         if: github.event_name != 'pull_request'
@@ -26,7 +27,7 @@ jobs:
           mkdir -p _site/editorial
           cp index.html app.js dados.js editorial.js estilo.css _site/
           cp -R assets acervo _site/
-          cp editorial/catalogo.csv _site/editorial/
+          cp editorial/catalogo.csv editorial/cobertura-v2.csv _site/editorial/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'

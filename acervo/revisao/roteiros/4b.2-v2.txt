@@ -1,0 +1,11 @@
+Um operador precisa consultar o estado de pods em um namespace. O administrador concede cluster-admin porque é mais rápido. A operação simples passa a permitir ações que não guardam relação com a tarefa. Essa é uma falha de autorização do orquestrador.
+
+No Kubernetes, erre bac define permissões por verbos e recursos. Role aplica-se a um namespace; ClusterRole pode representar permissões em escopo de cluster ou ser reutilizada. RoleBinding concede permissões em um namespace; ClusterRoleBinding vincula uma ClusterRole em escopo de cluster. Evite curingas e direitos amplos sem necessidade. Uma ServiceAccount é identidade usada por workloads para interagir com a a pê i conforme autorização; restrinja tokens e permissões.
+
+Pod Security Standards definem perfis de segurança como privileged, baseline e restricted. A admissão Pod Security pode aplicar políticas de enforce, audit e warn. Ela não substitui erre bac: erre bac decide quem pode realizar ação na a pê i; admissão avalia se o objeto proposto atende às restrições.
+
+Em uma aplicação de cobrança, execute processos sem privilégios excessivos, reduza capabilities, evite acesso desnecessário ao host e configure contexto de segurança. Separe namespaces e serviços por requisitos. Não presuma que namespace sozinho é isolamento completo.
+
+Verifique autorização com identidades de teste e objetos que deveriam ser rejeitados. Uma configuração em modo audit registra desvios, mas não impede necessariamente a criação.
+
+erre bac responde quem pode pedir a criação de um pod. Admissão responde se o pod solicitado respeita a política. A solicitação pode ser feita por uma identidade autorizada e ainda assim precisar ser negada por configuração insegura. Lembre-se dessas duas avaliações.

@@ -1,0 +1,11 @@
+Em um ambiente a dê, dê esse, o controlador de domínio concentra funções essenciais para identidade. Não deve ser administrado como uma estação comum de trabalho, usada para navegação, correio e tarefas variadas.
+
+Hardening começa por reduzir serviços e software desnecessários, proteger acesso administrativo e aplicar baselines e correções compatíveis. Restrinja quem pode administrar, utilize estações e contas adequadas às tarefas privilegiadas e minimize exposições de rede. Proteja os segredos e mecanismos de autenticação; revise protocolos e configurações legadas conforme suporte e impacto. Planeje mudanças em vez de desativar componentes essenciais sem teste.
+
+A detecção deve observar alterações inesperadas em grupos e objetos críticos, políticas, tentativas de autenticação, eventos de replicação e outras atividades relevantes. Um sinal isolado não prova ataque. A investigação autorizada correlaciona registros de controladores, endpoints e mudanças administrativas, preservando evidências.
+
+Mitigação pode exigir revogação de acessos, contenção, recuperação de componentes confiáveis e revisão de credenciais e relações de confiança conforme plano. Recuperar o diretório é tarefa sensível: valide integridade e dependências antes de retomar operações. Testes de recuperação e cópias protegidas são essenciais.
+
+Use políticas de segurança com escopo e verificação de aplicação. Um controlador protegido por firewall mas administrado por credenciais expostas continua vulnerável. A proteção do domínio combina controles de identidade, configuração, rede, detecção e recuperação.
+
+O ponto central é o alcance. Se uma estação comum for comprometida, o impacto pode ser limitado. Se um controlador de domínio for comprometido, a capacidade de afetar identidades e confiança pode ser bem maior. Isso justifica tratamento prioritário.

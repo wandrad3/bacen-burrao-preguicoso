@@ -1,0 +1,11 @@
+Desenhe mentalmente quatro camadas de um serviço de transferências: acesso do usuário, gateway, motor de decisão e persistência. A arquitetura de segurança define fronteiras, relações de confiança, fluxos, identidades e mecanismos que protegem esses componentes. Não é uma lista de produtos comprados.
+
+Defesa em profundidade combina controles complementares para que a falha de uma barreira não exponha automaticamente tudo. Na entrada, autenticação e proteção de tráfego; nos serviços, autorização e identidade própria; no armazenamento, acesso limitado, proteção de dados e recuperação; em todas as camadas, evidência e monitoramento. Evite dependências comuns que derrubem simultaneamente as proteções. Se todas as decisões confiam em um único componente mal configurado, várias camadas podem falhar juntas.
+
+O desenho precisa partir do risco institucional: criticidade, obrigações, ameaças, dependências e objetivos do processo. A segmentação de rede ajuda a reduzir alcance, mas não substitui autorização de negócio. Proteção da comunicação não comprova autenticidade de uma decisão interna.
+
+Registre requisitos, arquitetura aprovada, interfaces permitidas e exceções. Um teste de arquitetura pode verificar que a indisponibilidade de um componente não produz acesso aberto por padrão. Monitore desvios do desenho e revisite as premissas quando a aplicação muda.
+
+Uma arquitetura boa não precisa ter o maior número de ferramentas: precisa tornar explícita a relação entre risco, controle e responsabilidade.
+
+Se o gateway deixa passar uma requisição, o serviço ainda deve conferir a ação. Essa independência reduz o alcance da falha. A arquitetura precisa mostrar onde existem barreiras diferentes e onde elas compartilham dependências, para evitar uma defesa em profundidade apenas no papel.

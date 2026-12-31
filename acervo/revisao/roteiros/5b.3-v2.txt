@@ -1,0 +1,11 @@
+Uma conta aparentemente comum pertence a um grupo que, por associação indireta, recebe permissão administrativa. O inventário de contas privilegiadas baseado apenas no nome ou em um grupo conhecido não captura todo o risco.
+
+Mapeie permissões efetivas, grupos aninhados, delegações, direitos de acesso, relacionamentos de serviço e contas com funções sensíveis. Privilégio pode surgir por caminho indireto, não apenas por participação explícita em grupo administrador. Separe contas de trabalho rotineiro e administração, limite delegações e monitore mudanças relevantes. A estratégia de acesso privilegiado deve proteger credenciais e dispositivos utilizados para tarefas críticas.
+
+Registros de autenticação, alterações de grupos e permissões, uso administrativo e criação de contas ajudam a detectar desvios. Correlacione origem, identidade, alvo, período e contexto. Uma autenticação fora do padrão é sinal para investigação; não prova comprometimento. Comunicação inesperada de uma conta de serviço, alterações sem mudança autorizada ou privilégios recém-concedidos são exemplos de hipóteses a avaliar.
+
+Garanta integridade, centralização e retenção conforme política. Evite que o mesmo agente com poder de alterar recursos consiga impedir toda auditoria sem registro independente. A proteção de endpoints e credenciais contribui para reduzir exposição.
+
+Uma revisão eficaz verifica se acessos perigosos foram removidos e se as contas que deveriam permanecer autorizadas continuam operando.
+
+A conta pode não aparecer na lista de administradores diretos e ainda assim ter poder crítico. A auditoria deve seguir a cadeia de direitos. O log complementa esse exame ao mostrar mudanças e uso, não apenas a configuração atual.

@@ -1,0 +1,11 @@
+Texto original: “The analysts reviewed the alerts because several users reported unusual activity. Although the alerts were similar, they did not necessarily have the same cause. Therefore, the analysts investigated each event separately.”
+
+Conectores organizam relações. Because introduz causa ou justificativa; although introduz concessão; therefore indica conclusão ou consequência. Em contraste, however e nevertheless podem funcionar como marcadores de oposição ou ressalva. Unless significa a menos que, e despite costuma introduzir concessão com substantivo ou forma em ing, conforme a estrutura.
+
+Pronouns retomam referências. They na segunda frase se refere mais naturalmente a the alerts, pelo sentido: alertas semelhantes não precisam ter a mesma causa. A proximidade de um substantivo não resolve todo caso; concordância e coerência são necessárias. This, that e which também podem retomar informação ou relação anterior. Pergunte qual interpretação torna o enunciado consistente.
+
+Inferência deve ser sustentada: o texto não confirma que os usuários sofreram fraude. Indica que houve relatos e investigação, e que semelhança não prova causa idêntica. Necessarily com negação enfraquece uma generalização: “not necessarily” não significa necessariamente não; significa que a conclusão não é obrigatória.
+
+Observe termos que restringem intensidade: some, many, most, all, only, at least. O texto pode afirmar alguns casos sem autorizar generalização. Responda com base na passagem, não em uma hipótese técnica que pareceria plausível fora dela.
+
+Não escolha o substantivo mais próximo automaticamente. Substitua they por the alerts e releia a frase. A estrutura e o sentido permanecem coerentes. Em seguida, leia not necessarily: o autor evita afirmar que todos os alertas têm causa igual.

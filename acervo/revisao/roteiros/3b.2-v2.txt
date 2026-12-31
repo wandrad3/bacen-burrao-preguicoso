@@ -1,0 +1,9 @@
+Dois itens aparecem no painel sonar quiúb de uma aplicação financeira. Um alerta aponta uma vulnerabilidade reconhecida pela regra. O outro indica um uso sensível que precisa de revisão. A segunda categoria, Security Hotspot, apresenta código relevante à segurança cujo risco depende do contexto. Um uso de criptografia, por exemplo, pode ser adequado ou inadequado conforme finalidade, parâmetros e gestão das chaves.
+
+A avaliação de um hotspot exige ler o contexto, compreender as recomendações e decidir com evidências se a implementação é segura ou requer mudança. Não é correto tratar todo hotspot como vulnerabilidade confirmada, nem arquivá-lo automaticamente. Vulnerabilidades, por sua vez, também exigem investigação e correção proporcional ao impacto. A classificação e a interface podem variar conforme versão e modo de qualidade da ferramenta.
+
+Quality profiles selecionam regras aplicadas a linguagens; quality gates estabelecem condições de aprovação da análise, podendo incluir segurança e qualidade do código novo. O gate não transforma código analisado em software certificado. Métricas de duplicação, cobertura de testes ou confiabilidade são úteis, mas não substituem investigação de uma quebra de autorização.
+
+Um banco hipotético adota uma política de revisão de hotspots antes da entrega. A evidência é a decisão fundamentada vinculada ao código analisado, mais a validação depois de uma alteração. Uma equipe que só altera o status para passar pelo gate produz um indicador bonito e uma avaliação frágil. Acompanhe o que a ferramenta mede, o que fica fora e quem assumiu a decisão.
+
+O painel informa que há um hotspot relacionado ao gerador de números aleatórios. Antes de decidir, descubra se ele gera uma senha ou apenas escolhe a cor de um cartão visual. Finalidade e contexto mudam a conclusão. Esse raciocínio vale mais que decorar a cor do alerta.

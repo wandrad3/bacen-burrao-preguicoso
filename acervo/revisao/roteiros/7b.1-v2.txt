@@ -1,0 +1,11 @@
+Uma falha simultânea afeta o serviço de pagamentos, o ambiente de relatórios e o portal interno. Todos os proprietários consideram suas aplicações prioritárias. A análise de impacto nos negócios, bía, ajuda a fundamentar essa decisão.
+
+A bía identifica processos, dependências, recursos, obrigações, consequências e evolução do impacto com o tempo. Considera perdas financeiras, danos operacionais, atendimento, exigências legais e reputação conforme o contexto. Ela responde o que acontece se um processo ficar indisponível e por quanto tempo suas consequências podem ser toleradas. A avaliação de riscos, por sua vez, examina também cenários de ameaça e probabilidade.
+
+Um mapa de dependências pode revelar que o serviço principal depende de identidade, mensageria e banco de dados. Restaurar apenas a interface de pagamentos não recupera a função. Pessoas, instalações, energia, fornecedores e canais de comunicação também podem ser críticos. O tempo de recuperação precisa ser coordenado entre dependentes e dependências.
+
+Resiliência inclui capacidade de resistir, adaptar-se, responder e recuperar operações diante de eventos adversos. Estratégias de continuidade podem usar processos alternativos, redundância, capacidade degradada e planos de substituição. Não há garantia de operação normal durante todo desastre.
+
+A bía deve ser revisada quando processos, volumes, obrigações ou arquitetura mudarem. Documente critérios de criticidade e valide com áreas de negócio, pois prioridades técnicas e impacto institucional podem divergir.
+
+O serviço que aparece na tela pode depender de componentes invisíveis ao usuário. Se uma dependência não voltar, o serviço continuará indisponível. Por isso o plano de recuperação deve nascer de uma visão de processo e não apenas de uma lista de servidores.

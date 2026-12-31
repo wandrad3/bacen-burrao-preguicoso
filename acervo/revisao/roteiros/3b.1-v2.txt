@@ -1,0 +1,9 @@
+Em uma revisão de código, o Burrão procura a palavra senha em todos os arquivos. A busca encontra comentários, mas perde uma falha em que uma entrada externa percorre vários métodos até uma operação sensível. côud quiu él trabalha com uma representação consultável do código, permitindo formular consultas que expressam propriedades sintáticas, semânticas e fluxos.
+
+Uma análise típica envolve criar uma base côud quiu él de uma linguagem suportada, executar consultas ou suites e interpretar os resultados. Consultas podem identificar caminhos entre uma fonte de dados não confiável e um destino sensível, considerados os modelos e sanitizadores conhecidos. O GitHub code scanning apresenta alertas para investigação, incluindo local e contexto de análise. Code scanning também pode integrar resultados de outras ferramentas em formatos suportados.
+
+Um alerta de fluxo não prova que um incidente ocorreu. É uma hipótese técnica que deve ser examinada na versão analisada; verifique entradas, condições, controles e impacto. A análise de uma linguagem ou biblioteca não suportada pode exigir outra ferramenta. Modelagem incompleta e caminhos fora do escopo também limitam cobertura.
+
+Imagine dois projetos distintos: um processa dados de arquivos internos e outro recebe requisições públicas. A mesma operação sensível pode adquirir relevância diferente. Ajuste consultas e políticas ao contexto, sem esconder alertas úteis. Uma correção deve ser confirmada na nova análise e, quando necessário, por teste que reproduza a condição de segurança. O registro liga achado, mudança revisada e validação, em vez de contar somente alertas fechados.
+
+Não confunda busca textual com análise de fluxo. Um dado começa em um campo, muda de nome ao passar por métodos e só depois chega a uma operação. A consulta pode modelar essa relação. A confirmação, contudo, continua dependendo da semântica e do contexto real.

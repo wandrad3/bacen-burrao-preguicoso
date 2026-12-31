@@ -1,0 +1,9 @@
+Um banco fictício sofre uma interrupção às dez da manhã. Seu objetivo de tempo de recuperação é duas horas. Seu objetivo de ponto de recuperação é quinze minutos. São erre tê ó e erre pê ó. O primeiro indica o intervalo objetivo para restabelecer a capacidade definida; o segundo indica até que ponto anterior ao evento se admite retornar, expressando a janela de perda tolerável de dados.
+
+O serviço retorna às onze e quarenta. O último estado recuperado é de nove e cinquenta. Nesse exemplo, o tempo de recuperação foi uma hora e quarenta, dentro do erre tê ó; a janela de dados foi dez minutos, dentro do erre pê ó. Se a aplicação voltasse rapidamente mas perdesse uma hora de registros, o erre tê ó poderia ser atendido e o erre pê ó descumprido.
+
+pê cê ene, plano de continuidade de negócios, organiza a manutenção ou retomada de processos, inclusive alternativas, comunicação, responsabilidades e recursos. pê erre dê, plano de recuperação de desastres, concentra-se na recuperação de sistemas e infraestrutura conforme o contexto. São planos complementares e podem estar integrados em um conjunto maior de contingência.
+
+Os objetivos são definidos com as áreas de negócio pela análise de impacto e dependências. Backup, replicação, redundância, pessoas e testes precisam ser compatíveis com esses objetivos. Uma estratégia tecnicamente rápida pode não atender à consistência de dados. Medir apenas a subida do servidor também não comprova retorno de funcionamento do processo.
+
+Faça a conta de novo: quinze horas até dezesseis são sessenta minutos. Quatorze e quarenta até quinze são vinte minutos. Não some as duas medidas. Cada uma representa um objetivo diferente que precisa ser validado no exercício.

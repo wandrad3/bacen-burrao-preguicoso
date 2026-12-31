@@ -1,0 +1,9 @@
+Uma conta de administração de banco de dados é compartilhada por cinco profissionais. O log mostra que a conta alterou uma configuração, mas não identifica a pessoa. A senha raramente muda, porque vários serviços dependem dela. Isso é um problema de governança de credenciais privilegiadas.
+
+pám, gestão de acesso privilegiado, identifica contas sensíveis, controla concessão e uso, protege credenciais e gera rastreabilidade. Pode abranger pessoas, contas de serviço, identidades de automação e acessos de fornecedores. Um cofre facilita guarda, entrega controlada e rotação; é preciso detectar credenciais fora do cofre e tratar dependências antes de rotacionar.
+
+Em um desenho melhor, profissionais se identificam individualmente e solicitam acesso a uma finalidade autorizada. O sistema pode fornecer uma sessão intermediada sem revelar a senha em claro, se suportado. Contas de serviço devem ter escopo restrito e mecanismos de rotação compatíveis. Quando possível, prefira identidades de workload com credenciais temporárias em vez de senha permanente.
+
+A proteção do cofre exige segregação, autenticação forte, acesso de emergência, alta disponibilidade, auditoria e procedimentos de recuperação. O próprio sistema pám concentra poder, tornando-se ativo crítico. Inventário, política, registros de retirada ou uso e comprovação de rotação ajudam a avaliar a efetividade. Não basta contabilizar senhas armazenadas.
+
+Se o auditor sabe que a conta administrador foi utilizada, mas não sabe quem a utilizou, a rastreabilidade é insuficiente. Identidade individual, cofre e sessão intermediada podem complementar-se. A próxima aula trata de limitar também a duração e o alcance do privilégio.

@@ -1,0 +1,11 @@
+Texto original: “The new policy may reduce exposure, but it does not actually guarantee that all credentials will be protected. Administrators must review access regularly, and they should investigate unexpected changes.”
+
+May expresses possibility, não certeza. Must indica obrigação ou necessidade mais forte no contexto, enquanto should frequentemente indica recomendação ou expectativa. Will nas estruturas de futuro não garante que qualquer evento seja inevitável; a frase acima contém negação de garantia. Actually significa na verdade, de fato, não atualmente. Para atualmente, expressões como currently ou at present são usuais.
+
+O significado de exposure em segurança é exposição, mas em outros contextos pode indicar experiência, divulgação ou contato. Credentials refere-se a credenciais; policy pode ser política ou diretriz. Sempre teste a tradução no argumento. False friends comuns incluem eventually, que significa por fim ou em algum momento, não necessariamente eventualmente no sentido de ocasionalmente; pretend significa fingir, não pretender.
+
+Tempos e aspecto fornecem pistas. Present simple descreve fatos ou práticas habituais; present continuous pode indicar atividade em progresso; present perfect conecta acontecimento anterior a situação presente; past simple situa ação passada. Estruturas passivas como “access was revoked” destacam o acesso revogado, não quem o revogou.
+
+Em questões de substituição, verifique se o sinônimo preserva força e função. Trocar may por must altera possibilidade em obrigação. Leia os modais antes de escolher.
+
+May, might, must e should não são sinônimos. Leia a força que o autor atribui à afirmação. Uma única palavra pode transformar uma recomendação em obrigação, ou uma possibilidade em certeza. Isso costuma decidir questões de compreensão.

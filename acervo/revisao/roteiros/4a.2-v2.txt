@@ -1,0 +1,11 @@
+Um serviço de armazenamento gerenciado tem uma configuração de compartilhamento inadequada. A equipe responsabiliza o provedor porque ele opera a infraestrutura. No modelo de responsabilidade compartilhada, isso não basta para atribuir responsabilidade.
+
+O provedor protege a infraestrutura sob seu controle: instalações, hardware, redes físicas e componentes gerenciados conforme o serviço. O contratante continua responsável por aspectos como identidades, dados, configuração de acessos, uso e aplicações próprias. Em infraestrutura como serviço, administra mais camadas; em software como serviço, administra menos componentes técnicos. Contrato e documentação do serviço especificam responsabilidades, inclusive áreas compartilhadas.
+
+Postura de segurança é a situação das configurações e exposições frente a políticas. Cloud Security Posture Management, ou cê esse pê eme, ajuda a identificar recursos mal configurados, permissões excessivas, exposição e desvios. Não é garantia de compliance nem substitui teste e tratamento. Uma postura boa depende de inventário confiável, políticas, avaliação e resposta.
+
+Em um ambiente fictício, a instituição exige armazenamento privado por padrão, acessos por identidade e revisão de exceções. Políticas automatizadas podem impedir configurações proibidas ou detectar desvios. Analise quem tem permissão para mudar a política; se um administrador pode desativá-la sem revisão, o desenho precisa ser revisto.
+
+Verifique também as responsabilidades do fornecedor em incidentes, recuperação e evidências de controles contratados. Terceirizar serviço não transfere automaticamente toda a prestação de contas institucional.
+
+A pergunta certa não é quem possui fisicamente o servidor. É quem tinha controle sobre a configuração específica que produziu a exposição. O modelo de serviço e o contrato ajudam a responder, e a evidência confirma quem poderia agir.

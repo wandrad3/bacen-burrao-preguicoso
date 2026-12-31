@@ -1,0 +1,11 @@
+Um colaborador está conectado à rede corporativa. Isso não significa que todas as suas solicitações devam ser confiáveis. Zero Trust parte da ausência de confiança implícita baseada apenas em localização física ou de rede.
+
+O Níst SP 800-207 descreve princípios e componentes para proteger recursos. A decisão de acesso considera identidade, dispositivo, recurso, contexto, política e informações disponíveis de risco. O motor de políticas decide, o administrador de políticas coordena a execução dessa decisão e o ponto de aplicação de política permite, monitora ou encerra acesso conforme arquitetura. As funções podem estar distribuídas em diferentes produtos.
+
+Acesso é concedido conforme necessidade, preferencialmente com escopo e duração limitados. Reavaliação pode ocorrer durante a sessão ou em novas solicitações, conforme sinais e capacidade. Se o dispositivo deixa de atender às condições ou surge evidência relevante, a política pode restringir ou revogar o acesso.
+
+Segmentação e microsegmentação reduzem alcance, mas não são sozinhas Zero Trust. A identidade de aplicações e serviços também precisa ser considerada; uma identidade válida não deve conseguir usar qualquer recurso. Evite interpretar confiança zero como bloquear todo acesso ou exigir nova senha para cada pacote. A ideia é verificar explicitamente e controlar risco.
+
+Uma avaliação observa fontes de identidade, política, pontos de aplicação, telemetria e revogação. A compra de uma ferramenta rotulada Zero Trust não comprova a arquitetura.
+
+O usuário pode continuar sendo a mesma pessoa, mas seu dispositivo ou risco pode mudar. A decisão de acesso não deve ser uma autorização ilimitada até o fim do expediente. Reavalie as condições segundo a política aplicável.

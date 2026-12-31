@@ -1,0 +1,11 @@
+Durante um plantão, uma analista precisa reiniciar um serviço crítico. Não necessita administrar todos os servidores durante meses. A política de menor privilégio concede somente direitos necessários à tarefa. Acesso just in time reduz o período da concessão; just enough administration reduz o alcance permitido. São dimensões complementares.
+
+eme efe a exige fatores de categorias distintas, como conhecimento, posse e inerência. Duas senhas não se tornam dois fatores independentes. Para funções privilegiadas, mecanismos resistentes a phishing e políticas contextuais ajudam a reduzir comprometimento, conforme o risco. Autenticação forte não substitui autorização.
+
+A solicitação de privilégio pode indicar justificativa, alvo, duração, aprovação e encerramento automático. Um intermediário de sessão pode controlar acesso, gravar ações conforme política e habilitar auditoria; registre atribuição individual, observando privacidade e proteção dos próprios registros. Defina alertas para padrões anômalos, como acesso fora da janela aprovada.
+
+Acesso de emergência deve continuar disponível em incidentes, mas não ser um atalho permanente: requisitos de custódia, acionamento, registro, revisão e recuperação de credenciais tornam a exceção verificável. Teste periodicamente a operação sem depender apenas do componente que pode estar fora do ar.
+
+Ao terminar o plantão, confira a revogação real. Se a sessão continua privilegiada indefinidamente ou há um token ainda válido, a concessão temporária pode não ter sido efetiva.
+
+Na próxima ocorrência, a analista poderá solicitar apenas a permissão necessária e pelo tempo necessário. A evidência ideal mostra o momento de concessão, os comandos autorizados e a revogação. Não se deve confundir autenticação forte com privilégio mínimo.

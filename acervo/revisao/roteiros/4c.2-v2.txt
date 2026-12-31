@@ -1,0 +1,11 @@
+Uma imagem aprovada no build é implantada em um cluster. Mais tarde surge comportamento inesperado de um processo. Isso demonstra que segurança em execução é uma dimensão diferente da análise anterior.
+
+No build, aplique revisão, análise de dependências, verificação de imagem, integridade e proveniência. Na admissão, políticas podem verificar origem, assinaturas, contexto de segurança, configuração e restrições antes de permitir objetos. A admissão complementa controles do repositório: uma imagem pode ser legítima e ainda solicitar privilégios inadequados.
+
+Durante a execução, telemetria de processos, chamadas de sistema, conexões, eventos do orquestrador e alterações ajuda a identificar anomalias conforme ferramentas disponíveis. Uma política de runtime pode alertar ou bloquear determinados comportamentos, segundo desenho e autoridade. Não confunda ausência de alerta com ausência de ataque. Defina integração com investigação e resposta.
+
+Em uma ocorrência fictícia, uma carga inicia comunicação não esperada. Preserve evidências, valide contexto, aplique isolamento proporcional e investigue imagens, identidade e configuração. O reparo deve ser reproduzível no artefato e no processo de implantação; não altere apenas um contêiner temporário e declare o problema encerrado.
+
+Monitore também host e orquestrador: falhas nessas camadas afetam várias cargas. A cadeia de segurança liga prevenção no código, controle na implantação e capacidade de observar o comportamento real.
+
+Imagine uma imagem que não tinha vulnerabilidades conhecidas no dia da construção, mas depois apresenta comportamento perigoso. O controle anterior não era inútil, apenas não cobria tudo. Teste o fluxo de informação entre os alertas de runtime e a investigação.

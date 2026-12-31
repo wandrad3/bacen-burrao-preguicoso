@@ -1,0 +1,11 @@
+Uma aplicação em Red Hat Enterprise Linux tenta abrir um arquivo que parece possuir permissões Unix suficientes. Ainda assim, o acesso pode ser negado por SELinux. O sistema combina mecanismos que controlam aspectos distintos da execução.
+
+Permissões discricionárias do Linux atribuem direitos de leitura, escrita e execução conforme usuário, grupo e outros. SELinux implementa controle de acesso obrigatório baseado em políticas e contextos, podendo restringir um processo mesmo quando as permissões tradicionais permitem. Em modo enforcing, aplica decisões; permissive registra violações sem impor a mesma negação; disabled desativa o mecanismo. Desabilitá-lo por conveniência reduz uma camada de proteção.
+
+Firewalld fornece gestão de firewall com zonas, serviços e regras conforme arquitetura. Ele controla tráfego, não substitui permissões de arquivo ou autorização de aplicação. Serviços desnecessários devem ser removidos ou desativados conforme a função. Proteja acesso remoto, privilégios administrativos, atualizações, registros e arquivos sensíveis. Sudo permite delegação controlada e rastreabilidade, mas regras amplas exigem revisão.
+
+Uma negativa de SELinux pode indicar contexto ou regra inadequados, ou comportamento não permitido. Investigue registros, política e finalidade antes de corrigir. Não libere tudo apenas para fazer o serviço subir. Avaliações de compliance podem comparar estado do sistema a perfis escolhidos e detectar desvios.
+
+Teste a operação legítima e a restrição indevida em ambiente autorizado. Hardening é redução controlada da superfície, mantendo função e evidências.
+
+Se a aplicação recebe uma negativa, descubra qual camada a produziu. Permissões de arquivo, política SELinux e rede têm objetivos diferentes. Resolver um problema desativando toda a camada pode criar uma exposição desproporcional.

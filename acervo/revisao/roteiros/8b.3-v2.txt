@@ -1,0 +1,11 @@
+Uma instituição comemora que recebeu menos alertas este trimestre. Outra registrou mais tentativas, mas reduziu o tempo de investigação. Qual evoluiu mais? A resposta depende de evidências de capacidade, cobertura e resultados.
+
+Avaliar evolução institucional exige uma situação de referência e metas comparáveis. Prevenção pode ser observada pela cobertura de controles críticos e correção de exposições. Detecção exige capacidade de observar eventos relevantes e investigar evidências. Resposta inclui triagem, autoridade operacional e execução de procedimentos. Recuperação exige retorno demonstrado conforme objetivos e prevenção de recorrência.
+
+O cê esse efe 2.0 organiza resultados em governança, identificação, proteção, detecção, resposta e recuperação. Perfis atuais e alvo ajudam a representar diferenças. Tiers caracterizam rigor de práticas de gestão de risco; não são simplesmente uma escala universal de certificação. O pê pê esse i usa seus próprios instrumentos de maturidade. Não misture metodologias como se fossem idênticas.
+
+Escolha indicadores com denominadores, períodos, fontes e limites. Um aumento de alertas pode ser resultado de maior visibilidade, não piora automática. Compare gravidade, cobertura, tempos e qualidade do tratamento. Exercícios autorizados, testes de continuidade e revisão de incidentes podem gerar evidências de capacidade.
+
+Uma tendência confiável permite decidir prioridades. Se a detecção melhorou, mas a restauração continua falhando, o investimento seguinte pode mirar recuperação, e não necessariamente mais alertas.
+
+Antes de celebrar um número, pergunte o que mudou no instrumento de observação. Se uma fonte importante deixou de enviar registros, a redução de alertas pode indicar cegueira, não segurança. Capacidade precisa ser avaliada em várias dimensões.

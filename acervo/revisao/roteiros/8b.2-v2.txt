@@ -1,0 +1,11 @@
+Um serviço recebe dados de identificação para atender uma solicitação. Depois quer reutilizá-los para finalidade diferente. A ele gê pê dê exige que o tratamento tenha fundamento jurídico e observe princípios como finalidade, adequação, necessidade, segurança, prevenção e responsabilização.
+
+Titular é a pessoa natural a quem os dados se referem. Controlador decide sobre o tratamento; operador trata dados em nome do controlador, conforme as instruções legais. O encarregado atua como canal de comunicação e exerce atribuições previstas na legislação e regulamentação, sem assumir automaticamente todas as decisões do controlador. A a ene pê dê exerce competências de autoridade reguladora.
+
+Dados pessoais sensíveis têm regime específico. Consentimento é uma das bases legais, não a única. Em atividades públicas, verifique finalidade pública, competências legais, transparência e regras correspondentes. Limite o acesso, a coleta e retenção conforme finalidade e fundamento. Pseudonimização reduz exposição, mas não é sinônimo automático de anonimização.
+
+Em incidente que possa causar risco ou dano relevante aos titulares, cabe ao controlador avaliar e comunicar à a ene pê dê e titulares nos termos legais e regulamentares; a Resolução CD/a ene pê dê 15/2024 prevê prazo geral de três dias úteis a partir do conhecimento nas condições previstas, ressalvadas hipóteses específicas. O operador deve apoiar o controlador conforme suas obrigações.
+
+Conformidade envolve segurança e também justificativa do tratamento. Cifrar uma base coletada sem finalidade legítima não resolve todo o problema.
+
+Um fornecedor armazena dados seguindo as instruções de uma instituição. Isso não o torna automaticamente controlador daquela atividade. Observe quem de fato decide finalidade e meios, em vez de decorar nomes de empresas. O papel pode variar conforme o tratamento.

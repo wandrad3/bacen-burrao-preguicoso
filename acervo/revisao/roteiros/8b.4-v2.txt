@@ -1,0 +1,11 @@
+Uma equipe entrega um novo processo de segurança e encerra o projeto. Se ninguém assume operação, manutenção e revisão, a melhoria pode desaparecer após poucos meses. Governança de iniciativas estabelece direção, responsabilidades, priorização, acompanhamento e decisões.
+
+A instância competente deve compreender o risco que motivou a iniciativa e os resultados esperados. Um responsável pela execução coordena atividades, recursos e dependências; proprietários de processos e controles sustentam a operação. Funções de avaliação precisam ter independência apropriada. A governança não é fazer todas as tarefas técnicas em reunião.
+
+Defina metas, cronograma, dependências, condições de aceitação e indicadores. Em um painel fictício, a aquisição de ferramenta está concluída, mas integração de fontes críticas está atrasada. O percentual de tarefas concluídas não representa automaticamente redução de risco. Apresente marcos, resultado, impedimentos e exceções; decisões de repriorizar ou aceitar residual devem ter autoridade e registro.
+
+Na transferência à operação, entregue documentação, treinamento, responsáveis, procedimentos de contingência e plano de manutenção. Acompanhe a evolução com avaliações e ações de melhoria. O programa pê pê esse i prevê acompanhamento de controles segundo instrumentos e planos pactuados; o detalhe depende da estrutura aplicável.
+
+O fechamento de uma iniciativa deve registrar o que mudou, o que ficou pendente e quem acompanha a exposição remanescente. O resultado institucional importa mais que a entrega administrativa.
+
+Uma solução comprada e instalada pode estar apenas no começo de sua jornada. A instituição precisa saber quem responde pela operação, como verifica resultado e quando revisa a decisão. Essa é uma diferença importante entre execução de projeto e governança continuada.

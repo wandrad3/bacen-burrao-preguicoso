@@ -1,0 +1,9 @@
+Um serviço de liquidação precisa assinar uma mensagem. Em vez de carregar a chave privada em memória própria, chama uma interface de um módulo criptográfico. A integração pode utilizar APIs de um cá eme esse ou interfaces padronizadas como pê cá cê esse número onze, conforme a tecnologia. O desenho deve garantir que a identidade do serviço possa usar apenas a chave e as operações necessárias.
+
+O aplicativo calcula ou fornece os dados conforme o mecanismo de assinatura aceito, solicita a operação e recebe o resultado. O verificador deve conhecer o formato, algoritmo, parâmetros e chave pública corretos. Assinar dados sem identificar o contexto pode facilitar uso indevido; vincule a operação à finalidade do sistema e valide requisitos de protocolo.
+
+O agá esse eme tem capacidade e latência finitas. Uma arquitetura precisa prever alta disponibilidade, limites, conexões protegidas, falhas e observabilidade. Tratar indisponibilidade utilizando silenciosamente uma chave de software insegura derrota o objetivo do controle. Teste restauração de configuração, permissões e chaves de acordo com o modelo suportado.
+
+No relatório de auditoria, evidencie a relação entre identidade da aplicação, identificador da chave, horário, tipo de operação e resultado, sem armazenar segredo. Verifique que chaves não exportáveis não sejam entregues pelo fluxo normal e que o acesso administrativo seja separado do acesso de uso. O objetivo é integrar operação criptográfica e política verificável, não apenas adquirir um equipamento.
+
+Teste a assinatura normal e a tentativa de uma identidade sem permissão. O primeiro caso confirma que a integração funciona; o segundo confirma que a política de acesso protege a operação. A disponibilidade também merece teste, pois o agá esse eme pode ser uma dependência crítica.

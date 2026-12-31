@@ -1,0 +1,9 @@
+Uma instituição conserva informações cuja confidencialidade precisa durar vinte anos. Mesmo que não exista hoje um computador quântico capaz de quebrar as chaves utilizadas, um adversário pode coletar tráfego cifrado e guardá-lo. Se o mecanismo de estabelecimento de chaves for vulnerável a uma capacidade futura, parte desse material poderá ser decifrada. Esse cenário é chamado harvest now, decrypt later.
+
+O algoritmo de Shor, executado em um computador quântico suficientemente capaz, resolve problemas matemáticos usados por erre esse a e mecanismos clássicos baseados em logaritmo discreto, incluindo criptografia de curvas elípticas. Afeta estabelecimento de chaves e assinaturas. A ameaça à assinatura envolve falsificação futura, não apenas leitura de mensagens.
+
+Grover acelera busca não estruturada quadraticamente no modelo ideal. Isso não é a mesma redução estrutural de Shor; o impacto sobre chaves simétricas e funções hash deve ser avaliado com tamanho, finalidade e pressupostos. Não conclua que toda criptografia simétrica se torna inútil. Empregar parâmetros adequados continua relevante.
+
+Criptografia pós-quântica usa algoritmos concebidos para resistir a ataques clássicos e quânticos conhecidos. Não exige transportar qubits nem possuir um computador quântico. O Níst atualiza suas recomendações de transição à medida que o cenário evolui; trate prazos americanos como referência técnica, não lei brasileira.
+
+O ponto não é adivinhar o ano em que surgirá um computador quântico relevante. Compare quanto tempo o segredo precisa durar com o tempo necessário à migração e à possível ameaça. Esse raciocínio justifica começar a transição antes que uma quebra seja observada.

@@ -1,0 +1,11 @@
+Uma sala retangular mede oito metros por seis. Para instalar rodapé em todo o contorno, o cálculo do perímetro é dois vezes oito mais seis entre parênteses: 28 metros. Para revestir o piso, a área é oito vezes seis, igual a 48 metros quadrados. Para estimar volume com altura de três metros, multiplique a área por três: 144 metros cúbicos.
+
+Em triângulos, a soma dos ângulos internos é 180 graus na geometria plana euclidiana. A área é base vezes altura dividida por dois. Em triângulo retângulo, o teorema de Pitágoras relaciona catetos e hipotenusa: a² + b² = c². Um polígono convexo de n lados tem soma dos ângulos internos (n - 2) × 180 graus. Em círculo, comprimento da circunferência é 2πr e área é πr².
+
+Figuras semelhantes têm ângulos correspondentes iguais e lados proporcionais. Se a escala linear é duplicada, áreas quadruplicam e volumes crescem por fator oito em sólidos semelhantes.
+
+No plano cartesiano, um ponto é representado por coordenadas (x,y). A distância entre dois pontos deriva de Pitágoras: raiz quadrada da soma dos quadrados das diferenças. Entre (1,2) e (4,6), as diferenças são 3 e 4, então a distância é 5.
+
+Desenhe, marque medidas e confirme a unidade solicitada. O cálculo de área não fornece contorno, e o de volume não fornece área.
+
+Na reta desenhada entre os pontos, imagine um triângulo retângulo com catetos seis e oito. O quadrado de seis é trinta e seis, o de oito é sessenta e quatro. A soma é cem; sua raiz é dez. Não some as distâncias horizontal e vertical quando o problema pede a distância direta.

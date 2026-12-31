@@ -1,0 +1,11 @@
+Dois serviços vivem em namespaces distintos. Um deles trata dados sensíveis; o outro pertence a um ambiente de testes. A equipe presume que a comunicação entre eles está bloqueada. Em Kubernetes, essa conclusão depende das políticas de rede e do plugin de rede que as implementa.
+
+NetworkPolicy seleciona pods por rótulos e define tráfego permitido de entrada e saída, conforme regras. Sem isolamento aplicável, o tráfego pode ser permitido por padrão. Políticas são aditivas e, quando há isolamento nos dois lados, a comunicação precisa ser permitida pela origem e pelo destino. O suporte efetivo depende da implementação cê ene i. Elas não substituem autenticação de serviços ou autorização de aplicação.
+
+Red Hat OpenShift oferece Security Context Constraints, esse cê cê, para governar condições de execução de pods, incluindo privilégios, usuários, volumes e capacidades conforme configuração. esse cê cê não é política de rede. Kubernetes também possui mecanismos próprios para contexto e padrões de segurança de pods.
+
+A defesa combina restrições de execução, separação de identidades e redes, redução de comunicação lateral e observação. Políticas default deny podem restringir fluxos não autorizados, mas devem preservar dependências necessárias, como resolução de nomes segundo arquitetura. Teste comunicações autorizadas e proibidas; uma regra escrita sem implementação funcional não garante isolamento.
+
+Se uma carga é comprometida, essas barreiras reduzem alcance. Não asseguram que todos os fluxos permitidos sejam legítimos.
+
+Uma aplicação em namespace diferente ainda pode conversar com outra se não houver isolamento efetivo. Já uma restrição de contexto de segurança controla como o processo executa. Não confunda agrupamento, tráfego e privilégio de execução.

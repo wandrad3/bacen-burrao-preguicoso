@@ -1,0 +1,9 @@
+A equipe percebe que um classificador de documentos mudou o comportamento após uma atualização de dados. Isso não significa automaticamente erro de programação. Sistemas de IA têm superfícies próprias: preparação de dados, treinamento, componentes de terceiros, inferência, interfaces e integrações.
+
+Envenenamento de dados busca influenciar o aprendizado ou o conhecimento recuperado com material adulterado. Evasão procura induzir uma previsão incorreta na inferência, por meio de entradas manipuladas. Ataques de extração tentam obter informações sobre o modelo ou informações protegidas; inferência de associação procura estimar se determinado registro fez parte do treinamento. Nenhum desses resultados deve ser presumido sem evidência. A injeção de prompt, discutida em outro capítulo, dirige-se sobretudo ao comportamento de aplicações de linguagem.
+
+Proteja a cadeia com origem e integridade dos dados, versões rastreáveis, modelos e dependências revisados, separação de ambientes e acesso controlado. No teste, use conjuntos independentes, cenários adversariais autorizados e métricas por tipo de falha. Limites de consulta e monitoramento de anomalias ajudam a detectar abuso, mas não substituem proteção de informação e isolamento.
+
+O plano de resposta deve permitir suspender uma versão problemática, preservar os artefatos e validar a recuperação antes de reativar. Se houve suspeita de material adulterado, investigue a origem e as transformações, não apenas o resultado de uma consulta. A diferença entre ameaças ao aprendizado e à inferência determina onde procurar evidência e qual controle aplicar.
+
+Se uma previsão errada ocorreu depois da atualização, não conclua logo que houve envenenamento. Compare a versão, os dados e o desempenho anterior. A categoria de ameaça organiza a investigação, não substitui a prova. A segurança do modelo inclui o sistema inteiro que o utiliza.

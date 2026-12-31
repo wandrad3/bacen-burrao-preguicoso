@@ -1,0 +1,9 @@
+Uma aplicação de cálculo de tarifas usa código próprio, dependências externas e configuração em execução. Antes de aprovar a versão, o auditor quer saber qual técnica observa cada parte. sást examina código ou representações do código sem executar a aplicação em uso. Pode detectar caminhos entre entradas e operações perigosas, mas tem limitações diante de regras de negócio, reflexão e contexto externo.
+
+dást observa o comportamento da aplicação em execução, enviando entradas autorizadas e analisando respostas. Não exige necessariamente acesso ao código; depende dos caminhos visitados, configurações e credenciais disponíveis. esse cê a analisa componentes e dependências, identificando versões e riscos associados a bibliotecas. Uma lista de componentes, como uma esse bê ó eme, ajuda a descobrir onde está uma dependência afetada, mas não comprova exploração.
+
+Testes manuais, revisão de código e testes de regras de negócio completam o quadro. Uma autorização errada pode passar despercebida por ferramentas automáticas, embora o cliente consiga acessar uma informação que deveria permanecer restrita. Por outro lado, um alerta estático pode ser um falso positivo. O responsável deve examinar o caminho real dos dados, o alcance e as condições da falha, sem simplesmente desativar a regra.
+
+O tratamento envolve classificar, atribuir responsável, corrigir, retestar e registrar a decisão. Um pipeline pode barrar determinados achados conforme política, permitir exceções justificadas com prazo e preservar evidência. O objetivo não é obter um relatório perfeitamente verde; é reduzir risco e saber o que não foi coberto.
+
+Se um sást termina sem alertas, você liberaria a versão sem testar autorização? Não. A técnica tem um campo de visão, não conhecimento de todas as regras do banco. Ao combinar lentes, documente os pontos cegos e verifique as hipóteses de risco relevantes.

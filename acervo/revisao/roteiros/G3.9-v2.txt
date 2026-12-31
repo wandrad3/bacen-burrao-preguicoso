@@ -1,0 +1,9 @@
+Cinco tempos de resolução de chamados, em minutos, são 2, 3, 3, 4 e 18. A média aritmética é a soma dividida pela quantidade: 30 divididos por 5, igual a 6. A mediana é 3, valor central da lista ordenada. A moda é 3, o valor mais frequente. O caso de 18 minutos elevou a média sem alterar a mediana.
+
+Quando a quantidade de observações é par, a mediana é a média dos dois valores centrais. Pode haver nenhuma moda ou mais de uma, conforme frequências e convenção. Média ponderada multiplica valores por pesos, soma e divide pela soma dos pesos. Não calcule média simples de médias de grupos com tamanhos diferentes sem verificar os pesos.
+
+Dispersão indica quanto os dados variam. Amplitude é máximo menos mínimo, aqui 16. Variância populacional calcula a média dos quadrados dos desvios em relação à média. Desvio padrão é a raiz dessa variância, na unidade original dos dados. Variância amostral usual usa divisor n menos um, conforme a definição solicitada. Não confunda dispersão com valor central.
+
+Duas equipes podem ter média idêntica e tempos muito diferentes: uma consistente e outra com extremos. A escolha da medida depende do objetivo. Mediana resiste melhor a valores extremos; média considera todos os valores; desvio padrão informa espalhamento. Um painel adequado pode combinar medidas, população e período.
+
+Some os tempos: dois, três, três, quatro e dezoito chegam a trinta. Divida por cinco e obtenha seis. O valor central continua três. A diferença evidencia como um tempo extremo pode afetar a média e esconder a experiência mais típica.

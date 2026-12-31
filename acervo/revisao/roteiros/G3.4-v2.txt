@@ -1,0 +1,9 @@
+Um orçamento de 1.000 reais cresce dez por cento, atingindo 1.100. Depois cai dez por cento sobre o novo valor. A queda é 110, não 100. O saldo é 990 reais, redução total de um por cento. Percentuais sucessivos atuam sobre bases diferentes; use fatores multiplicativos.
+
+Dez por cento corresponde a 0,10. Aumento de p por cento multiplica por 1 + p/100; desconto multiplica por 1 - p/100. A variação relativa é (valor final menos inicial) dividido pelo inicial. Pontos percentuais não são variação relativa: de 20% para 25% são cinco pontos percentuais, ou 25% de aumento em relação aos vinte iniciais.
+
+Em juros simples, a cada período incide taxa sobre o principal. Montante M = C(1 + i n). Juros compostos incidem sobre o montante acumulado: M = C(1 + i)^n. A taxa e o prazo precisam estar na mesma unidade. Em exemplo didático, 1.000 reais a 10% por dois períodos dão 1.200 em juros simples e 1.210 em compostos. Não presuma que o problema trata de investimento real: taxas, tributos e condições podem modificar resultados concretos.
+
+Em questões de taxa equivalente composta, compare fatores acumulados, não apenas multiplique mecanicamente a taxa mensal. A técnica de resolução é definir capital, taxa, período, base e regime.
+
+De quarenta por cento para cinquenta são dez pontos percentuais, mas a base era quarenta. Dez sobre quarenta dá um quarto, isto é, vinte e cinco por cento. Leia qual medida pede a banca: diferença em pontos ou variação relativa.

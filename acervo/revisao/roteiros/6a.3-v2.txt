@@ -1,0 +1,9 @@
+Em uma arquitetura nova, o engenheiro recebe três padrões Níst pós-quânticos publicados em 2024. Não escolha pela sigla mais bonita. fíps duzentos e três define eme ele kém, mecanismo de encapsulamento de chaves baseado em reticulados. Sua finalidade é estabelecer segredo compartilhado entre participantes; esse segredo pode alimentar uma estratégia de cifragem de dados. Não substitui diretamente toda cifragem simétrica.
+
+fíps duzentos e quatro especifica eme ele dê esse a, algoritmo de assinatura digital também baseado em reticulados. fíps duzentos e cinco especifica esse ele agá dê esse a, assinatura digital sem estado baseada em hash. Ambos servem para assinar e verificar, mas têm características de tamanho, desempenho e implementação diferentes. Os três padrões são derivados, respectivamente, de Kyber, Dilithium e SPHINCS+. Não confunda nomes de submissões com todas as especificações finais.
+
+A escolha deve observar uso: troca de segredos, autenticidade de software, identidade de serviços ou verificação de documentos. Interoperabilidade, bibliotecas, protocolos, certificados, módulos de chaves, capacidade de mensagens e desempenho precisam ser testados. Uma migração não consiste em trocar um nome em um arquivo de configuração.
+
+Uma abordagem híbrida combina mecanismos clássicos e pós-quânticos conforme protocolo e construção avaliados; não basta concatenar chaves aleatoriamente. Consulte o estado dos padrões e recomendações atuais antes de implantar. Em uma questão, identifique primeiro o serviço criptográfico exigido.
+
+Decore pela tarefa, não apenas pelos números. O duzentos e três ajuda a estabelecer um segredo; o duzentos e quatro e o duzentos e cinco tratam de assinaturas. Se uma aplicação verifica a origem de uma atualização, isso aponta para assinatura, não para encapsulamento.

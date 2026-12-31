@@ -1,0 +1,11 @@
+Um pipeline compila a aplicação e envia uma imagem para o registry. Ele recebe token com acesso amplo ao código, credenciais de produção e permissão de publicação. Se uma etapa de terceiro for comprometida, essa combinação amplia o impacto.
+
+Integração e entrega contínuas automatizam construção, testes, empacotamento e distribuição. Cada execução deve usar identidade e permissões mínimas. Credenciais federadas de curta duração, quando suportadas, reduzem a necessidade de segredos persistentes. Proteja parâmetros e ambientes; não entregue segredos de produção a builds originados de código não confiável.
+
+A integridade do artefato exige identificar versão de origem, dependências, ambiente de build e resultado. Proveniência e atestados descrevem informações verificáveis sobre como o artefato foi produzido; assinatura protege autenticidade e integridade conforme política. esse bê ó eme lista componentes e auxilia análise de dependências, não constitui prova de produção segura.
+
+Controle ações e ferramentas de terceiros, dependências e runners. Separe permissões de leitura, escrita no registry e deploy. Exija revisão de alterações no próprio workflow. A política de promoção deve garantir que o artefato testado seja o mesmo implantado, evitando reconstruções não rastreáveis.
+
+Em uma auditoria, relacione commit, execução, digest, verificações e destino. Se o pipeline apenas informa sucesso mas não permite rastrear o artefato, falta uma evidência relevante.
+
+A etiqueta de uma imagem pode apontar para conteúdo diferente depois de uma alteração. O digest permite comparar o conteúdo específico. O processo deve verificar se o artefato entregue corresponde ao que foi analisado e aprovado.

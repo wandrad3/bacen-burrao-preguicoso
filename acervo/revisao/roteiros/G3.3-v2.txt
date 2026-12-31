@@ -1,0 +1,11 @@
+Um lote de dados contém 6 gigabytes. Em uma questão que explicitamente usa unidades decimais, isso corresponde a 6.000 megabytes. Se a taxa constante de processamento for 250 megabytes por minuto, a duração é 6.000 divididos por 250, ou 24 minutos. Não misture unidades decimais e binárias: quando a questão usa GiB e MiB, a relação é 1.024.
+
+Inteiros incluem negativos e zero; racionais podem ser representados por fração de inteiros com denominador não nulo; reais incluem racionais e irracionais. A ordem usual de operações resolve parênteses, potências, multiplicação e divisão, adição e subtração, respeitando precedência. Subtração de negativo equivale a adicionar seu oposto.
+
+Proporcionalidade direta significa razão constante: em velocidade constante, distância cresce proporcionalmente ao tempo. Inversa significa produto constante: se trabalhadores equivalentes realizam quantidade fixa de trabalho sem interferências, mais trabalhadores reduzem tempo proporcionalmente. No mundo real, dependências e gargalos podem invalidar esse modelo, mas utilize as hipóteses dadas no problema.
+
+Converta medidas antes de operar. Um metro tem cem centímetros; um metro quadrado tem dez mil centímetros quadrados; um metro cúbico tem um milhão de centímetros cúbicos. Um litro corresponde a um decímetro cúbico. Uma hora contém sessenta minutos. Para massa, um quilograma contém mil gramas.
+
+Escreva unidade em cada etapa. Se o resultado de uma divisão de dados por taxa sai em megabytes, revise: o esperado é tempo.
+
+Não multiplique a duração por seis quartos nesse caso. Como o trabalho é fixo e o modelo é inverso, quatro vezes doze dá quarenta e oito. Dividindo por seis, chegamos a oito horas. Observe se o problema realmente permite supor produtividade constante.

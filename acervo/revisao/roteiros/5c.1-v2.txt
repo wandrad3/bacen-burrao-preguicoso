@@ -1,0 +1,11 @@
+Uma estação Windows 11 usada para análise de risco e um Windows Server de aplicações possuem necessidades diferentes. Ambos precisam de configuração segura, mas não necessariamente da mesma política. Uma baseline é conjunto de configurações de referência aprovado para função, versão e contexto.
+
+Em Windows, políticas podem controlar acesso, privilégios locais, firewall, auditoria, proteção de credenciais, recursos de execução, atualizações e proteção de dados. Recursos como BitLocker e mecanismos de proteção de credenciais podem exigir hardware, edição e configuração compatíveis. Antimalware e ê dê erre complementam prevenção e visibilidade. Nenhum recurso deve ser considerado ativo apenas por estar disponível no produto.
+
+Windows Server deve ter serviços e funções estritamente necessários, administração protegida e configuração adequada a sua exposição. Em estações, limite administração local, proteja credenciais, atualize e controle aplicativos e dados. Aplique políticas por meio de mecanismos de gestão suportados, valide escopo e documente exceções.
+
+Uma mudança de baseline pode quebrar um serviço legado. Teste em ambiente representativo, avalie dependências e planeje correção ou exceção com prazo. Não adote desativação indiscriminada de controles para recuperar compatibilidade.
+
+Na auditoria, compare configuração efetiva com referência, verifique divergências e teste mecanismos críticos. Uma gê pê ó configurada não comprova, por si só, que todos os equipamentos receberam e aplicaram a configuração.
+
+A mesma configuração pode ser adequada a um servidor e incompatível com outro papel. O processo de hardening exige referência, escopo, teste e tratamento de desvios. A segurança não é simplesmente copiar uma lista de valores.

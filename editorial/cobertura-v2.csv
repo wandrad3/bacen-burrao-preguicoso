@@ -1,0 +1,132 @@
+grupo;subitem_edital_indicativo;capitulos
+especificos;1.1;1a.1, 1b.1, 1b.3, 1b.4
+especificos;1.2;1a.1, 1b.1, 1b.2, 1b.4
+especificos;1.3;1a.1, 1a.2, 1a.3, 1c.1, 1c.2
+especificos;1.4;1a.1, 1a.2, 1a.3, 1c.1, 1c.2
+especificos;1.7;1b.2, 1b.3, 1c.1, 1c.3
+especificos;1.8;1b.3, 1c.3
+especificos;1.5;1c.2
+especificos;1.6;1c.3
+especificos;2.1;2a.1
+especificos;2.3;2a.2
+especificos;2.6;2a.2
+especificos;2.4;2a.3
+especificos;2.5;2a.3
+especificos;2.2;2a.4
+especificos;2.7;2b.1
+especificos;2.11;2b.1, 2c.3
+especificos;2.8;2b.2, 2b.3
+especificos;2.9;2c.1, 2c.3
+especificos;2.10;2c.2
+especificos;3.1;3a.1, 3a.2
+especificos;3.5;3a.1, 3a.2, 3a.3, 3b.3
+especificos;3.3;3a.2, 3a.3
+especificos;3.2;3a.3, 3b.1, 3b.2
+especificos;3.4;3b.1, 3b.2, 3b.3
+especificos;3.6;3c.1, 3c.3
+especificos;3.7;3c.1, 3c.2
+especificos;3.9;3c.2, 3c.3
+especificos;3.8;3c.3
+especificos;6.1;6a.1, 6a.2
+especificos;6.2;6a.2
+especificos;6.3;6a.3
+especificos;6.4;6a.4
+especificos;6.5;6b.1
+especificos;6.6;6b.2
+especificos;6.7;6b.3
+especificos;6.8;6c.1
+especificos;6.9;6c.1
+especificos;6.10;6c.2
+especificos;6.11;6c.2
+especificos;7.1;7a.1
+especificos;7.2;7a.2
+especificos;7.3;7a.2
+especificos;7.4;7a.3
+especificos;7.6;7a.3
+especificos;7.7;7a.3
+especificos;7.5;7a.4
+especificos;7.8;7a.4
+especificos;7.9;7b.1
+especificos;7.10;7b.1, 7b.2
+especificos;7.11;7b.2, 7b.3
+especificos;7.12;7b.3
+especificos;8.1;8a.1
+especificos;8.2;8a.1, 8a.2
+especificos;8.3;8a.2, 8a.3
+especificos;8.4;8a.3
+especificos;8.5;8b.1, 8b.2
+especificos;8.7;8b.3
+especificos;8.6;8b.4
+especificos;4.1;4a.1
+especificos;4.5;4a.1, 4a.2
+especificos;4.3;4a.2, 4a.4
+especificos;4.2;4a.3
+especificos;4.4;4a.4
+especificos;4.6;4b.1, 4b.2, 4b.3
+especificos;4.7;4b.1
+especificos;4.8;4b.1, 4b.2
+especificos;4.9;4b.3
+especificos;4.10;4c.1, 4c.2
+especificos;4.11;4c.2
+especificos;5.1;5a.1
+especificos;5.2;5a.1
+especificos;5.3;5a.2
+especificos;5.7;5a.3
+especificos;5.4;5b.1
+especificos;5.5;5b.1, 5b.3
+especificos;5.6;5b.2, 5b.4
+especificos;5.12;5b.3, 5c.3
+especificos;5.13;5b.3, 5c.1, 5c.3
+especificos;5.8;5c.1, 5c.2
+especificos;5.9;5c.1
+especificos;5.10;5c.1, 5c.2
+especificos;5.11;5c.3
+gerais;Português 5.5;G1.1
+gerais;Português 1;G1.2
+gerais;Português 2;G1.2
+gerais;Português 4;G1.3
+gerais;Português 4.1;G1.3
+gerais;Português 6.1;G1.3, G1.7
+gerais;Português 3;G1.4
+gerais;Português 5.1;G1.4
+gerais;Português 5.2;G1.5
+gerais;Português 5.3;G1.5
+gerais;Português 5.4;G1.5
+gerais;Português 5.6;G1.6
+gerais;Português 5.7;G1.6
+gerais;Português 5.8;G1.6
+gerais;Português 6;G1.7
+gerais;Português 6.2;G1.7
+gerais;Português 6.3;G1.7
+gerais;Português 6.4;G1.7
+gerais;Português 4.2;G1.8
+gerais;Inglês 1;G2.1
+gerais;Inglês 1.2;G2.1, G2.4
+gerais;Inglês 1.1;G2.2, G2.3
+gerais;Inglês 1.3;G2.3, G2.4
+gerais;Inglês 1.4;G2.4
+gerais;Lógica — proposições, conectivos, equivalências;G3.1
+gerais;Lógica — predicados, quantificadores e conjuntos;G3.2
+gerais;Números, operações, proporcionalidade e medidas;G3.3
+gerais;Porcentagem e juros;G3.4
+gerais;Relações lógicas, raciocínio sequencial, espacial e temporal;G3.5
+gerais;Gráficos, tabelas e problemas matriciais;G3.6
+gerais;Problemas de contagem e probabilidade;G3.7
+gerais;Geometria, medidas e plano cartesiano;G3.8
+gerais;Estatística — média, moda, mediana e desvio padrão;G3.9
+gerais;Legislação e Ética 1.1;G4.1
+gerais;Legislação e Ética 1.2;G4.1, G4.6
+gerais;Legislação e Ética 1.3;G4.1, G4.6
+gerais;Legislação e Ética 2.1;G4.2
+gerais;Legislação e Ética 5.3;G4.2, G4.3
+gerais;Legislação e Ética 2.2;G4.3
+gerais;Legislação e Ética 2.3;G4.3
+gerais;Legislação e Ética 3.1;G4.4
+gerais;Legislação e Ética 3.2;G4.4
+gerais;Legislação e Ética 3.3;G4.4
+gerais;Legislação e Ética 5.1;G4.4
+gerais;Legislação e Ética 4.1;G4.5
+gerais;Legislação e Ética 4.2;G4.5
+gerais;Legislação e Ética 5.2;G4.5, G4.7
+gerais;Legislação e Ética 1.4;G4.6
+gerais;Legislação e Ética 4.3;G4.7

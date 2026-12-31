@@ -1,0 +1,11 @@
+Uma equipe comemora que o backup noturno terminou sem erro. No teste de restauração, descobre que a cópia contém dados incompletos e que a chave necessária está indisponível. O sucesso da tarefa de cópia não demonstra recuperação.
+
+Backup completo copia o conjunto definido. Incremental copia mudanças desde o backup anterior pertinente; na estratégia usual, a restauração exige a base e a sequência de incrementais. Diferencial copia alterações desde o último completo; geralmente exige a base e o diferencial mais recente. Compare tempo de cópia, armazenamento e tempo de restauração. Implementações específicas podem usar snapshots, deduplicação ou mecanismos próprios.
+
+Replicação ajuda a reduzir indisponibilidade e perda, mas pode propagar exclusões, corrupção ou alterações maliciosas. Cópias isoladas, imutabilidade conforme desenho, controle de acesso separado e retenção planejada aumentam a capacidade de recuperação. A regra três-dois-um é uma heurística, não obrigação universal: múltiplas cópias, diferentes meios e uma separada do local principal.
+
+Exercícios devem simular indisponibilidade, verificar integridade, consistência, dependências, chaves e capacidade de operação. Registre duração, ponto recuperado, falhas e correções. Uma restauração em ambiente isolado reduz risco para produção; validar somente arquivos não substitui teste do processo.
+
+O plano precisa definir responsáveis e critérios de retorno, bem como a proteção dos próprios backups.
+
+Quando a banca disser que o backup foi executado, não considere automaticamente o ambiente recuperável. A pergunta pode estar pedindo precisamente a evidência ausente: restaurar, verificar consistência e medir os objetivos. Um backup é parte da estratégia de continuidade, não a estratégia inteira.

@@ -1,0 +1,11 @@
+Um serviço de relatórios precisa consultar a base de leitura, mas não precisa acessar os servidores de administração. Segmentação separa ambientes e fluxos para limitar alcance e aplicar políticas. Exemplos são zonas de rede, sub-redes, VLANs e controles de tráfego entre segmentos. Uma divisão lógica sem regras adequadas pode não produzir isolamento efetivo.
+
+Firewalls aplicam políticas baseadas em características do tráfego. Filtros sem estado avaliam pacotes segundo regras; firewalls stateful acompanham informações de conexões e podem decidir com base no estado. Mecanismos de camada de aplicação inspecionam protocolos conforme capacidade. Um proxy intermediário pode aplicar políticas, autenticação e registro de acessos; proxy reverso recebe solicitações em nome de serviços, e proxy direto atua em nome dos clientes.
+
+Controle de acesso à rede pode avaliar identidade, autorização de dispositivo e conformidade antes de permitir conectividade, conforme arquitetura. Conectividade permitida não substitui a autorização do serviço. Uma regra de rede que permite o tráfego para uma a pê i não concede direito de consultar todos os registros.
+
+Defina fluxos necessários por origem, destino, serviço e finalidade. Prefira restrição adequada, teste dependências e monitore alterações. Regras amplas e antigas devem ter responsáveis e revisão. Um desenho que encaminha todo tráfego por uma única dependência crítica também precisa considerar disponibilidade.
+
+Uma segmentação eficaz reduz movimentos laterais e exposição, mas não elimina a necessidade de detectar e responder a abusos nos caminhos legítimos.
+
+Pense nas rotas necessárias de um serviço, não apenas nas máquinas que existem. Se um servidor pode alcançar toda a rede sem motivo, a superfície cresce. E mesmo um fluxo permitido precisa de autenticação e autorização adequadas na aplicação.

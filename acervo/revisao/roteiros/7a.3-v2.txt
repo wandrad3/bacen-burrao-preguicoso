@@ -1,0 +1,9 @@
+A política determina que privilégios sejam revistos trimestralmente. A equipe apresenta o documento e afirma que o controle está implantado. Um auditor separa avaliação de desenho e avaliação de funcionamento. O desenho verifica se o controle, tal como definido, seria capaz de atingir o objetivo. O funcionamento verifica se ele realmente foi aplicado de maneira consistente.
+
+O Níst SP 800-53A trabalha com métodos de exame, entrevista e teste. Examine política, registros e configuração; entreviste responsáveis para entender execução; teste amostras ou procedimentos autorizados para verificar o resultado. Uma assinatura em uma planilha não prova que acessos indevidos foram revogados. Observe origem das evidências, escopo, período e limitações de amostragem.
+
+Imagine cem contas privilegiadas. O relatório afirma que noventa foram revisadas, mas dez estão fora da população conhecida. O indicador precisa apresentar denominador, definição de revisão, período e casos pendentes. A efetividade deve considerar se desvios foram tratados e se houve redução de exposição, não só quantos relatórios foram produzidos.
+
+Um achado bem formulado registra critério, condição constatada, impacto ou risco, causa investigada e recomendação. A equipe responsável propõe ação com prazo, evidência de encerramento e risco residual. Quando a correção é verificada, a avaliação alimenta melhoria contínua. Não confunda teste pontual com garantia para todo o futuro.
+
+A política pode estar perfeita e a execução falhar. Ou a equipe pode executar uma revisão mal desenhada. A avaliação deve registrar as duas dimensões. Essa distinção permite recomendar a mudança certa: melhorar o desenho, corrigir a operação ou ambos.

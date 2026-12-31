@@ -1,0 +1,11 @@
+Uma analista acessa um portal de gestão de nuvem a partir de uma estação corporativa. Minutos depois, uma tentativa surge de um dispositivo desconhecido. O controle de identidade não precisa tratar as duas solicitações da mesma maneira.
+
+Microsoft Entra ID é serviço de identidade e acesso em nuvem, distinto do Active Directory Domain Services tradicional. Ele autentica usuários e identidades de aplicações e suporta integração com aplicativos e mecanismos de autorização conforme os recursos. i a eme é o conjunto de processos e tecnologias de gestão de identidades e acessos. erre bac atribui direitos por papéis, preferencialmente com escopo restrito. No Azure, erre bac de recursos não é a mesma coisa que papéis administrativos do Entra.
+
+Conditional Access avalia sinais como identidade, aplicativo, dispositivo, localização ou risco, conforme a configuração e licenças. A política pode exigir eme efe a, dispositivo compatível ou bloquear o acesso. É importante distinguir condição de acesso e permissão para agir dentro do recurso. A autenticação não concede automaticamente acesso administrativo.
+
+Identidades de workloads devem usar credenciais e permissões adequadas, preferencialmente sem segredo de longa duração quando há alternativa suportada. Revisões de acesso e remoção de privilégios antigos evitam acúmulo de permissões. A política deve prever exceções justificadas e contas de emergência com monitoramento, evitando bloquear a recuperação.
+
+Teste acesso permitido e negado com critérios claros. Uma política apenas em modo de relatório informa impactos, mas não necessariamente bloqueia o acesso.
+
+Uma pessoa pode apresentar credencial válida e ainda não satisfazer a política do dispositivo. O acesso condicional acrescenta contexto. Depois disso, o serviço deve verificar quais ações estão autorizadas pelo papel atribuído. São decisões diferentes.

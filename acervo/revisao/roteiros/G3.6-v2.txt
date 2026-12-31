@@ -1,0 +1,9 @@
+Uma tabela fictícia mostra incidentes por área. Área A: 20 incidentes em 1.000 dispositivos. Área B: 10 incidentes em 200 dispositivos. A área A teve mais incidentes absolutos; B teve uma taxa maior por dispositivo: cinco por cento contra dois por cento. Cuidado com denominadores diferentes e definição de evento; essa comparação não comprova automaticamente maior risco.
+
+Em gráficos de barras, compare alturas respeitando escala, origem e unidades; eixos truncados podem exagerar diferenças. Gráficos de linhas ajudam a observar séries temporais, mas uma tendência visual não prova causalidade. Gráfico de setores representa partes de um total, e percentuais devem corresponder ao mesmo universo. Leia legenda, período, rótulos e unidades antes de calcular.
+
+Uma matriz organiza números em linhas e colunas. Matriz de ordem m por n possui m linhas e n colunas; a entrada a_ij fica na linha i e coluna j. Somar matrizes exige mesmas dimensões; multiplicação exige que o número de colunas da primeira coincida com o número de linhas da segunda. Cada entrada do produto resulta da soma dos produtos correspondentes da linha com a coluna.
+
+Em um painel, linhas podem representar departamentos, colunas meses, e cada entrada número de ocorrências. A soma por linha fornece total daquele departamento, a soma por coluna total do mês. Não confunda total agregado com média ou proporção.
+
+Leve os números à mesma base: vinte em mil equivale a dois em cem; dez em duzentos equivale a cinco em cem. A comparação de proporções revela algo que o total isolado não mostra.

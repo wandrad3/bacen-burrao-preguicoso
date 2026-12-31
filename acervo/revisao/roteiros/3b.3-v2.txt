@@ -1,0 +1,9 @@
+Em um repositório de pagamentos, o mesmo usuário consegue escrever código, aprovar a própria alteração e iniciar uma publicação. O problema não está apenas no programa: está no processo que transforma código em software executado. GitHub Enterprise oferece recursos de controle e auditoria para repositórios, com diferenças entre hospedagem em nuvem e servidor e entre configurações e licenças.
+
+Regras de branches e rulesets podem exigir pull request, revisões, verificações automáticas e restringir alterações ou exclusões. CODEOWNERS associa caminhos a revisores responsáveis; a exigência de aprovação depende das regras aplicadas. Identidades de automação devem ter permissões mínimas. Segredos não pertencem ao código nem a logs; credenciais federadas e temporárias podem reduzir o risco de exposição quando a plataforma de destino suporta o mecanismo.
+
+Uma verificação obrigatória deve vir de um contexto confiável. Se o autor pode alterar livremente o workflow para fingir que a análise passou, o gate perde força. Proteja as definições de CI, limite ações de terceiros, fixe versões de dependências conforme a política e mantenha a cadeia de evidências entre commit revisado, build e publicação.
+
+O auditor precisa distinguir aprovação do código e aprovação do deploy. Ambientes separados, revisores autorizados e artefatos identificáveis ajudam a reduzir alterações indevidas. O histórico de auditoria e os registros de execução permitem investigar exceções, desde que haja retenção e acesso apropriados. Auditoria não substitui prevenção, mas revela se o processo configurado funcionou.
+
+Ter um botão de aprovação não significa que existe segregação. Se a mesma pessoa controla o código, a regra e o deploy, pode haver uma maneira de contornar o processo. A prova exige que você observe quem realmente pode alterar cada etapa.

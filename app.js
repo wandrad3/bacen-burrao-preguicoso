@@ -2,7 +2,8 @@
 
 const editorial = window.BACEN_EDITORIAL || {capitulos:{},simulados:[],pratica:[],totalPlanejado:0};
 const oldChapters=window.BACEN.capitulos;
-const capitulos=[...oldChapters,...Object.values(editorial.capitulos).filter(c=>!oldChapters.some(x=>x.id===c.id)).map(c=>({id:c.id,titulo:c.title,subitens:c.subitens,paginas:[],pdf:null,roteiro:null,audio:null}))];
+const oldById=new Map(oldChapters.map(ch=>[ch.id,ch]));
+const capitulos=(editorial.ordem || [...new Set([...oldChapters.map(c=>c.id),...Object.keys(editorial.capitulos)])]).map(id=>oldById.get(id)||({id,titulo:editorial.capitulos[id].titulo||editorial.capitulos[id].title,subitens:editorial.capitulos[id].subitens,paginas:[],pdf:null,roteiro:null,audio:null}));
 const simulados=[...editorial.simulados,...window.BACEN.simulados];
 const app = document.querySelector('#app');
 const player = document.querySelector('#player');

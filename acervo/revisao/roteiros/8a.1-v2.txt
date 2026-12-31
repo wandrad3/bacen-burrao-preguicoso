@@ -1,0 +1,9 @@
+Um órgão federal quer elevar sua maturidade em privacidade e segurança. Em vez de inventar cada instrumento do zero, pode recorrer ao Programa de Privacidade e Segurança da Informação, pê pê esse i, conduzido no âmbito do Sistema de Administração dos Recursos de Tecnologia da Informação, síspe.
+
+O pê pê esse i 2.0 é estabelecido pela Portaria SGD/MGI número 9.511 de 2025, vigente desde janeiro de 2026. Seu propósito inclui elevar maturidade e resiliência dos órgãos e entidades integrantes do síspe. Ele articula governança, controles, diagnóstico, orientação, engajamento e acompanhamento. O programa não é um produto tecnológico, uma certificação automática nem uma lei geral de proteção de dados.
+
+O Framework do pê pê esse i reúne controles e medidas de privacidade e segurança, cuja implementação é acompanhada pela estrutura de governança. A página do MGI disponibiliza guias e instrumentos oficiais, inclusive materiais atualizados em 2026. A aplicação obrigatória decorre do âmbito definido na portaria; outras instituições podem usar referências voluntariamente. Não presuma que toda obrigação do síspe recaia automaticamente sobre qualquer instituição financeira.
+
+A estrutura de governança conecta direção, áreas de coordenação, profissionais técnicos e responsáveis pelas ações. O objetivo não é centralizar toda execução no MGI, e sim orientar e acompanhar a capacidade institucional de maneira coordenada. Ao ler uma questão, identifique se ela pergunta finalidade, escopo ou instrumento. A edição do programa e a fonte vigente importam.
+
+Não confunda escopo com utilidade. Uma organização fora do âmbito obrigatório pode aproveitar o framework, mas isso não transforma seus documentos em obrigação universal. Consulte primeiro a portaria e o programa vigente.

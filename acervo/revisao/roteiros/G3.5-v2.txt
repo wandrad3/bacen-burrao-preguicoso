@@ -1,0 +1,11 @@
+Três equipes, Azul, Verde e Cinza, apresentarão relatórios na segunda, terça e quarta, uma por dia. Azul não apresenta na segunda. Verde apresenta depois de Cinza. Azul apresenta na terça. A única disposição compatível é Cinza na segunda, Azul na terça e Verde na quarta.
+
+Esses problemas envolvem relações arbitrárias: não procure conhecimento externo sobre as equipes. Construa uma representação. Tabela de possibilidades cruza pessoas e posições; marque impossibilidades e afirmações. Para ordem, desenhe linha com posições e setas; antes não significa necessariamente imediatamente antes. Para orientação espacial, fixe origem, direção e escala. Em problemas temporais, cuide de virada de dia e duração versus instante.
+
+Sequências numéricas exigem descobrir padrão compatível com os termos e com a regra apresentada. Por exemplo, 3, 6, 12, 24 sugere multiplicação por dois; 2, 5, 10, 17 sugere diferenças 3, 5, 7. Uma sequência finita admite várias regras matemáticas; a questão depende de padrão indicado, contexto e alternativas.
+
+Formação de conceitos e classificação procuram características comuns ou elementos que não pertencem a um grupo. Não use critério inventado quando a questão fornece um explícito.
+
+Para verificar uma conclusão, tente construir um contraexemplo que satisfaça todas as pistas. Se existir, a conclusão não é necessária. Se houver diversas respostas possíveis, não force uma única solução sem justificativa.
+
+Resolva sem memória: risque segunda para Azul e coloque Azul na terça. Sobram segunda e quarta. Verde deve estar depois de Cinza. Logo, Cinza fica na segunda e Verde na quarta. A representação elimina a necessidade de adivinhar.

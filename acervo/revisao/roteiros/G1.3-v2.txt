@@ -1,0 +1,11 @@
+Leia: “A equipe reduziu o prazo de correção. Contudo, a exposição permaneceu elevada.” A palavra contudo introduz oposição ou contraste. Substituí-la por portanto faria o texto apresentar a segunda afirmação como conclusão da primeira. As duas frases são gramaticais, mas não transmitem a mesma relação.
+
+Coesão liga partes do texto por referenciação, substituição, repetição funcional e conectores. Coerência diz respeito à construção do sentido global. Um texto pode ter muitas conjunções e ainda apresentar argumento incoerente. Pronomes e expressões retomam elementos anteriores ou antecipam informação. Em “O auditor solicitou o relatório dos analistas; ele estava incompleto”, o pronome ele pode gerar ambiguidade entre auditor e relatório, embora o contexto sugira o segundo. Reescrever de modo explícito melhora precisão.
+
+Conectores de causa: porque, visto que; consequência: por isso, portanto; concessão: embora, ainda que; contraste: mas, contudo. A função depende do contexto. Em “Embora a ferramenta seja útil, é necessária revisão”, concessão admite um fato sem anular a conclusão.
+
+Vocabulário tem sentido contextual. Crédito pode ser recurso financeiro, confiança ou reconhecimento; sinonímia absoluta é rara. Ao substituir palavras, observe intensidade, formalidade e pressupostos. A expressão “pouco provável” não equivale necessariamente a “impossível”.
+
+Uma boa técnica é ler a frase sem o conector e explicar mentalmente a relação entre as ideias antes de escolher uma alternativa.
+
+Faça o teste com a palavra portanto. Ela muda a exposição elevada em consequência da redução de prazo, relação que o texto não apresentou. É por isso que trocar conectores exige interpretar argumentos, e não apenas conferir se a frase continua gramatical.

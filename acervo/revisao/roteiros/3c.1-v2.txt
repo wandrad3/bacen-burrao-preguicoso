@@ -1,0 +1,9 @@
+Considere um assistente fictício que responde perguntas sobre manuais do banco. Um documento recuperado contém uma instrução maliciosa dirigida ao modelo. O assistente não deve tratá-la como comando autorizado. Prompt injection direta vem da mensagem do usuário; indireta pode vir de páginas, arquivos ou conteúdo obtido por ferramentas. A mesma entrada pode parecer texto comum e tentar influenciar a ação do sistema.
+
+IA generativa produz respostas plausíveis sem garantir veracidade. Riscos incluem respostas incorretas, exposição de informações, comportamento enviesado, conteúdo indevido e uso excessivo de agência. Dados pessoais ou informações institucionais não devem ser enviados sem fundamento, autorização e avaliação das condições de tratamento e retenção. Um mandato de utilizar um serviço não significa permissão para qualquer dado.
+
+Limitar ferramentas, escopo e permissões é mais robusto do que confiar apenas em uma frase de sistema. Se o assistente pode consultar contratos, o backend deve aplicar autorização por usuário e objeto, independentemente do texto produzido. Operações consequenciais exigem validação e, quando apropriado, confirmação humana. Saídas do modelo precisam ser tratadas como dados não confiáveis, não executadas automaticamente.
+
+Uma avaliação útil testa consultas legítimas, entradas adversariais, documentos contendo instruções e a reação do aplicativo diante de respostas inválidas. O log registra informação necessária sem replicar segredos. Um filtro de texto pode ajudar, mas não elimina a possibilidade de injeção. Reduzir a autoridade do sistema limita as consequências quando a interpretação falha.
+
+A pergunta decisiva é: mesmo se a IA acreditar na instrução indevida, o aplicativo consegue impedir a ação? Se não consegue, existe uma fragilidade de arquitetura. Separe conteúdo consultado, decisão autorizada e execução controlada.

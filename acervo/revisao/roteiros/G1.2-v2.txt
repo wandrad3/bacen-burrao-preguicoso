@@ -1,0 +1,11 @@
+Considere este texto original: “A revisão ampliou a cobertura de registros, mas parte dos equipamentos ainda não envia eventos. Por isso, a equipe considera prematuro afirmar que o monitoramento está completo.” Há uma informação positiva, uma ressalva e uma conclusão. Interpretar consiste em reconstruir o que o texto afirma e como sustenta a afirmação.
+
+Compreensão localiza informações explícitas: a cobertura aumentou e há equipamentos sem eventos. Inferência deriva algo sustentado pelo texto: o aumento não basta para comprovar completude. Não se pode concluir, por exemplo, que todos os equipamentos restantes estejam comprometidos. A interpretação deve respeitar condições, intensidade, tempo e alcance.
+
+Tipos textuais descrevem formas de organização, como narração, descrição, exposição, argumentação e injunção. Gêneros são formas socialmente utilizadas, como relatório, notícia, parecer, manual ou anúncio. Um relatório pode combinar exposição, descrição e argumentação. Não existe obrigatoriamente equivalência entre gênero e tipo.
+
+Observe o propósito comunicativo e o leitor: uma norma prescreve, um relatório informa e avalia, uma crônica pode narrar e refletir. Identifique tese, argumentos e exemplos. Em questão FGV, procure alternativas que exageram (“todos”, “nunca”), confundem exemplo com tese ou introduzem explicação não apresentada. Um texto pode sugerir relações sem declarar causalidade.
+
+Retorne à frase exata antes de decidir. Uma interpretação plausível no mundo real pode não ser autorizada naquele texto.
+
+A palavra mas muda a direção do raciocínio. A primeira ideia é favorável; a segunda limita a conclusão. Leia a última frase junto com a ressalva. Não transforme um indício de lacuna em diagnóstico de invasão.

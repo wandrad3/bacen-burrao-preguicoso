@@ -1,0 +1,11 @@
+Uma ordem financeira indevida pode ser barrada antes de sua execução, detectada enquanto ocorre ou tratada depois do alerta. Classificar controles pela função ajuda a escolher combinações sem criar falsa sensação de proteção.
+
+Controles preventivos reduzem a possibilidade de um evento: autenticação, restrição de acesso e aprovação de operações são exemplos. Detectivos identificam ocorrências ou desvios: correlação de registros, verificações de integridade e alertas. Responsivos orientam ou executam ação diante de um incidente, como isolamento autorizado, revogação de credenciais e recuperação. Controles corretivos reparam ou reduzem os efeitos de falhas. Uma capacidade pode exercer mais de uma função conforme a configuração e o objetivo.
+
+Em uma fraude fictícia, a autenticação forte pode dificultar uso de credenciais comprometidas. A autorização por valor e dupla aprovação limitam operações indevidas. A análise de comportamento pode revelar tentativa que escapou da prevenção. O procedimento de resposta permite bloquear transações conforme autoridade, preservar evidências e tratar a causa.
+
+Classificação não é eficiência. Um alerta detectivo sem canal de escalonamento não garante reação a tempo. Uma medida preventiva configurada em somente metade dos serviços pode ser insuficiente. Combine controles que não dependam todos da mesma condição de funcionamento e avalie se as respostas são proporcionais.
+
+O Níst organiza controles em famílias e o cê esse efe em resultados de segurança; nenhum catálogo substitui análise de risco. Descrever objetivo, mecanismo e evidência torna o controle auditável.
+
+Uma porta trancada previne; uma câmera pode detectar; alguém que responde ao alerta executa a ação. Em tecnologia a lógica é parecida, embora um mesmo recurso possa combinar funções. Procure sempre o objetivo da medida no cenário, não só o nome da ferramenta.

@@ -1,0 +1,11 @@
+Na gaveta de um órgão estão uma política de segurança, um procedimento de backup e relatórios de testes. Esses documentos não têm a mesma finalidade. Uma política estabelece princípios e orientações de alto nível; normas e procedimentos detalham regras e execução; evidências mostram o que ocorreu.
+
+O Framework de Privacidade e Segurança da Informação do pê pê esse i 2.0 organiza controles e medidas para orientar a implementação e a evolução da capacidade institucional. Use o guia vigente para entender cada medida, exemplos e objetivos; não substitua a metodologia oficial por uma escala inventada. O MGI disponibiliza modelos de políticas e normas, guias, cartilhas e instrumentos de apoio. Um modelo oficial é ponto de partida, não prova de que uma organização o aplicou.
+
+Considere um órgão que declara possuir gestão de ativos. Para avaliar a implementação, solicite evidências de inventário, responsabilidades, atualização e tratamento de ativos desconhecidos. O controle deve ser adequado ao contexto e verificável. Uma lista de ativos copiada de outro órgão não demonstra aderência.
+
+A avaliação de maturidade utiliza o instrumento aplicável para identificar estágio e lacunas. O resultado deve apoiar priorização, planos de trabalho e acompanhamento, com participação das áreas responsáveis. Não confunda avaliação de uma medida com certificação integral de conformidade legal.
+
+O valor do framework está na ligação entre diretriz, medida, execução e evidência, não na quantidade de páginas produzida.
+
+Imagine encontrar um modelo perfeito de política já preenchido, mas nenhuma restauração testada. A documentação é um avanço, porém a medida ainda precisa de evidências de funcionamento. É nessa passagem que acompanhamento e diagnóstico têm importância.

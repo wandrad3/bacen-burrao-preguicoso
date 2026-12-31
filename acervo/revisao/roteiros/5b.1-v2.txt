@@ -1,0 +1,11 @@
+Uma funcionária muda de setor de atendimento para auditoria. Sua identidade permanece a mesma, mas os direitos necessários mudam. Se a organização apenas adiciona permissões novas, privilégios antigos se acumulam.
+
+Identificação apresenta uma identidade alegada. Autenticação verifica a identidade ou o controle de autenticadores conforme o mecanismo. Autorização decide quais recursos e operações são permitidos. Auditoria registra eventos relevantes para responsabilização. eme efe a combina fatores distintos; por exemplo posse de autenticador e conhecimento, conforme o desenho. Dois segredos memorizados não são por si só dois fatores diferentes.
+
+O ciclo joiner, mover, leaver contempla ingresso, mudança e desligamento. Conceda acesso com aprovação e escopo, revise direitos após mudanças e revogue credenciais e sessões quando necessário. Contas de serviço e identidades de automação precisam de proprietários e ciclo próprio. Evite compartilhar identidades administrativas; privilegie rastreabilidade e segregação.
+
+erre bac organiza direitos com base em papéis; atributos e políticas contextuais podem complementar decisões. Segregação de funções impede que uma identidade acumule ações incompatíveis, como solicitar e aprovar a mesma operação, conforme regras institucionais. Menor privilégio evita direitos desnecessários.
+
+Avalie acessos efetivos, inclusive grupos indiretos, permissões herdadas e tokens existentes. O cadastro correto de um usuário não demonstra que todas as permissões antigas desapareceram. Registre concessões, alterações e revogações com evidências e tratamento de exceções.
+
+Não confunda desligar uma conta com encerrar todas as sessões e eliminar acessos derivados. Dependendo da arquitetura, tokens e outras credenciais podem permanecer utilizáveis. A revogação real deve ser verificada, especialmente em identidades privilegiadas.

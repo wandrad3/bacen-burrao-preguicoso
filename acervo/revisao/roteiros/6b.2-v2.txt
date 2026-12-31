@@ -1,0 +1,11 @@
+A chave de cifragem de um arquivo foi rotacionada ontem. Hoje alguém precisa ler um documento protegido no mês passado. Se a equipe destruiu a chave anterior sem planejar a recuperação, pode ter transformado um controle de segurança em indisponibilidade.
+
+A gestão começa na geração com fonte apropriada de aleatoriedade, parâmetros e finalidade. Depois há ativação, distribuição ou estabelecimento seguro, armazenamento, uso, monitoramento e desativação conforme criptoperíodo. A rotação cria nova chave para novos usos; dados antigos podem precisar continuar acessíveis por chave anterior protegida, ou ser recifrados seguindo processo controlado.
+
+Revogar confiança em uma chave ou certificado comprometido não é apagar imediatamente qualquer material. Avalie uso, impacto, informações protegidas, necessidade de recuperar dados e obrigações de retenção. A destruição deve impedir recuperação quando prescrita, com registro e método adequados. Backup de chaves críticas exige proteção, controle e teste, sem confundir backup indiscriminado com política de recuperação.
+
+Segregue quem administra o módulo, quem usa chaves e quem audita. Mecanismos de dupla autorização ou controle dividido podem ser úteis conforme o risco. Registre criação, mudança de status, uso sensível e incidentes sem gravar material secreto. O inventário deve distinguir chaves ativas, antigas autorizadas para uso limitado, comprometidas e destruídas.
+
+A política precisa explicitar quais operações podem usar cada chave e como responder à perda ou exposição.
+
+Quando ouvir rotação, pergunte: o que acontece com aquilo que já foi protegido? A chave nova pode servir aos dados novos, mas a chave anterior talvez continue necessária por um período. A resposta deve estar na política e não na improvisação durante uma falha.

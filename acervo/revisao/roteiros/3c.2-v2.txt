@@ -1,0 +1,9 @@
+Um piloto classifica solicitações de clientes com alta taxa de acerto. O comitê de segurança recebe a proposta de disponibilizá-lo a todos os atendentes. Antes de aprovar, precisa saber quem será afetado, quais dados serão processados, quais falhas têm maior consequência e quem responde pela operação.
+
+O a i, erre eme efe do Níst organiza a gestão em Govern, Map, Measure e Manage. Govern estabelece responsabilidades, cultura e políticas transversais. Map caracteriza contexto, finalidade, usuários e riscos. Measure avalia desempenho, segurança e outras propriedades relevantes com critérios documentados. Manage prioriza e trata riscos, acompanha controles e define resposta. Não é necessariamente uma sequência rígida, e sim funções que se alimentam ao longo do ciclo de vida.
+
+Defina aplicações permitidas, fontes de dados autorizadas, tratamento de informação institucional e condições para revisão humana. A contratação deve examinar isolamento, retenção, uso de dados, acesso, atualizações e saída do fornecedor. Avalie cenários pouco frequentes porém graves, além da média de acerto. Um sistema que erra em poucos pedidos importantes pode ser inadequado mesmo com ótima métrica global.
+
+A implantação deve ter critérios para interromper ou reavaliar uso quando o contexto mudar. Versões de modelo, conjunto de testes, resultados, responsáveis e decisões de risco precisam ser rastreáveis. Controles de privacidade e segurança não substituem análise de impacto nas pessoas. A governança não é apenas publicar uma política, mas demonstrar que as decisões continuam coerentes com ela.
+
+Imagine que a taxa de acerto permaneça a mesma após a troca do modelo, mas o sistema passe a revelar dados internos. A métrica de precisão não detecta essa mudança. É por isso que governança precisa de critérios diferentes e revisão de versões.

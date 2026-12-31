@@ -1,0 +1,11 @@
+Texto original em inglês: “A financial institution tested its recovery plan twice last year. The second exercise revealed that a critical dependency was missing from the plan. The team has since updated the recovery procedures. Further testing is scheduled to confirm whether the changes work.”
+
+Na primeira leitura, encontre assunto e mensagem global. O texto trata de testes de recuperação e da descoberta de lacunas, não do resultado de um ataque. A ideia principal é que exercícios de recuperação identificam problemas e que a organização atualizou procedimentos, ainda precisando verificar a mudança. A informação sobre duas avaliações é detalhe que sustenta o tema.
+
+Na segunda passagem, localize marcadores. Last year indica referência temporal passada. The second exercise identifica qual teste revelou a dependência ausente. Since, em “has since updated”, aponta para uma mudança ocorrida desde o evento mencionado. Further testing is scheduled indica programação; não significa que os testes já tenham sido concluídos.
+
+Ao responder perguntas de main idea, evite alternativa estreita que mencione apenas uma palavra do texto. Evite também alternativa ampla que adicione conclusões sobre todas as instituições. A melhor resposta cobre o núcleo sem extrapolar. Para detalhes, procure evidência exata e observe negações, quantificadores e tempos verbais.
+
+Não traduza palavra por palavra antes de tentar formar sentido. Leia primeiro o conjunto, depois volte aos termos que realmente decidem a alternativa.
+
+Leia o trecho em inglês devagar, sem se prender ao número de testes. A ideia central combina descoberta, correção e verificação ainda pendente. Uma alternativa que afirma que a mudança já funcionou excede a informação dada.
