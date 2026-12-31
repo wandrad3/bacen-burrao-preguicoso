@@ -27,7 +27,7 @@
     "words": 358,
     "output": "acervo/revisao/audio/1a.3-v2.mp3",
     "receipt": "acervo/revisao/audio/1a.3-v2.json",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "1b.1",
@@ -107,7 +107,7 @@
     "words": 366,
     "output": "acervo/revisao/audio/2a.1-v2.mp3",
     "receipt": "acervo/revisao/audio/2a.1-v2.json",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2a.2",
