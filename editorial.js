@@ -254,8 +254,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/1b.1-v2.txt",
       "pdf": "acervo/revisao/pdf/1b.1-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/1b.1-v2.mp3",
+      "duracao": 142.5
     },
     "1b.2": {
       "id": "1b.2",
@@ -386,8 +386,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/1b.3-v2.txt",
       "pdf": "acervo/revisao/pdf/1b.3-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/1b.3-v2.mp3",
+      "duracao": 149.3
     },
     "1b.4": {
       "id": "1b.4",
