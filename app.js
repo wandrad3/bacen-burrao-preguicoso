@@ -141,6 +141,19 @@ function chapterList(query = '') {
   return rows.join('') || '<p class="muted">Nenhum capítulo encontrado.</p>';
 }
 
+function chapterNavigation(index, label) {
+  const neighbors = [
+    {chapter:capitulos[index - 1], label:'Capítulo anterior', rel:'prev'},
+    {chapter:capitulos[index + 1], label:'Próximo capítulo', rel:'next'},
+  ];
+  const controls = neighbors.map(({chapter,label,rel}) => {
+    if (!chapter) return '<button type="button" class="button" disabled>' + e(label) + '</button>';
+    const name = e(label + ' · ' + chapter.id + ' · ' + chapter.titulo);
+    return link(label, '#capitulo/' + chapter.id, 'rel="' + rel + '" aria-label="' + name + '"');
+  });
+  return '<nav class="chapter-nav" aria-label="' + e(label) + '">' + controls.join('') + '</nav>';
+}
+
 function showPage() {
   document.querySelector('#page-slot').innerHTML =
     '<div class="pdf-tools"><span id="page-number">Página ' + (page + 1) + ' de ' + selected.paginas.length + '</span>' +
@@ -173,6 +186,7 @@ function renderReader(id) {
   state.chapter = selected.id;
   page = Math.max(0, Math.min(reading(selected).page, selected.paginas.length - 1));
   zoom = false;
+  const chapterIndex = capitulos.indexOf(selected);
   const r = editorial.capitulos[selected.id];
   const revisedCount=Object.keys(editorial.capitulos).length;
   const audioCount=Object.values(editorial.capitulos).filter(ch=>ch.audio).length;
@@ -181,11 +195,13 @@ function renderReader(id) {
     '<label class="sr" for="search">Buscar capítulo</label><input id="search" type="search" placeholder="Buscar capítulo" autocomplete="off">' +
     '<div id="chapters" class="chapter-list">' + chapterList() + '</div></aside>' +
     '<article class="panel reader-panel"><button class="button mobile-button" type="button" data-action="library" aria-controls="library" aria-expanded="false">Capítulos</button>' +
-    '<div class="reader-head"><h1>' + e(selected.id + ' · ' + selected.titulo) + '</h1>' +
+    '<div class="reader-head"><h1 tabindex="-1">' + e(selected.id + ' · ' + selected.titulo) + '</h1>' +
     '<p class="muted">' + (r?'Edição 2 · Edital '+e(r.subitens)+(r.audio?'':' · Narração em preparação'):('Edição 1 · revisão pendente · '+(selected.subitens ? 'Edital '+e(selected.subitens):'Material de estudo'))) + '</p><div class="reader-links">' +
     link('Abrir PDF',r?r.pdf:selected.pdf,'target="_blank" rel="noopener"') + link('Roteiro TXT',r?r.roteiro:selected.roteiro,'download') +
     ((r?r.audio:selected.audio) ? link('Baixar áudio',r?r.audio:selected.audio,'download') : '') +
-    '</div></div>'+(r?revisedLesson(r,selected):'<div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div>')+'</article></div>';
+    '</div>' + chapterNavigation(chapterIndex, 'Navegar no início do capítulo') + '</div>' +
+    (r ? revisedLesson(r,selected) : '<div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div>') +
+    chapterNavigation(chapterIndex, 'Navegar no fim do capítulo') + '</article></div>';
   if(r) {
     if(r.audio) loadAudio({...selected,id:selected.id+'-v2',titulo:selected.titulo+' · edição 2',audio:r.audio,duracao:r.duracao});
     else updatePlayerVisibility(false);
@@ -533,6 +549,11 @@ function updateResponse(event) {
   persist();
 }
 app.addEventListener('input',updateResponse);
-window.addEventListener('hashchange', () => { render(); window.scrollTo(0,0); });
+window.addEventListener('hashchange', () => {
+  const fromChapterNavigation = document.activeElement?.closest('.chapter-nav');
+  render();
+  if (fromChapterNavigation) app.querySelector('.reader-head h1')?.focus({preventScroll:true});
+  window.scrollTo(0,0);
+});
 render();
 
