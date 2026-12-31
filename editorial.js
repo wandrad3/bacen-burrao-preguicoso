@@ -1234,8 +1234,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/2c.2-v2.txt",
       "pdf": "acervo/revisao/pdf/2c.2-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/2c.2-v2.mp3",
+      "duracao": 165.9
     },
     "2c.3": {
       "id": "2c.3",
