@@ -4,8 +4,8 @@
 
 ## Edição 2 (31/12/2026)
 - 20 capítulos novos dos blocos 1 e 2: leitura responsiva, PDF de duas páginas, roteiro TXT, quadro de fixação, teste de cinco alternativas e referências.
-- Duas consolidações autorais das questões dos capítulos, com discursivas preservadas. Os simulados e áudios antigos ficam como históricos e as tentativas anteriores permanecem no armazenamento local do navegador. Provas reais: links oficiais, gabaritos separados.
-- 99 capítulos previstos (71 específicos, 28 gerais); 79 ainda não redigidos nesta edição. O mapa é indicativo, sujeito a conferência do edital e retificações. Acesse `editorial/catalogo.csv`.
+- Duas consolidações autorais das questões dos capítulos, com discursivas preservadas. Os três simulados e os 22 áudios antigos ficam como históricos e as tentativas anteriores permanecem no armazenamento local do navegador. Provas reais: links oficiais, gabaritos separados.
+- 99 capítulos previstos (71 específicos, 28 gerais); 79 ainda não redigidos nesta edição: 9 já disponíveis na edição anterior (bloco 3) e 70 ainda planejados. O mapa é indicativo, sujeito a conferência do edital e retificações. Acesse `editorial/catalogo.csv`.
 - A fila de áudio está em `editorial/audio-jobs.json`. Novas narrações só aparecem ao atender os critérios de revisão e hash do roteiro. Não há nova narração nesta entrega.
 
 ## Fluxo

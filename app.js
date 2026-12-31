@@ -136,7 +136,7 @@ function chapterList(query = '') {
     group = prefix;
     return heading + '<a class="chapter-link" href="#capitulo/' + e(ch.id) + '"' +
       (ch.id === selected.id ? ' aria-current="true"' : '') + '><strong>' + e(ch.id + '  ' + ch.titulo) +
-      '</strong><small>' + (editorial.capitulos[ch.id] ? (editorial.capitulos[ch.id].audio ? 'Edição 2 · áudio disponível' : 'Edição 2 · áudio pendente') : ch.audio ? 'PDF e áudio · ' + fmt(ch.duracao) : 'PDF disponível') + '</small></a>';
+      '</strong><small>' + (editorial.capitulos[ch.id] ? (editorial.capitulos[ch.id].audio ? 'Edição 2 · áudio disponível' : 'Edição 2 · áudio pendente') : ch.audio ? 'Edição 1 · PDF e áudio · ' + fmt(ch.duracao) : 'Edição 1 · PDF disponível') + '</small></a>';
   });
   return rows.join('') || '<p class="muted">Nenhum capítulo encontrado.</p>';
 }
@@ -182,7 +182,7 @@ function renderReader(id) {
     '<div id="chapters" class="chapter-list">' + chapterList() + '</div></aside>' +
     '<article class="panel reader-panel"><button class="button mobile-button" type="button" data-action="library" aria-controls="library" aria-expanded="false">Capítulos</button>' +
     '<div class="reader-head"><h1>' + e(selected.id + ' · ' + selected.titulo) + '</h1>' +
-    '<p class="muted">' + (r?'Edição 2 · Edital '+e(r.subitens)+(r.audio?'':' · Narração em preparação'):(selected.subitens ? 'Edital · '+e(selected.subitens):'Material de estudo')) + '</p><div class="reader-links">' +
+    '<p class="muted">' + (r?'Edição 2 · Edital '+e(r.subitens)+(r.audio?'':' · Narração em preparação'):('Edição 1 · revisão pendente · '+(selected.subitens ? 'Edital '+e(selected.subitens):'Material de estudo'))) + '</p><div class="reader-links">' +
     link('Abrir PDF',r?r.pdf:selected.pdf,'target="_blank" rel="noopener"') + link('Roteiro TXT',r?r.roteiro:selected.roteiro,'download') +
     ((r?r.audio:selected.audio) ? link('Baixar áudio',r?r.audio:selected.audio,'download') : '') +
     '</div></div>'+(r?revisedLesson(r,selected):'<div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div>')+'</article></div>';

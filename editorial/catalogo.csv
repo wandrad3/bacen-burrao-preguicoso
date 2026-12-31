@@ -19,15 +19,15 @@ ordem;id;bloco;titulo;subitem_edital_indicativo;origem;status
 18;2c.1;especificos;Investigar e preservar evidências de incidentes;2.9;original;edicao_2
 19;2c.2;especificos;Contenção, erradicação, recuperação e lições aprendidas;2.10;original;edicao_2
 20;2c.3;especificos;Detecção, classificação de incidentes e melhoria contínua;"2.9; 2.11";acrescimo_auditoria;edicao_2
-21;3a.1;especificos;Ciclo seguro de desenvolvimento e threat modeling;;original;planejado
-22;3a.2;especificos;OWASP: riscos de aplicações e APIs;;original;planejado
-23;3a.3;especificos;SAST, DAST, SCA, testes e limitações;;original;planejado
-24;3b.1;especificos;CodeQL e code scanning;;original;planejado
-25;3b.2;especificos;SonarQube: vulnerabilidades, hotspots e qualidade;;original;planejado
-26;3b.3;especificos;GitHub Enterprise, proteção do pipeline e revisão;;original;planejado
-27;3c.1;especificos;Riscos de IA generativa: dados, prompt injection e saídas;;original;planejado
-28;3c.2;especificos;Governança de IA: políticas, supervisão, controles e avaliação;;original;planejado
-29;3c.3;especificos;Ameaças específicas a sistemas de inteligência artificial;"3.6; 3.8";acrescimo_auditoria;planejado
+21;3a.1;especificos;Ciclo seguro de desenvolvimento e threat modeling;;original;edicao_1
+22;3a.2;especificos;OWASP: riscos de aplicações e APIs;;original;edicao_1
+23;3a.3;especificos;SAST, DAST, SCA, testes e limitações;;original;edicao_1
+24;3b.1;especificos;CodeQL e code scanning;;original;edicao_1
+25;3b.2;especificos;SonarQube: vulnerabilidades, hotspots e qualidade;;original;edicao_1
+26;3b.3;especificos;GitHub Enterprise, proteção do pipeline e revisão;;original;edicao_1
+27;3c.1;especificos;Riscos de IA generativa: dados, prompt injection e saídas;;original;edicao_1
+28;3c.2;especificos;Governança de IA: políticas, supervisão, controles e avaliação;;original;edicao_1
+29;3c.3;especificos;Ameaças específicas a sistemas de inteligência artificial;"3.6; 3.8";acrescimo_auditoria;edicao_1
 30;6a.1;especificos;Criptografia simétrica, assimétrica, hash e assinatura;;original;planejado
 31;6a.2;especificos;Ameaça quântica, Shor, Grover e risco de decifragem futura;;original;planejado
 32;6a.3;especificos;ML-KEM, ML-DSA, SLH-DSA e migração criptoágil;;original;planejado

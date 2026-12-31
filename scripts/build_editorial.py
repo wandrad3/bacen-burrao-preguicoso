@@ -82,7 +82,7 @@ for raw in re.split(r'^### ',(ED/'licoes.txt').read_text(),flags=re.M)[1:]:
     jobs.append(dict(id=cid,revision=2,script=rel(script),script_sha256=sha,words=len(spoken.split()),output=rel(audio),receipt=rel(receipt),status='aprovado' if ready else 'pendente'))
     if opt.pdf:pdf(c,pdfpath)
     assert pdfpath.is_file(),f'Missing {pdfpath}: run --pdf'
-assert len(chapters)>=20 and all(k in old for k in chapters if k in old)
+assert len(chapters)>=20
 # Questions are chapter consolidation, not new unseen exams.
 exams=[]
 for i in (1,2):
@@ -102,7 +102,7 @@ practice=[dict(titulo='CNU 2025 · Bloco 4 · Tipo 1 · questão 33 (risco resid
 with (ED/'catalogo.csv').open(encoding='utf-8-sig') as f: catalog=list(csv.DictReader(f,delimiter=';'))
 for row in catalog:
     cid=row['id']
-    row['status']='edicao_2' if cid in chapters else 'planejado'
+    row['status']='edicao_2' if cid in chapters else 'edicao_1' if cid in old else 'planejado'
     row['subitem_edital_indicativo']=chapters[cid]['subitens'] if cid in chapters else row['subitem_edital_indicativo']
 assert len(catalog)==len({r['id'] for r in catalog}) and set(chapters)<=set(r['id'] for r in catalog)
 out=io.StringIO(); writer=csv.DictWriter(out,fieldnames=list(catalog[0]),delimiter=';',lineterminator='\n');writer.writeheader();writer.writerows(catalog)

@@ -1,5 +1,5 @@
 # Memória de continuidade · edição 2
-Atualizada em 31/12/2026. Vinte capítulos reescritos; blocos 1 e 2. Próximo recorte: 3a.1, conferir título e subitens no catálogo e no edital. A lista abaixo não certifica cobertura integral.
+Atualizada em 31/12/2026. Vinte capítulos reescritos; blocos 1 e 2. O bloco 3 (nove capítulos, dois áudios) foi incorporado da branch acervo-bloco-3, ainda na edição 1; consultar os textos, roteiros e questões correspondentes antes de reescrever. Próximo recorte: 3a.1, conferir título e subitens no catálogo e no edital. A lista abaixo não certifica cobertura integral.
 | ID | Forma e título didático | Limite da próxima rodada |
 |---|---|---|
 | 1a.1 | Diagnóstico por contraste — Uma falha ainda não é um incidente | Reservar avaliação formal, critérios, priorização e aceitação para 1a.2–1a.3. |

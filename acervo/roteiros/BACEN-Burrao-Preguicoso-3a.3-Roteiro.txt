@@ -1,0 +1,26 @@
+Hoje, com o Burrão Preguiçoso, o tema é: sásti, dásti e ésse cê a no ciclo de desenvolvimento.
+
+O Burrão pergunta. Se o resultado do scanner ficou verde, o sistema pode ser considerado seguro?
+
+sásti é teste estático de segurança de aplicações. Ele analisa código ou uma representação dele sem executar a aplicação como serviço. Pode sinalizar padrões inseguros e caminhos de dados que merecem revisão. O alcance depende das linguagens, regras e partes do código que entraram na análise.
+dásti é teste dinâmico de segurança de aplicações. A avaliação observa a aplicação em execução, em ambiente e escopo autorizados. Pode identificar problemas que aparecem no comportamento do serviço ou na configuração em uso. A evidência depende dos caminhos efetivamente avaliados, dos perfis representados e da qualidade do ambiente.
+ésse cê a é análise de composição de software. Ajuda a identificar dependências e relacionar componentes e versões a informações conhecidas de vulnerabilidade. Uma biblioteca pode vir diretamente do projeto ou ser trazida por outra dependência. A presença da versão pede confirmação da aplicabilidade e do risco naquele serviço. Análise de composição também pode ajudar a inventariar componentes.
+Use as técnicas em conjunto com revisão humana e testes funcionais de segurança. Na triagem, separe indício, falha confirmada e checagem inconclusiva. Registre o contexto, corrija a causa e verifique de novo. Uma verificação obrigatória na integração pode impedir a promoção até a equipe tratar o achado conforme a política.
+
+Na oficina, revisar o desenho do motor, observar o carro ligado e conferir a procedência das peças são três tarefas. Cada uma responde uma pergunta diferente sobre o mesmo veículo.
+
+Num banco fictício, a análise estática sinaliza um tratamento insuficiente de dados em um serviço de cadastro. A análise de composição aponta uma biblioteca cuja versão precisa ser confirmada. No ambiente de teste, a avaliação dinâmica identifica uma configuração que só aparece depois da implantação. A equipe usa as três evidências para decidir prioridades e guarda o resultado das verificações após as mudanças.
+
+Um exame sem alerta informa o que suas regras e seu escopo observaram. Revisão de regras de negócio, checagem de cobertura e evidências complementares continuam úteis.
+
+Guarde três ideias. sásti examina código. dásti observa execução.
+ésse cê a identifica componentes e informações associadas.
+A triagem confirma a aplicabilidade e o reteste comprova a correção no escopo avaliado.
+
+Agora, o teste relâmpago. A equipe precisa descobrir se uma biblioteca indireta tem uma versão associada a um aviso de segurança. Qual análise oferece a evidência inicial?
+
+Pense alguns segundos e tente dizer a resposta em voz alta. Depois, volte para conferir.
+
+Vamos conferir. ésse cê a. Verifique a versão resolvida, o aviso e a aplicação no serviço antes de decidir a prioridade.
+
+Para revisar mais tarde, tente explicar o caso do capítulo sem olhar. Diga que evidência usaria para justificar sua resposta.

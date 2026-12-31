@@ -43,9 +43,9 @@ window.BACEN = {
         "acervo/paginas/1a.3/2.webp",
         "acervo/paginas/1a.3/3.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-1a.3-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-1a.3-Narracao.wav",
+      "duracao": 204,
       "fonte": null
     },
     {
@@ -193,9 +193,9 @@ window.BACEN = {
         "acervo/paginas/2a.3/1.webp",
         "acervo/paginas/2a.3/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2a.3-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2a.3-Narracao.wav",
+      "duracao": 191,
       "fonte": "acervo/textos/2a.3.md"
     },
     {
@@ -208,9 +208,9 @@ window.BACEN = {
         "acervo/paginas/2a.4/1.webp",
         "acervo/paginas/2a.4/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2a.4-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2a.4-Narracao.wav",
+      "duracao": 179,
       "fonte": "acervo/textos/2a.4.md"
     },
     {
@@ -223,9 +223,9 @@ window.BACEN = {
         "acervo/paginas/2b.1/1.webp",
         "acervo/paginas/2b.1/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2b.1-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2b.1-Narracao.wav",
+      "duracao": 212,
       "fonte": "acervo/textos/2b.1.md"
     },
     {
@@ -238,9 +238,9 @@ window.BACEN = {
         "acervo/paginas/2b.2/1.webp",
         "acervo/paginas/2b.2/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2b.2-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2b.2-Narracao.wav",
+      "duracao": 198,
       "fonte": "acervo/textos/2b.2.md"
     },
     {
@@ -253,9 +253,9 @@ window.BACEN = {
         "acervo/paginas/2b.3/1.webp",
         "acervo/paginas/2b.3/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2b.3-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2b.3-Narracao.wav",
+      "duracao": 184,
       "fonte": "acervo/textos/2b.3.md"
     },
     {
@@ -268,9 +268,9 @@ window.BACEN = {
         "acervo/paginas/2c.1/1.webp",
         "acervo/paginas/2c.1/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2c.1-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2c.1-Narracao.wav",
+      "duracao": 182,
       "fonte": "acervo/textos/2c.1.md"
     },
     {
@@ -283,9 +283,9 @@ window.BACEN = {
         "acervo/paginas/2c.2/1.webp",
         "acervo/paginas/2c.2/2.webp"
       ],
-      "audio": null,
-      "audio_original": null,
-      "duracao": null,
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2c.2-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2c.2-Narracao.wav",
+      "duracao": 183,
       "fonte": "acervo/textos/2c.2.md"
     },
     {
@@ -298,10 +298,145 @@ window.BACEN = {
         "acervo/paginas/2c.3/1.webp",
         "acervo/paginas/2c.3/2.webp"
       ],
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-2c.3-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-2c.3-Narracao.wav",
+      "duracao": 183,
+      "fonte": "acervo/textos/2c.3.md"
+    },
+    {
+      "id": "3a.1",
+      "titulo": "Ciclo seguro de desenvolvimento e threat modeling",
+      "subitens": "3.1; 3.5",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3a.1.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3a.1-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3a.1/1.webp",
+        "acervo/paginas/3a.1/2.webp"
+      ],
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-3a.1-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-3a.1-Narracao.wav",
+      "duracao": 206,
+      "fonte": "acervo/textos/3a.1.md"
+    },
+    {
+      "id": "3a.2",
+      "titulo": "OWASP: riscos de aplicações e APIs",
+      "subitens": "3.3 (riscos e correção)",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3a.2.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3a.2-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3a.2/1.webp",
+        "acervo/paginas/3a.2/2.webp"
+      ],
+      "audio": "acervo/audio/BACEN-Burrao-Preguicoso-3a.2-Narracao.mp3",
+      "audio_original": "acervo/audio/BACEN-Burrao-Preguicoso-3a.2-Narracao.wav",
+      "duracao": 201,
+      "fonte": "acervo/textos/3a.2.md"
+    },
+    {
+      "id": "3a.3",
+      "titulo": "SAST, DAST, SCA, testes e limitações",
+      "subitens": "3.2; 3.3; 3.5",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3a.3.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3a.3-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3a.3/1.webp",
+        "acervo/paginas/3a.3/2.webp"
+      ],
       "audio": null,
       "audio_original": null,
       "duracao": null,
-      "fonte": "acervo/textos/2c.3.md"
+      "fonte": "acervo/textos/3a.3.md"
+    },
+    {
+      "id": "3b.1",
+      "titulo": "CodeQL e code scanning",
+      "subitens": "3.2; 3.4 (CodeQL)",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3b.1.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3b.1-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3b.1/1.webp",
+        "acervo/paginas/3b.1/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3b.1.md"
+    },
+    {
+      "id": "3b.2",
+      "titulo": "SonarQube: vulnerabilidades, hotspots e qualidade",
+      "subitens": "3.4 (SonarQube)",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3b.2.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3b.2-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3b.2/1.webp",
+        "acervo/paginas/3b.2/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3b.2.md"
+    },
+    {
+      "id": "3b.3",
+      "titulo": "GitHub Enterprise, proteção do pipeline e revisão",
+      "subitens": "3.1; 3.4 (GitHub Enterprise); 3.5",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3b.3.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3b.3-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3b.3/1.webp",
+        "acervo/paginas/3b.3/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3b.3.md"
+    },
+    {
+      "id": "3c.1",
+      "titulo": "Riscos de IA generativa: dados, prompt injection e saídas",
+      "subitens": "3.6; 3.7",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3c.1.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3c.1-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3c.1/1.webp",
+        "acervo/paginas/3c.1/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3c.1.md"
+    },
+    {
+      "id": "3c.2",
+      "titulo": "Governança de IA: políticas, supervisão, controles e avaliação",
+      "subitens": "3.7; 3.9",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3c.2.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3c.2-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3c.2/1.webp",
+        "acervo/paginas/3c.2/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3c.2.md"
+    },
+    {
+      "id": "3c.3",
+      "titulo": "Ameaças específicas a sistemas de inteligência artificial",
+      "subitens": "3.6; 3.8",
+      "pdf": "acervo/pdf/BACEN-Burrao-Preguicoso-3c.3.pdf",
+      "roteiro": "acervo/roteiros/BACEN-Burrao-Preguicoso-3c.3-Roteiro.txt",
+      "paginas": [
+        "acervo/paginas/3c.3/1.webp",
+        "acervo/paginas/3c.3/2.webp"
+      ],
+      "audio": null,
+      "audio_original": null,
+      "duracao": null,
+      "fonte": "acervo/textos/3c.3.md"
     }
   ],
   "simulados": [
@@ -671,6 +806,192 @@ window.BACEN = {
         "simulado": "acervo/simulados/semana-02-tecnica.md",
         "gabarito": "acervo/simulados/semana-02-tecnica-gabarito.md"
       }
+    },
+    {
+      "id": "semana-03-tecnica",
+      "versao": 1,
+      "titulo": "Semana 3 · Aplicações, DevSecOps e IA",
+      "questoes": [
+        {
+          "id": "semana-03-tecnica-q01",
+          "numero": 1,
+          "enunciado": "A modelagem de ameaças deve ser revista se um serviço começa a enviar dados a um novo parceiro.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "A mudança introduz outro fluxo de dados e pode alterar fronteiras de confiança, controles e evidências. Capítulo 3a.1.",
+          "capitulo": "3a.1",
+          "subitens": [
+            "3.1",
+            "3.5"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q02",
+          "numero": 2,
+          "enunciado": "Em uma API, permitir a leitura de um registro corresponde automaticamente a permitir a alteração de todos os seus campos.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Errado",
+          "comentario": "Autorizar a leitura do objeto e autorizar a escrita de suas propriedades são decisões separadas. Capítulo 3a.2.",
+          "capitulo": "3a.2",
+          "subitens": [
+            "3.3"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q03",
+          "numero": 3,
+          "enunciado": "A análise de composição pode indicar uma dependência indireta associada a um aviso. A aplicabilidade deve ser confirmada no serviço.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "A confirmação considera a versão resolvida, o aviso e o contexto em que o componente é usado. Capítulo 3a.3.",
+          "capitulo": "3a.3",
+          "subitens": [
+            "3.2",
+            "3.3"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q04",
+          "numero": 4,
+          "enunciado": "No CodeQL, o conjunto de consultas opera sobre uma representação do código. A ausência de alertas pode refletir uma lacuna de cobertura.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "A base só representa o que entrou na análise, e as consultas cobrem as condições que foram avaliadas. Capítulo 3b.1.",
+          "capitulo": "3b.1",
+          "subitens": [
+            "3.2",
+            "3.4"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q05",
+          "numero": 5,
+          "enunciado": "Na classificação tradicional do SonarQube, todo Security Hotspot já comprova uma vulnerabilidade que exige correção.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Errado",
+          "comentario": "Na classificação tradicional, um hotspot sinaliza um trecho sensível que deve ser revisado no contexto da aplicação. Capítulo 3b.2.",
+          "capitulo": "3b.2",
+          "subitens": [
+            "3.4"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q06",
+          "numero": 6,
+          "enunciado": "A aprovação do commit e a verificação da procedência do artefato respondem a perguntas distintas durante a entrega.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "A revisão examina a alteração, e a procedência vincula o artefato entregue ao build autorizado. Capítulo 3b.3.",
+          "capitulo": "3b.3",
+          "subitens": [
+            "3.4",
+            "3.5"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q07",
+          "numero": 7,
+          "enunciado": "Uma saída de IA generativa com aparência plausível pode conter uma informação incorreta. Uma decisão sensível exige validação da resposta.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "Confabulação pode ocorrer mesmo com linguagem convincente. Confirme afirmações relevantes em fonte adequada. Capítulo 3c.1.",
+          "capitulo": "3c.1",
+          "subitens": [
+            "3.6"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q08",
+          "numero": 8,
+          "enunciado": "No AI RMF do NIST, Measure é a função que reúne evidência para avaliar risco, enquanto Manage decide e acompanha o tratamento.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "Measure fornece evidências. Manage usa essas evidências na priorização e nas decisões de tratamento. Capítulo 3c.2.",
+          "capitulo": "3c.2",
+          "subitens": [
+            "3.9"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q09",
+          "numero": 9,
+          "enunciado": "A confirmação de alteração deliberada em dados de treinamento caracteriza um caso de evasão em inferência.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Errado",
+          "comentario": "Alteração maliciosa dos dados de treinamento é envenenamento de dados. Evasão corresponde à fase de inferência. Capítulo 3c.3.",
+          "capitulo": "3c.3",
+          "subitens": [
+            "3.8"
+          ],
+          "maximo": 1
+        },
+        {
+          "id": "semana-03-tecnica-q10",
+          "numero": 10,
+          "enunciado": "Um assistente que consulta documentos internos deve respeitar as permissões do usuário na recuperação das fontes e validar a saída antes de acioná-la em outro sistema.",
+          "alternativas": [
+            "Certo",
+            "Errado"
+          ],
+          "gabarito": "Certo",
+          "comentario": "O sistema deve aplicar permissão no acesso às fontes e validar a saída antes de uma ação posterior. Capítulo 3c.1.",
+          "capitulo": "3c.1",
+          "subitens": [
+            "3.7"
+          ],
+          "maximo": 1
+        }
+      ],
+      "discursiva": {
+        "enunciado": "Um banco fictício quer publicar um assistente interno capaz de resumir instruções de atendimento. O sistema consulta documentos de áreas distintas. Um piloto apresentou informação inventada e mostrou trecho de arquivo que o usuário do teste não deveria abrir. A mudança será entregue por um pipeline automatizado.\n\nProponha controles desde o desenho até a operação. Explique como verificar permissões, validar saídas e documentar a aprovação do artefato liberado. Indique quem decide a suspensão do piloto e que evidências permitem reavaliar a decisão.",
+        "limite_linhas": 30,
+        "criterios": [
+          "Desenho. Delimitar finalidade, dados, perfis e dependências do assistente. Mapear as fronteiras de confiança e o ciclo de acesso, recuperação e geração.",
+          "Proteção e validação. Aplicar autorização antes da recuperação dos documentos. Usar dados autorizados, limitar ferramentas e confirmar afirmações importantes nas fontes com revisão humana.",
+          "Entrega. Exigir revisão e verificações no repositório, registrar a origem do build e validar se o artefato corresponde ao commit aprovado antes da promoção.",
+          "Governança. Definir responsável, critério de suspensão e forma de retorno. Medir erros factuais e acessos indevidos em casos representativos, registrar limitações e decidir com base na evidência."
+        ]
+      },
+      "arquivos": {
+        "simulado": "acervo/simulados/semana-03-tecnica.md",
+        "gabarito": "acervo/simulados/semana-03-tecnica-gabarito.md"
+      }
     }
   ]
 };
+
