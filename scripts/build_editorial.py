@@ -18,6 +18,14 @@ opt=args.parse_args()
 def put(path,value,always=False):
     path.parent.mkdir(parents=True,exist_ok=True)
     if opt.check and not always:
+        if path.name=='audio-jobs.json' and path.exists() and path.read_text(encoding='utf-8')!=value:
+            expected={j['id']:j for j in json.loads(path.read_text(encoding='utf-8'))}
+            generated={j['id']:j for j in json.loads(value)}
+            for cid,new in generated.items():
+                old=expected.get(cid,{})
+                if old!=new:
+                    print(cid,{k:(old.get(k),v) for k,v in new.items() if old.get(k)!=v})
+            print('Job order matches:', list(expected)==list(generated))
         assert path.is_file() and path.read_text(encoding='utf-8')==value, f'Outdated: {path.relative_to(ROOT)}; run python scripts/build_editorial.py'
     else: path.write_text(value,encoding='utf-8')
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
