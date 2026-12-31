@@ -117,7 +117,7 @@
     "words": 350,
     "output": "acervo/revisao/audio/2a.2-v2.mp3",
     "receipt": "acervo/revisao/audio/2a.2-v2.json",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2a.3",
@@ -127,7 +127,7 @@
     "words": 377,
     "output": "acervo/revisao/audio/2a.3-v2.mp3",
     "receipt": "acervo/revisao/audio/2a.3-v2.json",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2a.4",
@@ -137,7 +137,7 @@
     "words": 354,
     "output": "acervo/revisao/audio/2a.4-v2.mp3",
     "receipt": "acervo/revisao/audio/2a.4-v2.json",
-    "status": "pendente"
+    "status": "aprovado"
   },
   {
     "id": "2b.1",
