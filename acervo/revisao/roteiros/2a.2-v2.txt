@@ -1,0 +1,13 @@
+Abra a matriz Enterprise do Máitre Atéck como quem consulta um mapa. Não procure uma sequência rígida de ataque. Procure a intenção tática e o comportamento que a evidência permite descrever.
+
+ATT&CK significa Adversarial Tactics, Techniques, and Common Knowledge. O referencial organiza comportamentos observados de adversários e oferece uma linguagem compartilhada para inteligência, investigação e avaliação de coberturas. Existem matrizes voltadas a Enterprise, Mobile e sistemas de controle industrial.
+
+Tática explica o objetivo do comportamento. Técnica descreve como aquele objetivo pode ser perseguido. Subtécnica detalha uma variante mais específica. Procedimento descreve a implementação observada em um caso. Por exemplo, Discovery é a tática de descoberta. A técnica Account Discovery possui o identificador T1087. A subtécnica Domain Account, T1087.002, trata da descoberta de contas de domínio. Um registro específico de uma atividade observada sustentaria, com contexto, uma hipótese de mapeamento para essa subtécnica.
+
+Um código não é um indicador de comprometimento. T1087.002 identifica uma categoria de comportamento; um domínio suspeito ou uma impressão digital de arquivo pode ser um indicador observável. O código também não identifica automaticamente um atacante. Atividades legítimas podem parecer semelhantes, e atribuição requer evidências adicionais e avaliação de confiança.
+
+Como um auditor utiliza o referencial? Escolhe comportamentos relevantes ao risco da instituição, verifica quais fontes e análises poderiam observá-los e confronta a capacidade declarada com evidências de teste. Cobrir uma técnica na matriz não significa detectar todas as subtécnicas nem todos os procedimentos possíveis. Uma regra só vale nas condições em que foi implementada, observada e testada.
+
+Na prova, rejeite a frase de que as colunas da matriz determinam uma ordem cronológica obrigatória. Comportamentos podem se repetir e servir a mais de um objetivo. O propósito da matriz é organizar conhecimento e apoiar decisões defensivas, não substituir a análise de um incidente.
+
+A tática responde por quê. A técnica responde de que maneira. A subtécnica é uma variante. O procedimento descreve a atividade concreta. No caso da descoberta de contas, o código é tê mil e oitenta e sete, ponto zero zero dois. Esse código classifica o comportamento; não acusa por si só uma pessoa ou organização.

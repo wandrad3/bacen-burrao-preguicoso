@@ -1,0 +1,13 @@
+Um serviço crítico pode parar por fraude, pane de infraestrutura ou erro operacional. Se a consequência é a mesma, por que a classificação das ameaças importa? Porque as evidências e as defesas que fazem sentido mudam conforme a origem.
+
+A fonte de ameaça é o elemento que pode produzir um evento adverso. O evento de ameaça é aquilo que pode acontecer. A vulnerabilidade é a condição que facilita o dano. O Níst apresenta fontes adversariais, acidentais, estruturais e ambientais. As adversariais envolvem ações intencionais; acidentais incluem equívocos humanos; estruturais incluem falhas de equipamentos e sistemas; ambientais incluem fenômenos como inundação. Um mesmo cenário pode ter elementos de diferentes classes. O objetivo da classificação é orientar a análise, não forçar um rótulo arbitrário.
+
+Para uma ameaça intencional, investigue capacidade, intenção, interesse no alvo e oportunidades. Para pane estrutural, histórico, confiabilidade e dependências podem ser mais pertinentes. Para erro em mudança, acompanhe evidências operacionais e controles de revisão. Probabilidade do evento e possibilidade de ele produzir consequências nas condições observadas não são necessariamente a mesma coisa.
+
+Monte um registro de cenário. Ativo: serviço de liquidação. Fonte: operação interna. Evento: alteração equivocada de configuração. Fraqueza: revisão insuficiente. Impacto: interrupção do processamento. Controles existentes: aprovação, testes e retorno. Evidências: histórico de mudanças e incidentes. Reavaliação: quando houver alteração relevante ou novos dados.
+
+Considere agora uma inundação que ameace um prédio sem dependência crítica do serviço. Ainda é uma ameaça ambiental válida, mas a urgência pode ser menor naquele cenário porque o impacto e a probabilidade diferem. Não descarte uma ameaça apenas por ainda não ter observado o evento. Registre a justificativa e as incertezas.
+
+Classificar não é priorizar. A prioridade resulta do risco associado ao cenário, dos critérios da instituição e da efetividade dos controles. Essa separação permite comparar riscos de origens diferentes sem confundir evento, causa e consequência.
+
+Volte às duas ameaças. Uma pane e uma ação deliberada podem gerar a mesma perda, mas a chance, a exposição e as defesas não precisam ser iguais. Se a questão disser que o impacto é igual, desconfie de conclusões automáticas sobre prioridade.

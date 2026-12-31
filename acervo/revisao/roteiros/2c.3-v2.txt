@@ -1,0 +1,13 @@
+Após ajustar uma regra, o painel registrou metade dos alertas. A diretoria deseja comemorar. Você pergunta se a regra ainda detecta eventos realmente relevantes. Essa diferença entre volume e qualidade é central na melhoria contínua.
+
+Evento é uma ocorrência observável. Alerta é um sinal selecionado para avaliação. Um incidente de segurança envolve comprometimento real ou iminente das propriedades de segurança, ou violação ou ameaça de violação de políticas e requisitos aplicáveis. Critérios organizacionais orientam a declaração, prioridade e tratamento, mas uma política interna não transforma qualquer evento benigno em comprometimento comprovado. Classifique considerando categoria, alcance, criticidade, impacto e urgência, explicitando a confiança nas evidências.
+
+Uma detecção pode produzir verdadeiros positivos, falsos positivos, verdadeiros negativos e falsos negativos, conforme uma referência de avaliação. Em um teste controlado, havia quarenta ocorrências de interesse. A regra detectou trinta e duas delas e gerou oito alertas indevidos. Houve trinta e dois verdadeiros positivos, oito falsos negativos e oito falsos positivos. A precisão dos alertas é trinta e dois dividido por quarenta, oitenta por cento. A sensibilidade da detecção também é trinta e dois dividido por quarenta, oitenta por cento neste caso. Isso não significa que ambas as métricas sempre tenham o mesmo resultado.
+
+MTTD costuma indicar tempo médio até a detecção. MTTR é uma sigla ambígua: pode representar tempo médio para responder, resolver, recuperar ou reparar, conforme o uso. Declare o significado e os marcos de início e fim. O tempo de uma triagem também não deve ser confundido com a duração de todo o incidente.
+
+Após uma mudança em uma regra, compare resultados em situações representativas, teste se ocorrências relevantes continuam visíveis, acompanhe falsos positivos e registre lacunas de fontes. Analise o impacto sobre os serviços e defina dono e prazo para os ajustes.
+
+A melhoria contínua não consiste em reduzir alertas a qualquer custo. O objetivo é manter ou ampliar a capacidade de detectar e responder com menos ruído, menos atrasos e menor exposição. A medição precisa considerar aquilo que poderia ter sido perdido.
+
+Trinta e dois alertas corretos e oito indevidos: precisão de oitenta por cento. Quarenta casos verdadeiros possíveis e trinta e dois detectados: sensibilidade de oitenta por cento. Os resultados coincidiram por acaso no exemplo. Se você ajustar a regra para gerar menos alertas, confira os casos que ela pode deixar passar.

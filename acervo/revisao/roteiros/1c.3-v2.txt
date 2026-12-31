@@ -1,0 +1,13 @@
+Um painel mostra noventa e oito por cento de correções entregues no prazo. Outro informa dois serviços críticos acessíveis pela internet com vulnerabilidades prioritárias em aberto. Qual painel representa a realidade? Os dois podem estar certos.
+
+Um indicador-chave de desempenho, cá pê i, mede aspectos da execução de um processo. Um indicador-chave de risco, cá erre i, sinaliza exposição em relação a um objetivo. Um acordo de nível de serviço, esse ele a, estipula compromissos mensuráveis, como prazos e condições de atendimento. O prazo não é a mesma coisa que o percentual de cumprimento desse prazo.
+
+Suponha que haja duzentas correções com vencimento no mês. Cento e noventa e seis foram verificadas no prazo. O cá pê i é cento e noventa e seis dividido por duzentos, vezes cem: noventa e oito por cento. A fórmula depende da definição do denominador, da fonte dos dados e da regra para tratar chamados sem resultado. Se os ativos mais relevantes ficaram fora do inventário, a métrica pode melhorar sem que o risco diminua.
+
+Um cá erre i possível é a quantidade de ativos críticos expostos à internet com falhas prioritárias acima do prazo definido. Estabeleça limiar, frequência, dono, fonte e resposta ao desvio. O valor de um bom indicador é facilitar decisões; não basta apresentar um gráfico bonito. Acompanhe tendência, cobertura e concentração em serviços essenciais.
+
+A superfície de ataque abrange pontos pelos quais um sistema pode ser alcançado ou influenciado. Reduzir a superfície envolve retirar serviços desnecessários, simplificar interfaces, limitar acessos e eliminar contas obsoletas. Isso precisa ser validado: uma interface desativada em um ambiente não significa que foi desativada em todos.
+
+Se os noventa e oito por cento vêm de chamados pequenos, mas os dois serviços críticos concentram o risco, o plano precisa tratar a exposição específica. A melhor métrica é aquela que conecta evidências, ação e objetivo institucional, em vez de premiar apenas volume de trabalho.
+
+Duzentos chamados e cento e noventa e seis no prazo dão noventa e oito por cento. Mas dois ativos críticos continuam expostos. Guarde o raciocínio, não só a conta: desempenho agregado pode esconder exposição concentrada. Pergunte também o que ficou de fora da medição.

@@ -1,0 +1,13 @@
+Um analista dispõe de três pistas: um fluxo de rede fora do padrão, o processo associado àquela comunicação e uma atividade incomum de identidade registrada em outra ferramenta. Para entender o caso, ele precisa saber em qual ponto cada evidência foi coletada.
+
+ê dê erre, Endpoint Detection and Response, produz, conforme os sensores instalados, telemetria de estações e servidores. Processos, arquivos e conexões podem ser associados ao equipamento. A solução também pode oferecer investigação e ações de contenção. Se o agente estiver ausente, inoperante ou limitado pela plataforma, a cobertura muda. ê dê erre não equivale simplesmente a antivírus, embora capacidades de prevenção possam estar integradas.
+
+ene dê erre, Network Detection and Response, observa tráfego e sinais de comunicação de rede. Fluxos e metadados ajudam a identificar origem, destino, horário e padrões anômalos. Tráfego cifrado pode deixar metadados úteis; sem acesso autorizado e adequado, o conteúdo não é necessariamente visível. Um sensor não enxerga o que não passa por seu ponto de observação.
+
+xis dê erre, Extended Detection and Response, correlaciona sinais de domínios diferentes, por exemplo, email, identidade, endpoints e nuvem. A integração busca ampliar o contexto de investigação e resposta. A abrangência depende das fontes efetivamente integradas e da capacidade do produto. Não se deve presumir que xis dê erre substitui qualquer sím, sôar ou ene dê erre. As classes têm interseções, e o objetivo da arquitetura define a combinação.
+
+Veja um caso fictício. Um fluxo indica comunicação entre duas estações. O ene dê erre oferece contexto de rede. O ê dê erre ajuda a associá-la a um processo, se esse dado foi registrado. Uma plataforma xis dê erre cruza os indícios com identidade e correio eletrônico, deixando claro o que cada fonte sustenta. O sím pode receber parte dessas evidências para consultas e correlação mais ampla.
+
+Uma questão difícil não pergunta apenas a sigla. Ela descreve uma evidência necessária e uma limitação, obrigando você a escolher a fonte de dados mais adequada. Não existe ferramenta onisciente: toda observação tem alcance, permissões e lacunas.
+
+Se eu preciso saber quem iniciou uma conexão dentro de um equipamento, procuro a telemetria do endpoint. Se preciso entender quem se comunicou pela rede, procuro a observação de rede. Se preciso relacionar domínios distintos, procuro integração. Escolha pela evidência, não pela sigla da moda.

@@ -1,0 +1,13 @@
+São dez horas da manhã em um exercício autorizado. A equipe vermelha registra que executou o cenário combinado. A equipe azul não observa o evento esperado. Na reunião final, as duas descobrem que a coleta não incluía uma fonte necessária. Quem ganhou? A organização deveria ganhar, porque encontrou uma deficiência que pode corrigir.
+
+Red Team atua como adversário simulado, com objetivos e escopo aprovados, para avaliar a resposta das defesas. Em geral, seu valor está em explorar a relação entre pessoas, processos e controles em um cenário representativo. Um teste de intrusão pode ter objetivo mais delimitado, como avaliar a exposição de um sistema. Uma avaliação de vulnerabilidades concentra-se na identificação e análise de fraquezas. As modalidades se relacionam, mas não são necessariamente equivalentes.
+
+Blue Team monitora, detecta, investiga e responde, operando controles e melhorando a capacidade defensiva. Pode avaliar os registros do exercício, os alertas, a comunicação e as decisões de contenção. A ausência de um alerta não comprova ausência da atividade: a lacuna pode estar na coleta, na regra ou no processo.
+
+Purple Team promove colaboração entre ataque simulado e defesa. Não precisa ser uma terceira equipe permanente. Pode assumir o formato de sessões conjuntas para relacionar ações controladas, sinais esperados, detecções e melhorias. O foco é aprender e demonstrar evolução.
+
+O tipo de exercício depende do objetivo. Se a finalidade é testar prontidão sem aviso, divulgar o roteiro aos defensores pode alterar o resultado. Se a finalidade é criar e validar detecções, a colaboração é desejável. Autorização e condição de parada devem existir mesmo quando a equipe operacional desconhece detalhes. Ao final, compare evidências, planeje correções e repita o cenário em condições adequadas.
+
+Uma pegadinha recorrente em questões conceituais é considerar Purple Team uma equipe de monitoramento autônoma ou confundir toda avaliação de segurança com Red Team. Pergunte se o enunciado descreve simulação adversarial, defesa operacional ou colaboração que transforma observações em melhoria verificável.
+
+Se o Blue Team sabia do exercício, ele perdeu a validade? Depende do objetivo. Para medir surpresa, esse conhecimento pode alterar o teste. Para construir detecções, a colaboração pode ser exatamente o que se deseja. O que torna a avaliação válida é a coerência entre objetivo, condições e evidências.

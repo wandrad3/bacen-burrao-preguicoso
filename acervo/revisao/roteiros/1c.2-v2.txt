@@ -1,0 +1,13 @@
+Abra mentalmente um registro de risco. A descrição diz: corrigir problema em breve. Faltam o ativo, o evento, o responsável, o prazo, a evidência e o resultado esperado. Isso é uma intenção, não um plano capaz de sustentar acompanhamento.
+
+Um registro descreve o cenário, ativos e processos afetados, consequências, critérios de avaliação, controles existentes e risco residual estimado. O plano de tratamento transforma uma resposta escolhida em ações executáveis. Cada ação precisa indicar responsável, data-limite, recursos, dependências, resultado esperado, evidência e forma de reavaliar o risco. Os critérios de sucesso precisam ser definidos antes da execução; caso contrário, qualquer resultado pode ser apresentado como sucesso.
+
+O dono do risco acompanha a exposição e encaminha decisões. O executor implementa uma atividade. A alçada competente decide sobre aceitação ou exceções conforme as regras internas. Uma matriz de papéis pode ajudar a distinguir quem executa, quem responde pela aprovação, quem deve ser consultado e quem recebe informação. Não assuma que o administrador de um servidor tem autorização para aceitar qualquer risco do negócio.
+
+Considere um sistema fictício de fechamento diário. Uma correção incompatível com uma rotina exige prazo adicional. O plano identifica a versão afetada, a janela proposta, os ambientes abrangidos, o controle compensatório e os testes exigidos. Uma exceção formal registra a política da qual se desvia, justificativa, vigência, aprovado responsável e condições de monitoramento.
+
+Quando a exceção expira, o problema não se torna autorizado por silêncio. Reavalie exposição, regularize o desvio ou encaminhe decisão fundamentada. Se houver uma mudança emergencial, mantenha o processo institucional e as evidências necessárias. Se o teste de fechamento falhar, o tratamento ainda não demonstrou o resultado combinado.
+
+Uma boa leitura de prova pergunta: qual artefato comprova a ação e quem decide sobre o risco remanescente? Um plano é mais do que um ticket; ele liga uma decisão de risco ao resultado verificável.
+
+Faça um teste rápido de auditabilidade. Se alguém perguntar quem executará, até quando, como provará sucesso e quem decidirá sobre o residual, o seu plano responde às quatro perguntas? Quando não responde, ainda falta trabalho.

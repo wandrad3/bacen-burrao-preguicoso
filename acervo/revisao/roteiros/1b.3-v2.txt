@@ -1,0 +1,13 @@
+Imagine um serviço de atendimento que não pode ser atualizado até o fim do expediente. Uma falha foi confirmada. O time de redes restringe o acesso ao serviço e o chamado aparece como resolvido. Você assinaria essa baixa?
+
+A resposta começa pela distinção entre correção e mitigação. Corrigir elimina a condição vulnerável, como instalar um pacote corrigido ou remover uma configuração insegura. Mitigar reduz a probabilidade ou a consequência enquanto a condição permanece. Restringir acesso, desativar uma funcionalidade e aplicar um controle compensatório podem ganhar tempo, mas a proteção precisa de evidência, prazo, responsável e critérios para avaliar o risco restante.
+
+O gerenciamento de patches exige inventário, priorização, preparação, distribuição, verificação e acompanhamento. Uma atualização de fornecedor pode demandar reinício, ajuste de dependências, teste de regressão e possibilidade de retorno. Distribuir um pacote não comprova que todos os servidores executam a versão corrigida. Nem todo pacote com número antigo está vulnerável: consulte os boletins que identificam correções incorporadas à revisão, inclusive backports.
+
+Use três checkpoints. Primeiro, estabeleça o resultado técnico esperado para cada ativo e os testes que demonstrarão sucesso. Segundo, durante a mitigação, verifique o bloqueio e o impacto sobre a operação. Terceiro, depois da mudança, confira a versão efetivamente em uso, execute nova avaliação compatível e teste a função de negócio. Registre os sistemas excluídos e os resultados inconclusivos.
+
+Em nossa instituição fictícia, o serviço permanece acessível por uma rede interna necessária. A regra temporária reduz a exposição externa, mas não remove a falha. A mudança definitiva chega na janela, é validada em todos os componentes e o gestor aprova a baixa com evidências. Caso a correção não seja viável, o processo de exceção ou aceitação precisa tramitar formalmente.
+
+Para o auditor, o indicador de remediação deve contar o que foi verificado, não apenas o que saiu da ferramenta de distribuição. Uma atualização mal-sucedida pode exigir retorno, investigação e replanejamento. O documento de encerramento precisa corresponder ao estado real do ambiente.
+
+Pense no chamado em que a atualização foi enviada, mas um servidor estava desligado. Você tem entrega de pacote ou correção confirmada? Ainda não tem correção confirmada daquele servidor. Distinguir essas evidências evita erros de auditoria e de prova.

@@ -1,0 +1,11 @@
+Imagine que uma a pê i de cadastro passou por uma revisão. A autorização de uma consulta está mal configurada. Ninguém demonstrou acesso indevido até agora. O Burrão já quer publicar um comunicado de vazamento. Antes de fazer isso, vamos separar o que sabemos daquilo que apenas pode acontecer.
+
+O ativo é o que possui valor: os dados cadastrais, o serviço de consulta e a confiança dos clientes. A configuração inadequada é uma vulnerabilidade. Uma pessoa capaz de tentar obter aqueles dados pode ser uma fonte de ameaça. Uma consulta sem autorização seria um evento de ameaça. Se ela realmente ocorrer, precisaremos investigar se houve um incidente e qual foi o impacto: divulgação indevida, prejuízo, interrupção ou outras consequências. O risco existe mesmo sem um incidente confirmado.
+
+A segurança protege três propriedades clássicas. Confidencialidade é restringir a divulgação a quem está autorizado. Integridade é preservar dados e sistemas contra modificações ou destruição indevidas. Disponibilidade é garantir acesso e uso quando necessário. Uma mesma ocorrência pode atingir mais de uma propriedade. Alterar o destinatário de uma transferência compromete a integridade; impedir o processamento de transferências afeta a disponibilidade.
+
+Gestão de ameaças e vulnerabilidades, ou gê a vê, não termina quando o scanner entrega um relatório. Ela exige identificar ativos e ameaças, confirmar fraquezas, priorizar, tratar e verificar os resultados. Controles podem prevenir, detectar ou limitar consequências. A autorização de um usuário, por exemplo, precisa estar ligada ao objeto que ele pretende consultar; um alerta posterior ajuda a detectar comportamento anômalo, mas não substitui a prevenção.
+
+Separe sempre o fato observado, o evento possível e a consequência. No concurso, a pergunta muitas vezes parece falar de risco quando está pedindo apenas o nome de uma vulnerabilidade. Se você conseguir construir essa cadeia, os próximos capítulos não serão uma coleção de palavras soltas.
+
+Agora faça o diagnóstico mentalmente. Qual das três coisas já foi demonstrada: uma vulnerabilidade, uma invasão ou um prejuízo? A vulnerabilidade. Para concluir sobre a invasão ou o prejuízo, precisamos de evidências adicionais. Leve essa separação para a próxima leitura.

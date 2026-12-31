@@ -1,0 +1,15 @@
+Chega um alerta setorial: um domínio pode estar associado a atividade maliciosa. O Burrão quer bloquear imediatamente. A equipe precisa saber se o indicador está atualizado, quem o observou, qual comportamento sustenta a hipótese e qual seria o efeito do bloqueio neste ambiente.
+
+Inteligência de ameaças cibernéticas, cê tê i, transforma informações em conhecimento útil para decisões. Um ciclo de inteligência pode começar com requisitos: o que queremos entender? Seguem coleta, processamento, análise, disseminação e retorno dos destinatários. A nomenclatura varia conforme o método, mas a inteligência deve responder a uma necessidade concreta e ser reavaliada com novas evidências.
+
+Os níveis ajudam a distinguir público e objetivo. Estratégico informa direção, tendências e exposição institucional. Operacional ajuda a compreender atividades e campanhas relevantes. Tático descreve comportamentos, técnicas e procedimentos. Técnico trabalha com observáveis, como domínios, endereços e hashes. Essas divisões são práticas, não uma taxonomia universal que toda organização deve adotar.
+
+Um i ó cê, indicador de comprometimento, associa um observável a uma atividade potencialmente maliciosa. Endereços compartilhados e domínios podem mudar de uso. Um hash identifica uma sequência específica de bytes, mas uma pequena alteração pode mudar o valor. Um indicador é uma pista de investigação. Não confirma por si só o comprometimento de um ativo. Considere fonte, validade, confiança, contexto, observações internas e possíveis usos legítimos.
+
+stícs é um padrão para representar e relacionar informações de inteligência de ameaças em formato estruturado. táxi é um protocolo de intercâmbio automatizado dessas informações. A distinção é semelhante à diferença entre estrutura da informação e mecanismo de transporte. Uma integração padronizada não garante que a fonte seja confiável ou relevante.
+
+No banco fictício, o domínio coincide apenas com uma consulta de uma ferramenta autorizada de inteligência. A equipe registra a correspondência, confirma a origem, mantém monitoramento e evita confundir a pista com um incidente confirmado. Já uma correspondência contextualizada em um serviço sensível poderia justificar investigação urgente.
+
+Em vez de acumular milhares de indicadores, procure responder a decisões: o que monitorar, o que investigar e quais sinais precisam de reavaliação?
+
+Faça uma revisão: se a inteligência veio de uma fonte antiga, a coincidência ainda prova comprometimento? Não. Confira a confiança e o contexto. E lembre-se: stícs organiza a informação, táxi ajuda a trocá-la. A decisão continua dependendo da análise.

@@ -1,10 +1,17 @@
-# BACEN com o Burrão Preguiçoso
+# BACEN com o Burrão Preguiçoso 🫏
 
-Biblioteca pública de estudo para Auditor do Banco Central, Perfil 4. Projeto educacional independente.
+[Estudar no GitHub Pages](https://wandrad3.github.io/bacen-burrao-preguicoso/) — livro digital independente para Auditor do Banco Central, Perfil 4.
 
-- **Leitor** reúne os capítulos em PDF, os roteiros TXT e as narrações disponíveis. Os respectivos arquivos estão em `acervo/`.
-- **Simulados** incluem os dois treinos técnicos autorais, com questões objetivas, discursivas e espelhos de correção.
-- As tentativas, o progresso e os rascunhos são armazenados no navegador. Exporte CSV para recalcular pontuações ou JSON para levar a tentativa e, se desejar, o texto da discursiva para correção.
-- O GitHub Pages serve somente arquivos estáticos. Os resultados pessoais não integram o repositório.
+## Edição 2 (31/12/2026)
+- 20 capítulos novos dos blocos 1 e 2: leitura responsiva, PDF de duas páginas, roteiro TXT, quadro de fixação, teste de cinco alternativas e referências.
+- Duas consolidações autorais das questões dos capítulos, com discursivas preservadas. Os simulados e áudios antigos ficam como históricos e as tentativas anteriores permanecem no armazenamento local do navegador. Provas reais: links oficiais, gabaritos separados.
+- 99 capítulos previstos (71 específicos, 28 gerais); 79 ainda não redigidos nesta edição. O mapa é indicativo, sujeito a conferência do edital e retificações. Acesse `editorial/catalogo.csv`.
+- A fila de áudio está em `editorial/audio-jobs.json`. Novas narrações só aparecem ao atender os critérios de revisão e hash do roteiro. Não há nova narração nesta entrega.
 
-Para rodar localmente, abra `index.html` ou sirva esta pasta com `python -m http.server 8000`. Para publicar, selecione a raiz da branch `main` nas configurações do GitHub Pages.
+## Fluxo
+Leia [AGENTS.md](AGENTS.md). GPT faz a autoria, pesquisa, memória e revisão; Codex somente converte os roteiros já finalizados em áudio. A fonte editorial é `editorial/licoes.txt`, e os documentos de contexto estão em `editorial/`.
+
+Para verificar: `python scripts/build_editorial.py --check`. Para gerar PDFs: `pip install reportlab==4.4.10` e `python scripts/build_editorial.py --pdf`. Para gerar o índice após áudio novo: `python scripts/build_editorial.py`. Rode `python -m http.server 8000` para abrir localmente.
+
+## Publicação
+`.github/workflows/pages.yml` valida os dados e publica os arquivos estáticos, quando Pages usa GitHub Actions. Configure Settings → Pages → Build and deployment → Source → GitHub Actions. Se o repositório ainda usa publicação por branch main, a edição também permanece acessível pelos arquivos na raiz. Resultados pessoais ficam no navegador, não no GitHub.

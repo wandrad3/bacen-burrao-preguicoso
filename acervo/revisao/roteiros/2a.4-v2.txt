@@ -1,0 +1,13 @@
+Um responsável afirma que o sistema de detecção passou no teste porque o coletor recebeu a mensagem. Aponte a lacuna: receber uma mensagem não é o mesmo que reconhecê-la, gerar alerta ou tomar a decisão esperada.
+
+Uma simulação controlada de ataque é uma avaliação planejada, autorizada e documentada. Seu desenho começa com o objetivo e as regras de engajamento: ambientes permitidos, janela, participantes, limites, mecanismos para interrupção e forma de encaminhar efeitos inesperados. O teste de segurança não transfere autoridade ilimitada aos executores. Em ambientes sensíveis, dados sintéticos e ambientes isolados reduzem impacto operacional.
+
+Há formatos diferentes de avaliação. Uma discussão de mesa, ou tabletop, examina decisões e comunicação em um cenário sem necessariamente executar atividade técnica. Uma avaliação técnica observa o comportamento de controles e sistemas em condições autorizadas. Um teste de intrusão e uma emulação adversarial têm objetivos e escopos que podem diferir. A escolha deve responder à pergunta de avaliação, não ao nome mais sofisticado.
+
+Defina evidência para cada objetivo. Prevenção: o evento ficou impedido pela medida prevista? Detecção: a fonte registrou a condição e a análise produziu o alerta esperado? Resposta: o alerta foi triado e encaminhado na alçada e no prazo estipulados? Recuperação: a função afetada voltou em condições verificadas? Cada evidência demonstra uma parte, não o êxito universal.
+
+Imagine um cenário fictício que gera um evento sintético de identidade. O log chegou, a análise detectou e o chamado foi aberto. Contudo, o gestor responsável recebeu a notificação tarde. O teste revelou uma lacuna de processo, mesmo com tecnologia funcionando. O plano de melhoria define responsável, ajuste de comunicação, critério de sucesso e reteste comparável.
+
+A avaliação precisa registrar o escopo realmente exercitado. Testar cinco comportamentos não demonstra prontidão contra qualquer ameaça. O relatório deve indicar resultados, limitações, evidências, riscos e ações. Um auditor desconfia de um certificado genérico de sucesso sem critérios previamente definidos.
+
+Imagine que você está assinando o relatório. O coletor recebeu o evento, mas a regra não alertou. Você escreveria que a resposta funcionou? Não. A coleta funcionou. A detecção não demonstrou o resultado esperado. A precisão da conclusão é a essência de uma avaliação.

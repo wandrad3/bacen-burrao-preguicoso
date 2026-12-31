@@ -1,0 +1,15 @@
+Você é o gestor de um serviço legado que custa caro para manter e apresenta riscos recorrentes. A diretoria oferece quatro caminhos: desligá-lo, reforçar a proteção, contratar cobertura financeira ou conviver formalmente com o risco restante. Qual é a diferença entre essas respostas?
+
+Evitar significa alterar ou abandonar a atividade que gera um cenário de risco. Desativar uma integração antiga pode remover a exposição ligada àquele canal. Porém, a operação que substitui o canal deve ser avaliada, pois pode criar novos riscos.
+
+Mitigar, ou reduzir, consiste em modificar a probabilidade ou as consequências. Restringir privilégios pode diminuir oportunidades de fraude; restaurar rapidamente um serviço pode diminuir o impacto de uma interrupção. Um conjunto de controles pode cobrir diferentes componentes do cenário. Verificar a eficácia continua necessário.
+
+Compartilhar ou transferir distribui parte das consequências a outra parte. Um seguro pode cobrir perdas específicas, conforme exclusões e limites do contrato. Uma empresa prestadora pode assumir obrigações contratuais. Nenhuma dessas medidas faz desaparecer automaticamente a responsabilidade institucional, as obrigações aplicáveis ou as consequências reputacionais. O Níst inclui aceitar, evitar, mitigar, compartilhar e transferir como opções de resposta.
+
+Aceitar é uma decisão informada de conviver com a exposição remanescente, dentro da governança aplicável. Exige avaliar o risco, justificar a decisão, registrar responsável e revisão. Não equivale a deixar um problema sem dono. Em situações específicas, um desvio da política precisa ser encaminhado à autoridade competente e tratado segundo o processo de exceção.
+
+Um banco fictício decide abandonar o portal legado, migra os clientes para um canal suportado, aplica controles de acesso e mantém seguro para parte dos custos de recuperação. Três estratégias coexistem: evita o cenário antigo, reduz o risco do novo canal e transfere parte das consequências financeiras. A aceitação eventual recai sobre aquilo que permanece após avaliar as medidas.
+
+O concurso pode apresentar uma ação com mais de um efeito. Identifique o efeito principal descrito e não suponha que a organização necessariamente eliminou todos os riscos associados ao serviço.
+
+Se a seguradora pagar parte da recuperação, as obrigações do banco com os clientes desaparecem? Não. O seguro transfere uma parte das consequências. Quem identifica essa parcela consegue distinguir transferência, mitigação e aceitação.

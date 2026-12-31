@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1a.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1a.1-v2.txt",
+    "script_sha256": "9ce9eea340767fe71d0e96df45c0c1a1478332173a8ee14f1a373a68f0bc8a32",
+    "words": 340,
+    "output": "acervo/revisao/audio/1a.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/1a.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1a.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1a.2-v2.txt",
+    "script_sha256": "61b70f5d07d8d85250135e5c1edc9b742535e8f68acf3d1ade2893d77893c687",
+    "words": 354,
+    "output": "acervo/revisao/audio/1a.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/1a.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1a.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1a.3-v2.txt",
+    "script_sha256": "a58f0a783346e124cecb46cdb92c0a367c465dac493bfc4e07bc786d6469ea9f",
+    "words": 358,
+    "output": "acervo/revisao/audio/1a.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/1a.3-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1b.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1b.1-v2.txt",
+    "script_sha256": "f0038cde1c7e736ec38df3762946cd6fa749036056cd30f6225534d105809b52",
+    "words": 355,
+    "output": "acervo/revisao/audio/1b.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/1b.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1b.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1b.2-v2.txt",
+    "script_sha256": "06f77b0942a86ba37f4f9385a7febd27810f618f4e7bf555ec877f8370fef869",
+    "words": 390,
+    "output": "acervo/revisao/audio/1b.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/1b.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1b.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1b.3-v2.txt",
+    "script_sha256": "0ed10da2e847fd7cfd62816182c845474e2e0f49e430390b1678ece26116fe67",
+    "words": 362,
+    "output": "acervo/revisao/audio/1b.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/1b.3-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1b.4",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1b.4-v2.txt",
+    "script_sha256": "f9f44efa82a6a62f0d6b214e047a21e87bec727115e1b23826b2d0d81c7ce3de",
+    "words": 347,
+    "output": "acervo/revisao/audio/1b.4-v2.mp3",
+    "receipt": "acervo/revisao/audio/1b.4-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1c.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1c.1-v2.txt",
+    "script_sha256": "ed433da3ac869f8f381eb98740133df820d5b5ccac0c055033b272c613384955",
+    "words": 360,
+    "output": "acervo/revisao/audio/1c.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/1c.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1c.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1c.2-v2.txt",
+    "script_sha256": "0a0fe43048a6131539b6ff59b4d56fe6e29bf3aefcafb1f33e295701ee442174",
+    "words": 341,
+    "output": "acervo/revisao/audio/1c.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/1c.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "1c.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/1c.3-v2.txt",
+    "script_sha256": "0145bfb998048aee2efa4c749ebbd8935d5ec87334ba397fc75c59698c806ed2",
+    "words": 361,
+    "output": "acervo/revisao/audio/1c.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/1c.3-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2a.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2a.1-v2.txt",
+    "script_sha256": "4f4e189035742588214e011c2bc8969465715d27556fdc02f09a757226c0129b",
+    "words": 366,
+    "output": "acervo/revisao/audio/2a.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/2a.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2a.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2a.2-v2.txt",
+    "script_sha256": "28a3cc65dc94ef0042b20a5e4dcdb036bc409271d0c4e6a97576978a32a92e3c",
+    "words": 350,
+    "output": "acervo/revisao/audio/2a.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/2a.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2a.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2a.3-v2.txt",
+    "script_sha256": "33aeea2126aeb0adea5fd27d6e94b265ebbfb58d5c9b5bd26e05a9924eb33d06",
+    "words": 377,
+    "output": "acervo/revisao/audio/2a.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/2a.3-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2a.4",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2a.4-v2.txt",
+    "script_sha256": "372abce3240d0a368c6241371e3f97a50b9d6d1991854b5b0ec165573be04154",
+    "words": 354,
+    "output": "acervo/revisao/audio/2a.4-v2.mp3",
+    "receipt": "acervo/revisao/audio/2a.4-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2b.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2b.1-v2.txt",
+    "script_sha256": "7b0a2c7af4561df8ef2a8b1c90569190ee615c268803de9dd1b90e84a8cbf645",
+    "words": 362,
+    "output": "acervo/revisao/audio/2b.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/2b.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2b.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2b.2-v2.txt",
+    "script_sha256": "39576eefd9d531707dddc16e10d15c6d4af25c1965584e939f2e0c202f1b19da",
+    "words": 357,
+    "output": "acervo/revisao/audio/2b.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/2b.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2b.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2b.3-v2.txt",
+    "script_sha256": "466675ebb91f1c99fd930f61e7d2746b2f3a61644702e19c6e7728ef2b566094",
+    "words": 381,
+    "output": "acervo/revisao/audio/2b.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/2b.3-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2c.1",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2c.1-v2.txt",
+    "script_sha256": "0c5e10af2a14ed28bac90ff23427b3bbcbd101785ef19d20877b72519e81a4ff",
+    "words": 366,
+    "output": "acervo/revisao/audio/2c.1-v2.mp3",
+    "receipt": "acervo/revisao/audio/2c.1-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2c.2",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2c.2-v2.txt",
+    "script_sha256": "d6d8406f66858c67851136996ab93d23f0195c06df333fa0f8a9e78cf5b84e6c",
+    "words": 382,
+    "output": "acervo/revisao/audio/2c.2-v2.mp3",
+    "receipt": "acervo/revisao/audio/2c.2-v2.json",
+    "status": "pendente"
+  },
+  {
+    "id": "2c.3",
+    "revision": 2,
+    "script": "acervo/revisao/roteiros/2c.3-v2.txt",
+    "script_sha256": "dc76eaebdd879dbeafe110af0cdee1d470f6b0203eb60c0734e52d5e101b4737",
+    "words": 383,
+    "output": "acervo/revisao/audio/2c.3-v2.mp3",
+    "receipt": "acervo/revisao/audio/2c.3-v2.json",
+    "status": "pendente"
+  }
+]

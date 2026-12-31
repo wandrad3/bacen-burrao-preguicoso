@@ -1,0 +1,13 @@
+Dois registros sobre um mesmo pagamento mostram horários diferentes. Um foi registrado em horário local, outro em tempo universal. Um colega sugere substituir manualmente os horários originais para que fiquem iguais. Essa alteração comprometeria a possibilidade de explicar posteriormente o que foi coletado.
+
+A investigação de um incidente procura determinar o que ocorreu, quando, onde, quais ativos foram envolvidos e quais consequências podem existir. Começa com hipóteses e evidências; não deve começar com uma conclusão sobre a autoria. Defina fontes, escopo, autorização e prioridades de aquisição conforme a volatilidade, urgência e impacto da intervenção.
+
+A prática forense pode ser organizada em coleta, exame, análise e relato. Coleta preserva materiais e registros pertinentes. Exame extrai e organiza informações relevantes. Análise relaciona evidências e avalia hipóteses. Relato documenta métodos, resultados, limites e conclusões. Materiais voláteis podem desaparecer com mudanças de estado, enquanto outros persistem em armazenamento. O plano de aquisição deve ponderar isso com a segurança e a continuidade operacional; não há uma ordem única adequada a todo incidente.
+
+A cadeia de custódia registra origem, identificação, posse, transferência, acesso e manuseio das evidências. Cópias preservadas e controles de acesso ajudam a proteger integridade. Um hash permite verificar se o conteúdo mudou em relação ao valor de referência, mas não prova sozinho a autenticidade da origem, a autoria do evento ou a correção da coleta.
+
+Na instituição fictícia, preserve os logs originais com carimbos de data, fontes e metadados. Crie uma linha do tempo de análise, normalize os horários para referência comum e registre ajustes de fuso e incertezas de relógio. Correlacione identidade, registros da aplicação e movimentação autorizada. Quando a urgência exigir intervenção, documente a decisão e os dados que podem ficar indisponíveis.
+
+A conclusão deve separar fatos, inferências e hipóteses em aberto. Uma captura de tela pode auxiliar, mas não substitui automaticamente os registros originais e o histórico de aquisição. O auditor deve conseguir reconstruir como a análise chegou à conclusão, sem confiar exclusivamente em um resultado final.
+
+Se o hash confere, você comprovou autoria? Não. Mostrou que o conteúdo comparado corresponde à referência. E se os horários divergem, a linha do tempo pode ser normalizada sem alterar os registros originais. Integridade e interpretação são tarefas diferentes.

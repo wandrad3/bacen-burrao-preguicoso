@@ -1,0 +1,48 @@
+name: Validar e publicar BACEN
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_editorial.py --check
+      - run: node --check app.js && node --check dados.js && node --check editorial.js
+      - name: Preparar site
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir -p _site/editorial
+          cp index.html app.js dados.js editorial.js estilo.css _site/
+          cp -R assets acervo _site/
+          cp editorial/catalogo.csv _site/editorial/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

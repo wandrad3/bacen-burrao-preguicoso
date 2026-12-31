@@ -1,0 +1,13 @@
+A central de segurança recebe um alerta vermelho de uma identidade ligada a um serviço essencial. A tela não fornece nome do ativo nem seu responsável. Se o analista simplesmente repassar o alerta, outra equipe perderá tempo para saber o que aconteceu. O sóc precisa sustentar decisões, não só encaminhar mensagens.
+
+O Centro de Operações de Segurança coordena pessoas, processos e tecnologias para monitoramento, detecção, investigação e resposta. Uma arquitetura típica conecta fontes de telemetria, coletores, transporte, armazenamento, normalização, análise, alertas e gestão de casos. Um sím pode centralizar correlação; soluções como ê dê erre e ene dê erre fornecem telemetria; sôar pode integrar etapas de resposta. A arquitetura concreta depende da cobertura, do contexto e das responsabilidades.
+
+Na triagem, confirme o sinal, a fonte, a identidade, o ativo, a criticidade, o histórico e a confiança. Classifique o caso conforme critérios e determine necessidade de investigação. Escalonar pode significar pedir conhecimento especializado, aumentar a prioridade ou acionar quem tem poder de decisão. A divisão em níveis, como triagem inicial, investigação e análise especializada, é um modelo organizacional possível, não exigência universal. Um sóc pode ser interno, terceirizado ou híbrido.
+
+Qual é o papel dos registros confiáveis? Horários sincronizados ajudam a reconstruir a sequência. Campos consistentes e inventário permitem relacionar entidades. Lacunas de coleta precisam virar incidentes operacionais ou pendências de visibilidade, não indicadores de segurança falsamente positivos.
+
+No caso fictício, o analista enriquece a identidade com informação do inventário e descobre que ela movimenta uma rotina crítica. Confere a janela de manutenção e outras fontes. Encaminha hipótese, evidências, alcance, criticidade e ação esperada ao responsável pela investigação, sem declarar comprometimento apenas pela cor do alerta.
+
+Meça o desempenho da central de modo coerente. Tempo de detecção, tempo de triagem, tempo de resposta e cobertura de fontes são medidas diferentes. Uma média que melhora por deixar de receber registros não indica, necessariamente, defesa melhor. A pergunta do auditor é se a fila e as métricas representam o ambiente que deveria ser observado.
+
+Reconstitua o fluxo: fonte, coleta, análise, alerta, triagem, investigação, decisão. Onde uma ausência de dados pode esconder um incidente? Já no primeiro elo. A central não deve confundir silêncio com segurança.

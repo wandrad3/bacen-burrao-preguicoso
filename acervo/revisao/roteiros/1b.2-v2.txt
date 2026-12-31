@@ -1,0 +1,13 @@
+O Burrão recebeu dois chamados. O primeiro traz nota nove vírgula oito. O segundo traz oito vírgula dois e está em um portal crítico acessível pela internet. Qual deve ser corrigido primeiro? A resposta não cabe apenas nos números.
+
+cê vê é é o identificador usado para referenciar uma vulnerabilidade. Ele permite vincular boletins, versões afetadas e registros internos. Não é uma nota. cê vê esse esse é o sistema de pontuação da severidade. Sua escala vai de zero a dez: zero corresponde a nenhuma severidade, de zero vírgula um a três vírgula nove é baixa, de quatro a seis vírgula nove é média, de sete a oito vírgula nove é alta, e de nove a dez é crítica. Consulte a versão da especificação e a composição do escore.
+
+Na versão quatro do cê vê esse esse, o grupo Base representa características intrínsecas. Ameaça considera fatores que mudam, especialmente maturidade de exploração. Ambiental ajusta o contexto de uso. Suplementar acrescenta informações sem modificar o escore calculado pela especificação. O vetor permite comunicar as métricas selecionadas. A nota Base não é a avaliação integral do risco institucional.
+
+quév, catálogo da CISA, indica vulnerabilidades para as quais há evidência de exploração conhecida. Estar na lista não prova que o ativo do banco foi comprometido. ê pê esse esse, do FIRST, estima a probabilidade de observar exploração de um cê vê é nos próximos trinta dias. Não estima a probabilidade de um servidor específico sofrer invasão nem o tamanho da perda.
+
+Na fictícia carteira de correções, o primeiro ativo está isolado em testes; o segundo sustenta um serviço crítico exposto. O segundo tem exploração conhecida e controles limitados. Pode ser razoável priorizá-lo, registrando também o prazo do outro. A decisão considera criticidade, evidência, exposição, controles, dependências e impacto, sem abandonar casos que ficaram na fila.
+
+Em prova, observe a função de cada fonte: cê vê é identifica, cê vê esse esse mede severidade, quév registra exploração conhecida e ê pê esse esse oferece previsão de exploração. Nenhuma substitui o contexto do negócio.
+
+Escolha uma opção mental: a maior nota ou a maior prioridade de negócio? O contexto pode levar à segunda vulnerabilidade. Se o enunciado der cê vê esse esse, quév e ê pê esse esse, pergunte qual informação cada indicador realmente mede. Não confunda gravidade com previsão, nem previsão com comprometimento comprovado.

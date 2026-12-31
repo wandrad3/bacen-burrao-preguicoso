@@ -1,0 +1,13 @@
+Dois sistemas de autenticação registram eventos com nomes de campos diferentes. Um deles informa horário em uma zona local; o outro usa referência universal. Como cruzar os registros? Antes de falar sobre inteligência artificial ou automação, precisamos transformar os dados em algo comparável.
+
+sím significa Security Information and Event Management. Reúne informações de segurança, permite pesquisa e correlação e ajuda a produzir alertas. Uma integração pode coletar eventos, normalizar formatos, enriquecer com contexto e aplicar uma regra. A correlação procura relacionar observações que possuem elementos em comum, como conta, ativo, comportamento ou intervalo de tempo. Um registro não sincronizado ou sem identificação pode gerar conclusões equivocadas. Correlação não significa prova automática de causalidade.
+
+sôar significa Security Orchestration, Automation and Response. Orquestração coordena ferramentas e etapas. Automação executa tarefas repetitivas. Resposta trata o caso segundo critérios e autoridade. Um playbook formaliza entrada, condições, ações, responsáveis, aprovações, caminhos para erro e registro. É possível automatizar o enriquecimento de inventário e a abertura de chamado, deixando o bloqueio de uma identidade sensível sujeito à decisão prevista.
+
+Imagine três eventos fictícios: uma autenticação incomum, uma alteração de privilégio e uma tentativa de acesso a uma função crítica. O sím correlaciona os eventos que compartilham entidade e contexto, gerando um alerta. O playbook consulta o catálogo, reúne evidências e encaminha o caso. O analista verifica se a atividade coincide com mudança autorizada. Uma medida operacional só é executada após a avaliação exigida.
+
+Uma mesma plataforma comercial pode oferecer as duas capacidades. Não tente classificá-la apenas pela marca. Examine o verbo do enunciado: coletar, pesquisar, normalizar e correlacionar remetem ao sím; coordenar integrações, automatizar tarefas e executar fluxo de resposta remetem ao sôar.
+
+Quanto mais automatizado o processo, mais importante é testar casos de falha: integração indisponível, dado ausente, alerta duplicado ou decisão sem autorização. A automação acelera decisões corretas, mas também pode acelerar erros quando o processo é mal definido.
+
+Se um enunciado descreve pesquisa de logs e correlação, pense em sím. Se descreve um fluxo que consulta ferramentas, cria chamados e coordena respostas, pense em sôar. O detalhe que separa as funções é a finalidade, mesmo quando aparecem no mesmo produto.

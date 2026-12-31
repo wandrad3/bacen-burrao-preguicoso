@@ -1,0 +1,100 @@
+ordem;id;bloco;titulo;subitem_edital_indicativo;origem;status
+1;1a.1;especificos;Ativo, ameaça, vulnerabilidade, evento, impacto e controle;"1.1; 1.2; 1.3; 1.4";original;edicao_2
+2;1a.2;especificos;Risco inerente, residual, apetite e tolerância;"1.3; 1.4";original;edicao_2
+3;1a.3;especificos;Avaliação de risco: contexto, identificação, análise e matriz;"1.3; 1.4";original;edicao_2
+4;1b.1;especificos;Inventário, descoberta e validação de vulnerabilidades;"1.1; 1.2";original;edicao_2
+5;1b.2;especificos;CVE, CVSS, KEV e priorização pelo risco de negócio;"1.2; 1.7";original;edicao_2
+6;1b.3;especificos;Correção, controles temporários e validação da remediação;"1.1; 1.7; 1.8";original;edicao_2
+7;1b.4;especificos;Identificação, classificação e priorização de ameaças;"1.1; 1.2";acrescimo_auditoria;edicao_2
+8;1c.1;especificos;Evitar, reduzir, transferir e aceitar riscos;"1.3; 1.4; 1.7";original;edicao_2
+9;1c.2;especificos;Plano de tratamento, exceções e responsabilidade;"1.3; 1.4; 1.5";original;edicao_2
+10;1c.3;especificos;KPI, KRI, SLAs e redução da superfície de ataque;"1.6; 1.7; 1.8";original;edicao_2
+11;2a.1;especificos;Red, Blue e Purple Team: papéis e limites;2.1;original;edicao_2
+12;2a.2;especificos;MITRE ATT&CK: táticas, técnicas e procedimentos;"2.3; 2.6";original;edicao_2
+13;2a.3;especificos;Inteligência de ameaças, IOCs e contexto;"2.4; 2.5";original;edicao_2
+14;2a.4;especificos;Simulação controlada de ataques e validação de controles;2.2;acrescimo_auditoria;edicao_2
+15;2b.1;especificos;SOC, coleta, triagem e escalonamento;"2.7; 2.11";original;edicao_2
+16;2b.2;especificos;SIEM versus SOAR: correlação, automação e playbooks;2.8;original;edicao_2
+17;2b.3;especificos;EDR, XDR e NDR: diferenças e cobertura;2.8;original;edicao_2
+18;2c.1;especificos;Investigar e preservar evidências de incidentes;2.9;original;edicao_2
+19;2c.2;especificos;Contenção, erradicação, recuperação e lições aprendidas;2.10;original;edicao_2
+20;2c.3;especificos;Detecção, classificação de incidentes e melhoria contínua;"2.9; 2.11";acrescimo_auditoria;edicao_2
+21;3a.1;especificos;Ciclo seguro de desenvolvimento e threat modeling;;original;planejado
+22;3a.2;especificos;OWASP: riscos de aplicações e APIs;;original;planejado
+23;3a.3;especificos;SAST, DAST, SCA, testes e limitações;;original;planejado
+24;3b.1;especificos;CodeQL e code scanning;;original;planejado
+25;3b.2;especificos;SonarQube: vulnerabilidades, hotspots e qualidade;;original;planejado
+26;3b.3;especificos;GitHub Enterprise, proteção do pipeline e revisão;;original;planejado
+27;3c.1;especificos;Riscos de IA generativa: dados, prompt injection e saídas;;original;planejado
+28;3c.2;especificos;Governança de IA: políticas, supervisão, controles e avaliação;;original;planejado
+29;3c.3;especificos;Ameaças específicas a sistemas de inteligência artificial;"3.6; 3.8";acrescimo_auditoria;planejado
+30;6a.1;especificos;Criptografia simétrica, assimétrica, hash e assinatura;;original;planejado
+31;6a.2;especificos;Ameaça quântica, Shor, Grover e risco de decifragem futura;;original;planejado
+32;6a.3;especificos;ML-KEM, ML-DSA, SLH-DSA e migração criptoágil;;original;planejado
+33;6a.4;especificos;Avaliação de riscos e migração pós-quântica;6.4;acrescimo_auditoria;planejado
+34;6b.1;especificos;HSM, KMS, cofres e módulos criptográficos;;original;planejado
+35;6b.2;especificos;Ciclo de vida de chaves, segregação e auditoria;;original;planejado
+36;6b.3;especificos;Integração de HSMs com aplicações e serviços;6.7;acrescimo_auditoria;planejado
+37;6c.1;especificos;PAM: contas privilegiadas e de serviço, cofres e rotação;;original;planejado
+38;6c.2;especificos;JIT, MFA, menor privilégio, sessões e acesso emergencial;;original;planejado
+39;7a.1;especificos;Controles preventivos, detectivos e corretivos;;original;planejado
+40;7a.2;especificos;Arquitetura de segurança e defesa em profundidade;;original;planejado
+41;7a.3;especificos;Avaliação de controles, evidências, métricas e investimento;;original;planejado
+42;7a.4;especificos;Requisitos operacionais, investimentos e seleção tecnológica;"7.5; 7.8";acrescimo_auditoria;planejado
+43;7b.1;especificos;BIA, criticidade, dependências e resiliência;;original;planejado
+44;7b.2;especificos;RTO, RPO, PCN e PRD;;original;planejado
+45;7b.3;especificos;Backup, restauração e testes de continuidade;;original;planejado
+46;8a.1;especificos;PPSI 2.0: escopo, finalidade e governança;;original;planejado
+47;8a.2;especificos;Framework, controles, medidas e instrumentos;;original;planejado
+48;8a.3;especificos;Diagnóstico de maturidade, evidências e plano de ação;;original;planejado
+49;8b.1;especificos;PNSI, PNCiber e E-Ciber: propósito e diferenças;;original;planejado
+50;8b.2;especificos;LGPD, papéis e responsabilidades;;original;planejado
+51;8b.3;especificos;Capacidade cibernética, evolução e riscos institucionais;;original;planejado
+52;8b.4;especificos;Governança e acompanhamento de iniciativas de segurança;8.6;acrescimo_auditoria;planejado
+53;4a.1;especificos;"Cloud pública, privada, híbrida e multicloud; IaaS/PaaS/SaaS";;original;planejado
+54;4a.2;especificos;Responsabilidade compartilhada e postura de segurança;;original;planejado
+55;4a.3;especificos;Entra ID, IAM, RBAC e acesso condicional;;original;planejado
+56;4a.4;especificos;Configuração segura da nuvem e proteção de cargas e dados;"4.3; 4.4";acrescimo_auditoria;planejado
+57;4b.1;especificos;Segurança de imagens, registry, segredos e isolamento;;original;planejado
+58;4b.2;especificos;Kubernetes: RBAC, ServiceAccount e Pod Security;;original;planejado
+59;4b.3;especificos;NetworkPolicy, OpenShift, SCC e ameaças de contêiner;;original;planejado
+60;4c.1;especificos;CI/CD: identidade, credenciais e integridade de artefatos;;original;planejado
+61;4c.2;especificos;Build, admissão, deploy, telemetria e runtime;;original;planejado
+62;5a.1;especificos;Segmentação, firewalls, proxy e controle de rede;;original;planejado
+63;5a.2;especificos;IDS, IPS e monitoramento de tráfego;;original;planejado
+64;5a.3;especificos;Zero Trust: contexto, política e confiança explícita;;original;planejado
+65;5b.1;especificos;Autenticação, autorização, MFA e ciclo de contas;;original;planejado
+66;5b.2;especificos;Active Directory: domínios, controladores e políticas;;original;planejado
+67;5b.3;especificos;Privilégios, segregação, logs e sinais de comprometimento;;original;planejado
+68;5b.4;especificos;Hardening e proteção do Active Directory;5.6;acrescimo_auditoria;planejado
+69;5c.1;especificos;Hardening Windows Server e Windows 11;;original;planejado
+70;5c.2;especificos;Hardening RHEL: SELinux, firewalld e permissões;;original;planejado
+71;5c.3;especificos;Patches, baselines, endpoints, auditoria e proteção de dados;;original;planejado
+72;G1.1;gerais;Concordância e haver/fazer impessoais;;original;planejado
+73;G1.2;gerais;Interpretação, gêneros e estrutura textual;;original;planejado
+74;G1.3;gerais;Coesão, conectores e vocabulário;;original;planejado
+75;G1.4;gerais;Ortografia, classes e verbos;;original;planejado
+76;G1.5;gerais;Coordenação, subordinação e pontuação;;original;planejado
+77;G1.6;gerais;Regência, crase e colocação pronominal;;original;planejado
+78;G1.7;gerais;Reescrita e preservação do sentido;;original;planejado
+79;G1.8;gerais;Tempos e modos verbais;Português 4.2;acrescimo_auditoria;planejado
+80;G2.1;gerais;Leitura: tema, ideia central e detalhes;;original;planejado
+81;G2.2;gerais;Vocabulário contextual e estruturas verbais;;original;planejado
+82;G2.3;gerais;Conectores, pronomes e inferências;;original;planejado
+83;G2.4;gerais;Paráfrases e relações entre argumentos;;original;planejado
+84;G3.1;gerais;Lógica proposicional, negação, equivalências e contrapositiva;;original;planejado
+85;G3.2;gerais;Predicados, quantificadores e conjuntos;;original;planejado
+86;G3.3;gerais;Aritmética, proporções e unidades de medida;;original;planejado
+87;G3.4;gerais;Porcentagem e juros;;original;planejado
+88;G3.5;gerais;Relações, padrões e classificações espaciais e temporais;;original;planejado
+89;G3.6;gerais;Tabelas, gráficos e matrizes;;original;planejado
+90;G3.7;gerais;Contagem e probabilidade;;original;planejado
+91;G3.8;gerais;Geometria, coordenadas, áreas e volumes;;original;planejado
+92;G3.9;gerais;Estatística: média, moda, mediana e desvio padrão;;original;planejado
+93;G4.1;gerais;Art. 37 e princípios LIMPE, interesse público e ética;;original;planejado
+94;G4.2;gerais;Lei 8.112: regime, deveres e proibições;;original;planejado
+95;G4.3;gerais;Lei 8.112: responsabilidade, penalidades e PAD;;original;planejado
+96;G4.4;gerais;Lei 8.429: improbidade e redação atual;;original;planejado
+97;G4.5;gerais;Lei 12.846 e Decreto 11.129: anticorrupção;;original;planejado
+98;G4.6;gerais;Conflitos de interesse e integridade;;original;planejado
+99;G4.7;gerais;Acordos de leniência e programas de integridade;Legislação e ética — confirmar subitem;acrescimo_auditoria;planejado

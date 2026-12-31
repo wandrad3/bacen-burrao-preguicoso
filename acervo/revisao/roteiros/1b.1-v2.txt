@@ -1,0 +1,13 @@
+Na reunião de segurança, o painel informa que noventa e nove por cento dos servidores estão atualizados. Você pergunta quantos servidores existem. Ninguém sabe ao certo. Essa única pergunta vale uma auditoria inteira: uma porcentagem sem população conhecida pode induzir a erro.
+
+Descoberta de ativos é localizar aquilo que existe dentro do escopo autorizado. Inventário é manter informações com identidade, proprietário, função, criticidade, ambiente e versão. Uma cê eme dê bê, base de dados de itens de configuração, pode relacionar componentes e suas dependências. Ela não é garantia de completude: um recurso de nuvem criado e removido rapidamente pode escapar de um cadastro manual. Compare fontes como inventário da plataforma, agentes, registros de rede e catálogos de serviços.
+
+A identificação de vulnerabilidades pode combinar varreduras autenticadas, não autenticadas e telemetria de agentes. A varredura não autenticada observa principalmente o que o scanner consegue alcançar. Com acesso autorizado ao ativo, a varredura autenticada pode verificar versões internas, patches e configurações. Nenhuma delas conhece automaticamente todo o ambiente. Limitações de alcance, permissões e horários devem aparecer no resultado.
+
+Uma ferramenta sinaliza que um servidor Linux tem uma versão aparentemente vulnerável. Antes de abrir uma correção, consulte o boletim do fornecedor e a revisão exata do pacote. Em distribuições corporativas, uma correção pode ser transportada para uma versão antiga, prática conhecida como backport. A comparação apenas do número da versão principal pode produzir falso positivo.
+
+E se o scanner falhou na autenticação? Não chame a ausência de alertas de falso positivo; o ativo ficou sem avaliação suficiente. Pode haver falso negativo, que é deixar de identificar uma falha existente. Registre a lacuna, restaure a visibilidade com autorização e valide os achados.
+
+Uma boa auditoria começa pelo denominador. Se havia cem ativos conhecidos e apenas oitenta avaliados, a cobertura é oitenta por cento. Os vinte restantes não são automaticamente seguros. A conclusão deve acompanhar os dados que a sustentam.
+
+Faça o papel do auditor. Cem máquinas previstas e oitenta verificadas. O que sabemos? Oitenta por cento de cobertura válida. Não sabemos se as outras vinte estão protegidas. Quando ouvir uma estatística perfeita, pergunte primeiro: de quantos ativos estamos falando?

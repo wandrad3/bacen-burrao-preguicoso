@@ -1,0 +1,11 @@
+Pegue mentalmente uma folha de papel e desenhe três linhas e três colunas. Vamos construir uma matriz de risco sem fingir que todo banco utiliza a mesma fórmula. Neste exercício, probabilidade e impacto recebem notas de um a três. O produto gera um escore. Um e dois são baixos; três e quatro, moderados; seis e nove, altos.
+
+Antes de dar notas, delimite a avaliação: qual objetivo, quais ativos, qual período, quais premissas e critérios? Depois identifique cenários de ameaça, vulnerabilidades, consequências e controles. A análise estima a probabilidade e o impacto com evidências e incertezas. A avaliação confronta os resultados com os critérios de aceitação e orienta prioridades.
+
+Um serviço de pagamentos tem probabilidade três de interrupção e impacto três, sem considerar os controles. O produto é nove: alto. Uma redundância testada reduz a probabilidade para um, mas o impacto de uma interrupção que realmente aconteça continua três. O resultado residual é três: moderado. Se o limite aceito for baixo, o plano ainda exige uma decisão. Note que um controle também pode reduzir o impacto, por exemplo, ao diminuir a duração da interrupção.
+
+Há três abordagens comuns. A qualitativa descreve níveis por categorias. A semiquantitativa associa escores a categorias, como nossa matriz. A quantitativa trabalha com estimativas numéricas em unidades significativas, incluindo probabilidade e perdas monetárias. Se um evento tem probabilidade anual estimada de dez por cento e perda condicional de cem mil reais, a perda esperada simplificada é dez mil reais por ano. Isso depende das hipóteses, não cobre automaticamente perdas extremas nem equivale a usar notas ordinais.
+
+A matriz facilita comunicação, mas pode esconder diferenças: dois cenários com o mesmo escore podem ter impactos muito diferentes. Por isso, preserve a justificativa, a incerteza e a regra de escalonamento. No Níst, a avaliação é preparada, conduzida, comunicada e mantida. O objetivo não é preencher a tabela; é subsidiar decisões consistentes.
+
+Vamos fazer a conta: probabilidade dois, impacto três. Dois vezes três, seis. Pela regra que combinamos, é alto. Não é seis por cento. Não esqueça: com outro método, você precisaria usar outras faixas. Pare um instante e explique por que o contexto precisa vir antes da nota.

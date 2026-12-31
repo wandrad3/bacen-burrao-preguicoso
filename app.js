@@ -1,6 +1,9 @@
 'use strict';
 
-const {capitulos, simulados} = window.BACEN;
+const editorial = window.BACEN_EDITORIAL || {capitulos:{},simulados:[],pratica:[],totalPlanejado:0};
+const oldChapters=window.BACEN.capitulos;
+const capitulos=[...oldChapters,...Object.values(editorial.capitulos).filter(c=>!oldChapters.some(x=>x.id===c.id)).map(c=>({id:c.id,titulo:c.title,subitens:c.subitens,paginas:[],pdf:null,roteiro:null,audio:null}))];
+const simulados=[...editorial.simulados,...window.BACEN.simulados];
 const app = document.querySelector('#app');
 const player = document.querySelector('#player');
 const audio = document.querySelector('#audio');
@@ -127,13 +130,13 @@ speed.addEventListener('change', () => {
 function chapterList(query = '') {
   let group = '';
   const wanted = norm(query.trim());
-  const rows = capitulos.filter(ch => norm(ch.id + ' ' + ch.titulo).includes(wanted)).map(ch => {
+  const rows = capitulos.filter(ch => norm(ch.id + ' ' + ch.titulo + ' ' + (editorial.capitulos[ch.id]?.title || '')).includes(wanted)).map(ch => {
     const prefix = groupOf(ch.id);
     const heading = prefix === group ? '' : '<p class="group">' + e(groupNames[prefix] || prefix) + '</p>';
     group = prefix;
     return heading + '<a class="chapter-link" href="#capitulo/' + e(ch.id) + '"' +
       (ch.id === selected.id ? ' aria-current="true"' : '') + '><strong>' + e(ch.id + '  ' + ch.titulo) +
-      '</strong><small>' + (ch.audio ? 'PDF e áudio · ' + fmt(ch.duracao) : 'PDF disponível') + '</small></a>';
+      '</strong><small>' + (editorial.capitulos[ch.id] ? (editorial.capitulos[ch.id].audio ? 'Edição 2 · áudio disponível' : 'Edição 2 · áudio pendente') : ch.audio ? 'PDF e áudio · ' + fmt(ch.duracao) : 'PDF disponível') + '</small></a>';
   });
   return rows.join('') || '<p class="muted">Nenhum capítulo encontrado.</p>';
 }
@@ -150,27 +153,44 @@ function showPage() {
   persist();
 }
 
+function revisedLesson(c,legacy) {
+  return '<div class="lesson-body"><p class="lesson-kicker">'+e(c.angle)+'</p><h2>'+e(c.title)+'</h2>'+
+    c.paragraphs.map(p=>'<p>'+e(p)+'</p>').join('')+
+    '<h2>Fixe o que aprendeu</h2><div class="lesson-table-wrap"><table class="lesson-table"><thead><tr>'+
+    c.visual[0].map(x=>'<th scope="col">'+e(x)+'</th>').join('')+'</tr></thead><tbody>'+
+    c.visual.slice(1).map(row=>'<tr>'+row.map((x,i)=>i===0?'<th scope="row">'+e(x)+'</th>':'<td>'+e(x)+'</td>').join('')+'</tr>').join('')+
+    '</tbody></table></div><section class="lesson-test"><h2>Teste-relâmpago</h2><p>'+e(c.question)+'</p><ol class="lesson-choices">'+
+    c.choices.map(x=>'<li>'+e(x)+'</li>').join('')+'</ol><details><summary>Ver resposta comentada</summary><p><strong>'+e(c.answer)+'</strong> · '+e(c.explanation)+'</p></details></section>'+
+    '<h2>Fontes de referência</h2><ul class="lesson-sources">'+c.sources.map(([name,url])=>'<li><a href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+e(name)+'</a></li>').join('')+'</ul>'+
+    (legacy.pdf ? '<details class="legacy-material"><summary>Acervo histórico · edição anterior</summary><p>Estes materiais foram substituídos. O áudio antigo não corresponde ao texto revisado.</p><div class="reader-links">'+
+      link('PDF anterior',legacy.pdf,'target="_blank" rel="noopener"')+(legacy.roteiro?link('Roteiro anterior',legacy.roteiro,'download'):'')+
+      (legacy.audio?link('Áudio anterior',legacy.audio,'target="_blank" rel="noopener"'):'')+'</div></details>':'')+'</div>';
+}
+
 function renderReader(id) {
   selected = lookup.get(id) || lookup.get(state.chapter) || capitulos[0];
   if (!selected) { app.textContent = 'Nenhum capítulo disponível.'; return; }
   state.chapter = selected.id;
   page = Math.max(0, Math.min(reading(selected).page, selected.paginas.length - 1));
   zoom = false;
-  const audioCount = capitulos.filter(ch => ch.audio).length;
+  const r = editorial.capitulos[selected.id];
+  const revisedCount=Object.keys(editorial.capitulos).length;
+  const audioCount=Object.values(editorial.capitulos).filter(ch=>ch.audio).length;
   app.innerHTML = '<div class="reader"><aside id="library" class="panel library" aria-label="Biblioteca">' +
-    '<h2>Capítulos</h2><p class="counts">' + capitulos.length + ' PDFs · ' + audioCount + ' narrações</p>' +
+    '<h2>Capítulos</h2><p class="counts">'+revisedCount+' revisados de '+editorial.totalPlanejado+' planejados · '+audioCount+' novos áudios</p>' +
     '<label class="sr" for="search">Buscar capítulo</label><input id="search" type="search" placeholder="Buscar capítulo" autocomplete="off">' +
     '<div id="chapters" class="chapter-list">' + chapterList() + '</div></aside>' +
     '<article class="panel reader-panel"><button class="button mobile-button" type="button" data-action="library" aria-controls="library" aria-expanded="false">Capítulos</button>' +
     '<div class="reader-head"><h1>' + e(selected.id + ' · ' + selected.titulo) + '</h1>' +
-    '<p class="muted">' + (selected.subitens ? 'Edital · ' + e(selected.subitens) : 'Material de estudo') +
-    (selected.audio ? '' : ' · Narração pendente') + '</p><div class="reader-links">' +
-    link('Abrir PDF',selected.pdf,'target="_blank" rel="noopener"') + link('Roteiro TXT',selected.roteiro,'download') +
-    (selected.audio ? link('Baixar WAV',selected.audio_original || selected.audio,'download') : '') +
-    (selected.fonte ? link('Texto editável',selected.fonte,'download') : '') +
-    '</div></div><div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div></article></div>';
-  showPage();
-  loadAudio(selected);
+    '<p class="muted">' + (r?'Edição 2 · Edital '+e(r.subitens)+(r.audio?'':' · Narração em preparação'):(selected.subitens ? 'Edital · '+e(selected.subitens):'Material de estudo')) + '</p><div class="reader-links">' +
+    link('Abrir PDF',r?r.pdf:selected.pdf,'target="_blank" rel="noopener"') + link('Roteiro TXT',r?r.roteiro:selected.roteiro,'download') +
+    ((r?r.audio:selected.audio) ? link('Baixar áudio',r?r.audio:selected.audio,'download') : '') +
+    '</div></div>'+(r?revisedLesson(r,selected):'<div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div>')+'</article></div>';
+  if(r) {
+    if(r.audio) loadAudio({...selected,id:selected.id+'-v2',titulo:selected.titulo+' · edição 2',audio:r.audio,duracao:r.duracao});
+    else updatePlayerVisibility(false);
+    persist();
+  } else { showPage(); loadAudio(selected); }
 }
 
 function attemptsFor(id) {
@@ -184,14 +204,14 @@ function renderExams() {
       const history = attemptsFor(exam.id);
       const draft = history.find(a => !a.fim && a.versao === exam.versao);
       const completed = history.filter(a => a.fim);
-      return '<article class="card exam-card"><h2>' + e(exam.titulo) + '</h2><p class="muted">' + exam.questoes.length +
-        ' questões de certo ou errado · 1 discursiva</p><div class="row">' +
+      return '<article class="card exam-card"><h2>' + e(exam.titulo + (exam.questoes[0].alternativas.length===2?' · histórico':'')) + '</h2><p class="muted">' + exam.questoes.length +
+        (exam.questoes[0].alternativas.length===5?' questões de cinco alternativas':' questões de certo ou errado')+' · 1 discursiva</p><div class="row">' +
         (draft ? link('Continuar tentativa','#tentativa/' + draft.id) : btn('Começar simulado','start',exam.id,true)) +
         link('Caderno em texto',exam.arquivos.simulado,'download') + '</div>' +
         (completed.length ? '<div class="history"><h3>Tentativas concluídas</h3>' + completed.map(a =>
           '<a href="#tentativa/' + e(a.id) + '">' + e(attemptDate(a)) + ' · ' + (a.snapshot?.resumo.acertos ?? '—') +
           ' acertos</a>').join('') + '</div>' : '') + '</article>';
-    }).join('') + '</div></section>';
+    }).join('') + '</div><section class="panel official-practice"><h2>Treino com provas reais · FGV</h2><p class="muted">Abra o caderno oficial primeiro. Consulte o gabarito apenas após resolver.</p>'+editorial.pratica.map(p=>'<article><h3>'+e(p.titulo)+'</h3>'+link('Caderno oficial',p.caderno,'target="_blank" rel="noopener"')+'<details><summary>Gabarito oficial</summary>'+link('Consultar gabarito',p.gabarito,'target="_blank" rel="noopener"')+'</details></article>').join('')+'</section></section>';
 }
 
 function startAttempt(exam) {
@@ -515,3 +535,4 @@ function updateResponse(event) {
 app.addEventListener('input',updateResponse);
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0,0); });
 render();
+

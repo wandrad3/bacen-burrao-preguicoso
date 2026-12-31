@@ -1,0 +1,13 @@
+Um serviço de pagamentos volta ao ar após a equipe isolar uma estação comprometida. O gestor quer declarar o incidente encerrado. O analista deve distinguir o que de fato foi demonstrado: a operação voltou parcialmente, mas a causa e o alcance ainda precisam ser avaliados.
+
+Contenção procura limitar dano e propagação. Pode envolver uma medida temporária aprovada sobre um recurso, uma identidade ou uma comunicação. A decisão considera evidências, urgência, impacto operacional e materiais que precisam ser preservados. Contenção não implica que o mecanismo do comprometimento foi removido.
+
+Erradicação trata a causa e os mecanismos que sustentam o incidente. Isso pode exigir correções, revogação de credenciais afetadas, reconstrução confiável ou remoção de condições que permitem recorrência, segundo as evidências. Verifique também outros ativos potencialmente relacionados. Recuperação é restaurar o serviço a condições aceitáveis, validar a função de negócio, verificar a integridade e monitorar sinais de reincidência. A volta do serviço é evidência importante, mas não prova isoladamente erradicação.
+
+Compare as referências do Níst. A publicação especial Níst oitocentos e sessenta e um, revisão dois, usava fases de preparação; detecção e análise; contenção, erradicação e recuperação; e atividade pós-incidente. A revisão três, de dois mil e vinte e cinco, substitui esse modelo por uma visão integrada ao Cybersecurity Framework dois ponto zero. Governar, identificar e proteger sustentam a preparação; detectar, responder e recuperar representam a resposta a incidentes; a melhoria contínua se alimenta de lições de todas as funções. A revisão três não torna inúteis os conceitos de contenção e erradicação previstos no edital.
+
+No caso fictício, a equipe restringe o recurso comprometido, investiga a causa, executa medidas de correção, valida os ativos envolvidos e restaura a função com testes. Depois prioriza melhorias com responsável, prazo e verificação. Essas atividades podem se sobrepor ou ser repetidas. Uma equipe não deve esperar uma cerimônia de encerramento para aplicar uma lição urgente.
+
+Na prova, confira a versão citada no enunciado. Um modelo histórico e um modelo atual podem usar organização diferente sem que os objetivos das atividades sejam contraditórios.
+
+Compare as versões. Na revisão dois, reconheça as fases clássicas. Na revisão três, reconheça as funções do cê esse efe dois ponto zero. Em ambas, voltar ao ar não permite concluir automaticamente que a causa desapareceu. Antes de encerrar, pergunte quais evidências demonstram remoção e recuperação.
