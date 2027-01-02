@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#183935">
   <meta name="description" content="Capítulos em PDF, narrações e simulados para estudar Segurança Cibernética para o BACEN.">
   <title>BACEN com o Burrão Preguiçoso</title>
-  <link rel="stylesheet" href="estilo.css?v=2.2">
+  <link rel="stylesheet" href="estilo.css?v=2.4">
   <script src="dados.js?v=2.1" defer></script>
   <script src="editorial.js?v=2.3" defer></script>
-  <script src="app.js?v=2.3" defer></script>
+  <script src="app.js?v=2.4" defer></script>
 </head>
 <body>
   <header class="top">
@@ -45,6 +45,7 @@
           <option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option>
         </select>
       </div>
+      <button id="auto-advance" class="auto-advance" type="button" aria-label="Reprodução automática dos capítulos" aria-pressed="false" title="Ao terminar, reproduz o próximo capítulo com áudio disponível.">Auto: desligado</button>
       <p id="audio-error" class="audio-error" role="status" hidden></p>
     </div>
     <audio id="audio" preload="metadata"></audio>

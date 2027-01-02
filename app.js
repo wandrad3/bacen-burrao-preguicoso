@@ -11,6 +11,7 @@ const audio = document.querySelector('#audio');
 const seek = document.querySelector('#seek');
 const play = document.querySelector('#play');
 const speed = document.querySelector('#speed');
+const autoAdvance = document.querySelector('#auto-advance');
 const storageKey = 'bacen-burrao:v1';
 let storageError = false;
 let state = readState();
@@ -29,10 +30,10 @@ const scoreRule = {id:'autoral-v1', correta:1, incorreta:0, em_branco:0, discurs
 function readState() {
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
-    return {chapter:saved.chapter, reading:saved.reading || {}, attempts:saved.attempts || {}, speed:saved.speed || 1};
+    return {chapter:saved.chapter, reading:saved.reading || {}, attempts:saved.attempts || {}, speed:saved.speed || 1, autoAdvance:saved.autoAdvance === true};
   } catch {
     storageError = true;
-    return {reading:{}, attempts:{}, speed:1};
+    return {reading:{}, attempts:{}, speed:1, autoAdvance:false};
   }
 }
 function persist() {
@@ -64,12 +65,15 @@ function updatePlayerVisibility(use) {
   document.body.classList.toggle('has-player', Boolean(use));
   if (!use) audio.pause();
 }
-function loadAudio(chapter) {
+// Only a chapter's current edition is eligible for sequential playback.
+const availableAudio = chapter => editorial.capitulos[chapter.id] ? editorial.capitulos[chapter.id].audio : chapter.audio;
+function loadAudio(chapter, automatic = false) {
   updatePlayerVisibility(chapter.audio);
   if (!chapter.audio) return;
   if (currentAudio?.id === chapter.id) return;
   audio.pause();
   currentAudio = chapter;
+  if (automatic) reading(chapter).time = 0;
   document.querySelector('#audio-error').hidden = true;
   document.querySelector('#now-playing').textContent = chapter.id + ' · ' + chapter.titulo;
   seek.max = String(chapter.duracao || 1);
@@ -77,6 +81,8 @@ function loadAudio(chapter) {
   document.querySelector('#elapsed').textContent = fmt(reading(chapter).time);
   document.querySelector('#duration').textContent = fmt(chapter.duracao);
   audio.src = chapter.audio;
+  audio.playbackRate = state.speed;
+  if (automatic) startAudio(true);
 }
 function updateAudio() {
   if (!currentAudio) return;
@@ -105,18 +111,62 @@ audio.addEventListener('loadedmetadata', () => {
 audio.addEventListener('timeupdate', updateAudio);
 audio.addEventListener('play', playerButton);
 audio.addEventListener('pause', () => { playerButton(); persist(); });
-audio.addEventListener('ended', playerButton);
+function showAudioNotice(message) {
+  const notice = document.querySelector('#audio-error');
+  notice.textContent = message;
+  notice.hidden = false;
+}
+function startAudio(automatic = false) {
+  const requested = currentAudio;
+  document.querySelector('#audio-error').hidden = true;
+  audio.play().catch(error => {
+    // A manual pause or chapter change may cancel an outstanding media request.
+    if (error.name === 'AbortError' || currentAudio !== requested || player.hidden) return;
+    showAudioNotice(automatic
+      ? 'Toque em Reproduzir para continuar; o navegador não iniciou o próximo áudio automaticamente.'
+      : 'A reprodução não iniciou. Tente novamente ou use Baixar áudio.');
+  });
+}
+function updateAutoAdvance() {
+  autoAdvance.setAttribute('aria-pressed', String(state.autoAdvance));
+  autoAdvance.textContent = state.autoAdvance ? 'Auto: ligado' : 'Auto: desligado';
+}
+updateAutoAdvance();
+autoAdvance.addEventListener('click', () => {
+  state.autoAdvance = !state.autoAdvance;
+  updateAutoAdvance();
+  persist();
+});
+audio.addEventListener('ended', () => {
+  playerButton();
+  updateAudio();
+  persist();
+  if (!state.autoAdvance || player.hidden || !selected || currentAudio?.chapterId !== selected.id) return;
+  const [section,id] = route();
+  if (section === 'simulados' || section === 'tentativa' || (section === 'capitulo' && id !== selected.id)) return;
+  const index = capitulos.indexOf(selected);
+  const nextIndex = capitulos.findIndex((chapter,i) => i > index && Boolean(availableAudio(chapter)));
+  if (nextIndex < 0) {
+    showAudioNotice('Fim da sequência. Não há outros capítulos com áudio disponível.');
+    return;
+  }
+  const next = capitulos[nextIndex];
+  // Keep the same media element, preserve browser history, and start the next
+  // recording from the beginning without requiring another click.
+  history.pushState(null, '', '#capitulo/' + next.id);
+  renderReader(next.id, true);
+  window.scrollTo(0,0);
+  if (nextIndex > index + 1) {
+    showAudioNotice('Capítulos sem narração foram pulados. Reproduzindo ' + next.id + '.');
+  }
+});
 audio.addEventListener('error', () => {
   const error = document.querySelector('#audio-error');
   error.textContent = 'Não foi possível abrir o áudio. Tente novamente ou use Baixar áudio.';
   error.hidden = false;
 });
 play.addEventListener('click', () => {
-  if (audio.paused) audio.play().catch(() => {
-    const error = document.querySelector('#audio-error');
-    error.textContent = 'A reprodução não iniciou. Tente novamente ou use Baixar áudio.';
-    error.hidden = false;
-  }); else audio.pause();
+  if (audio.paused) startAudio(); else audio.pause();
 });
 seek.addEventListener('input', () => { if (audio.readyState >= 1) audio.currentTime = Number(seek.value); });
 document.querySelector('#back15').addEventListener('click', () => { if (audio.readyState >= 1) audio.currentTime = Math.max(0, audio.currentTime - 15); });
@@ -181,7 +231,7 @@ function revisedLesson(c,legacy) {
       (legacy.audio?link('Áudio anterior',legacy.audio,'target="_blank" rel="noopener"'):'')+'</div></details>':'')+'</div>';
 }
 
-function renderReader(id) {
+function renderReader(id, automatic = false) {
   selected = lookup.get(id) || lookup.get(state.chapter) || capitulos[0];
   if (!selected) { app.textContent = 'Nenhum capítulo disponível.'; return; }
   state.chapter = selected.id;
@@ -204,10 +254,10 @@ function renderReader(id) {
     (r ? revisedLesson(r,selected) : '<div class="pdf" id="page-slot" aria-label="Páginas do capítulo"></div>') +
     chapterNavigation(chapterIndex, 'Navegar no fim do capítulo') + '</article></div>';
   if(r) {
-    if(r.audio) loadAudio({...selected,id:selected.id+'-v2',titulo:selected.titulo+' · edição 2',audio:r.audio,duracao:r.duracao});
+    if(r.audio) loadAudio({...selected,id:selected.id+'-v2',chapterId:selected.id,titulo:selected.titulo+' · edição 2',audio:r.audio,duracao:r.duracao},automatic);
     else updatePlayerVisibility(false);
     persist();
-  } else { showPage(); loadAudio(selected); }
+  } else { showPage(); loadAudio({...selected,chapterId:selected.id},automatic); }
 }
 
 function attemptsFor(id) {

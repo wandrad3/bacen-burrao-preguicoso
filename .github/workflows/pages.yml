@@ -21,6 +21,7 @@ jobs:
       - run: python -m pip install reportlab==4.4.10
       - run: python scripts/build_editorial.py --pdf --check
       - run: node --check app.js && node --check dados.js && node --check editorial.js
+      - run: node --test scripts/test-autoplay.cjs
       - name: Preparar site
         if: github.event_name != 'pull_request'
         run: |
