@@ -1991,8 +1991,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/6a.2-v2.txt",
       "pdf": "acervo/revisao/pdf/6a.2-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/6a.2-v2.mp3",
+      "duracao": 104.7
     },
     "6a.3": {
       "id": "6a.3",
@@ -2054,8 +2054,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/6a.3-v2.txt",
       "pdf": "acervo/revisao/pdf/6a.3-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/6a.3-v2.mp3",
+      "duracao": 124.6
     },
     "6a.4": {
       "id": "6a.4",
@@ -2118,8 +2118,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/6a.4-v2.txt",
       "pdf": "acervo/revisao/pdf/6a.4-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/6a.4-v2.mp3",
+      "duracao": 131.3
     },
     "6b.1": {
       "id": "6b.1",
@@ -2181,8 +2181,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/6b.1-v2.txt",
       "pdf": "acervo/revisao/pdf/6b.1-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/6b.1-v2.mp3",
+      "duracao": 115.8
     },
     "6b.2": {
       "id": "6b.2",
@@ -2241,8 +2241,8 @@ window.BACEN_EDITORIAL = {
       ],
       "roteiro": "acervo/revisao/roteiros/6b.2-v2.txt",
       "pdf": "acervo/revisao/pdf/6b.2-v2.pdf",
-      "audio": null,
-      "duracao": null
+      "audio": "acervo/revisao/audio/6b.2-v2.mp3",
+      "duracao": 117.1
     },
     "6b.3": {
       "id": "6b.3",
